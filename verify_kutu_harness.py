@@ -28,6 +28,20 @@ def text(*p):
         return f.read()
 
 
+def _near(a, b):
+    """the same cells; numbers may differ in the last digits from one version of Python or numpy to the next"""
+    A, B = ([line.rstrip("\n").split(",") for line in open(p, encoding="utf-8")] for p in (a, b))
+    if len(A) != len(B) or any(len(x) != len(y) for x, y in zip(A, B)):
+        return False
+    for x, y in ((p, q) for u, v in zip(A, B) for p, q in zip(u, v) if p != q):
+        try:
+            if abs(float(x) - float(y)) > 1e-6 * max(1, abs(float(y))):
+                return False
+        except ValueError:
+            return False
+    return True
+
+
 def main():
     r = run("-m", "kutu.selftest")
     check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1] + r.stderr[-400:])
@@ -55,6 +69,11 @@ def main():
         r = run("export_kutu_tables.py", "--out", d)
         check("tables", r.returncode == 0 and os.path.getsize(os.path.join(d, "tables.md")) > 300, r.stdout.strip())
         check("tables equal the stored ones", open(os.path.join(d, "tables.md"), encoding="utf-8").read() == text("results_kutu", "tables", "tables.md"))
+    with tempfile.TemporaryDirectory() as d:
+        r = subprocess.run(["bash", os.path.join(ROOT, "study", "code", "later_runs", "evaluate.sh"), d], capture_output=True, text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PATH=os.path.dirname(sys.executable) + os.pathsep + os.environ["PATH"]))
+        there = sorted(f for f in os.listdir(os.path.join(ROOT, "study", "results", "csv_later")) if f.endswith(".csv"))
+        same = [f for f in there if os.path.isfile(os.path.join(d, "csv", f)) and _near(os.path.join(d, "csv", f), os.path.join(ROOT, "study", "results", "csv_later", f))]
+        check("all tables of the evaluation again from the raw counts", r.returncode == 0 and len(same) == len(there) > 30, f"{len(same)} of {len(there)} files equal the stored ones" + (r.stderr[-400:] if r.returncode else ""))
         r = run("plot_kutu_figures.py", "--out", d)
         check("figures", r.returncode == 0, f"{sum(f.endswith('.pdf') for f in os.listdir(d))} drawn" + (r.stdout[-600:] + r.stderr[-600:] if r.returncode else ""))
     print(f"{sum(DONE)} of {len(DONE)} checks passed")

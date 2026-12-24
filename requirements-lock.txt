@@ -1,6 +1,0 @@
-# the exact versions with which all checks of this repository passed (Python 3.13, Linux); others inside the limits of pyproject.toml should do as well
-numpy==2.5.3
-matplotlib==3.11.2
-scipy==1.18.1
-pytest==9.1.1
-hypothesis==6.170.17

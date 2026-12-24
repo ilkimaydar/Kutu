@@ -7,7 +7,7 @@ import figstyle as fs       # noqa: E402
 import numpy as np          # noqa: E402,F401
 OURS, EQ, CODE, BARE = "bits by cuts (ours)", "equal bits", "one weight per dimension", "no codes, page cache"
 fs.register(EQ, CODE, BARE, ours=OURS)
-NAME = {"ours": OURS, "equal": EQ, "code": CODE, "bare": BARE, "crtree": "CR-tree", "blocks": "query-driven blocks"}
+NAME = {"ours": OURS, "equal": EQ, "code": CODE, "bare": BARE, "crtree": "CR-tree", "blocks": "query-driven blocks", "curve": "ours, Hilbert curve"}
 BLUE, OCHRE, RED, GREY, PALE = fs.SLOTS[0]["color"], fs.SLOTS[1]["color"], "#c8102e", "#d9d9d9", "#f1f1f1"
 def path(name): p = os.path.join(RES, name); return p if os.path.isfile(p) else os.path.join(SRC, name)
 def rows(name):

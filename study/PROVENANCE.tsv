@@ -10,6 +10,15 @@ code/kit/grid2l.cpp	15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60c
 code/kit/hint.cpp	09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b	words replaced in comments and texts, the program is the same
 code/kit/pagestore.hpp	612bc8e1750fc49f9f1c2fe5672252c8fcabe71c1d393bfc0a92fa21472d4bdd	words replaced in comments and texts, the program is the same
 code/kit/zonemap.cpp	e3010f216f9cdea30ad26b637da3ac11ed4c08887f1ae32fd3bf20906e640188	words replaced in comments and texts, the program is the same
+code/later_runs/PLAN_R1.md	09a454d0e4cd20df699cbb8f9c8b7183ba0177b520fdb01fdfa071acc2b32a28	words replaced in comments and texts, the program is the same
+code/later_runs/eval_r1.py	2af29c4a160ac1e68c7ad7d10780ee273c0b5020861dce4665f2a6cbb555fd76	changed: folder of this repository; the same; the same
+code/later_runs/eval_short_r.py	0a78671418c9864d0d1b76e3e7817320c1bbdd8fb386699ec82ccd648c2eb8a4	words replaced in comments and texts, the program is the same
+code/later_runs/keys_short_r.py	7a826baed2c31fe92c0f85e9d3dff9e18b9827a076859d90c5241f8a5f366b49	changed: folder of this repository
+code/later_runs/kit/pagedtree.hpp	534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4	words replaced in comments and texts, the program is the same
+code/later_runs/kit/pagestore.hpp	aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3	words replaced in comments and texts, the program is the same
+code/later_runs/kit/zonemap.cpp	73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52	words replaced in comments and texts, the program is the same
+code/later_runs/merge_r1.py	eca2de6f7e62580fd51efc91e54063e4389912c870c372b1c557b718b91f488b	changed: folder of this repository; the same; the same
+code/later_runs/merge_r2.py	23b101e8cd542339471abad4df07e5dcd631d269752e58c4df7888265ff7300d	changed: folder of this repository; the same; the same
 code/prep.py	505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc	words replaced in comments and texts, the program is the same
 code/prep_gulls.py	0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3	changed: several tries for the download; the same; the three functions that it needs stand in gulls.py; the same
 code/running_case/case.cpp	80ffa4e6ad5c50cb523c78a3c81d3349e7cf14c1410200f18d079a20334a8fd4	words replaced in comments and texts, the program is the same

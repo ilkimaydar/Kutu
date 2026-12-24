@@ -94,6 +94,9 @@ python verify_kutu_harness.py      # sources, all methods against a loop over al
 | S1b | the same, ship tracks and ship windows | 27.7 |
 | S3 | the same, gull tracks and synthetic boxes | 26.4 |
 | S2 | milliseconds per query from a cold disk | 16.4 |
+| R1a | GBIF once more with fairer rivals: packed pages, filled caches, the whole stream of requests | 7.5 |
+| R1b | the same for ship and gull tracks | 10.0 |
+| R2x | cold disk once more, with blocks along the Hilbert curve | 15.3 |
 
 ### 3. Tables and figures from the stored results
 
@@ -118,8 +121,8 @@ python plot_kutu_figures.py        # results_kutu/figures/*.pdf and *.png
 ## Where it does not help
 
 * **Queries that return the boxes themselves.** Every box of the answer has to be read then, whatever the codes say, and an R-tree that caches pages is the better choice. The index is for counts and identifiers: maps, statistics, the pruning of blocks.
-* **Users who come back to the same places.** An index without codes can cache pages instead. On the ship tracks, with a quarter of the packed size as memory, it reads 2.0 pages per query and our index 2.9. With half of the packed size ours is ahead on all four sets.
-* **Small requests from a cold disk.** For 50 million species records on a cold disk, an R-tree with a page cache answers in 11 ms, our index in 26 ms.
+* **Users who come back to the same places.** An index without codes can cache pages instead. On the ship tracks, with a quarter of the packed size as memory, it reads 1.5 pages per query, zone maps with packed pages 2.0, and our index 2.9. With half of the packed size ours is far ahead on the ship and gull tracks. For the requests of GBIF users it is not: ours reads 96 pages per request, zone maps with packed pages 96 and the index without codes 101, no clear difference, and both of them need fewer read operations. We found this only in later runs with fairer rivals (`study/code/later_runs/`).
+* **Small requests from a cold disk.** For 50 million species records on a cold disk, an R-tree with a page cache answers in 14 ms, our index in 34 ms, and in 25 ms with blocks along a curve.
 * **Another subject tomorrow.** The bits follow past queries. With a log about other questions, and a quarter of the packed size as memory, the index reads 38 pages per query on the ship tracks, more than the 15 of equal bits. It has to be built again when the questions change.
 * **New places.** The blocks of `rule="ours"` follow the places that the log asks for. The rule `"ours, blocks along a curve"` gives the same bits to blocks along a Hilbert curve, and on the ship tracks, with a quarter of the packed size, it reads 2.1 pages per query in place of 2.9; on the gull tracks it is the other way round. Begin with it if you do not know where the next questions fall.
 * **Queries that fall everywhere alike.** On synthetic boxes the advantage over one weight per dimension is smaller: our index reads 0.69 to 0.96 times its pages.

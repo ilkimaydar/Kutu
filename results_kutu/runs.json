@@ -25,6 +25,24 @@
    "what": "milliseconds per query from a cold disk",
    "command": "cd code; bash goS2.sh",
    "minutes": 16.4
+  },
+  {
+   "name": "R1a",
+   "what": "GBIF once more with fairer rivals: packed pages, filled caches, the whole stream of requests",
+   "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR.sh gbif \"stream:gbif8,main:gbif8,own:gbif8,curve:gbif8,split:gbif8\" 23",
+   "minutes": 7.5
+  },
+  {
+   "name": "R1b",
+   "what": "the same for ship and gull tracks",
+   "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR.sh gulls,ais \"main:gull_f,main:gull_g,main:gull_h,main:ais9,main:ais9s,main:ais_tw17,curve:gull_f,split:ais9,split:ais9s\" 23",
+   "minutes": 10.0
+  },
+  {
+   "name": "R2x",
+   "what": "cold disk once more, with blocks along the Hilbert curve",
+   "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR2.sh",
+   "minutes": 15.3
   }
  ]
 }

@@ -1,0 +1,242 @@
+##### cell 1
+{
+ "job": "BOX-R1a_packed_requests",
+ "archive_sha256": "94818223f5d4418406a0941bbbc27675e7cb918a6fe6a6c66d79be11777b8e5a",
+ "started_utc": "2026-12-24T16:15:48Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[    0.0] CPU(s):                                  8
+[    0.0] Model name:                              AMD EPYC 7B12
+[    0.0] L2 cache:                                2 MiB (4 instances)
+[    0.0] L3 cache:                                16 MiB (1 instance)
+[    0.0] Mem:              50          13          18           0          19          37
+[    0.0] overlay         226G  7.8G  219G   4% /
+[    0.0] g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[    0.0] 2281654aaa20d2a33241158f081c03f1ca961164ad48e305e2c5d73b44c5cb74  boxbits.hpp
+[    0.0] bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696  bbcli.cpp
+[    0.0] 0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+[    0.0] 7d0900ccca482c815438cbfe5c08991a43d4a6a9fa5edff16a59313aa8106ab9  kit/columnar.hpp
+[    0.0] ce9bc3d22f28e576e23657d8531bbfe78abf5c7a76f0428d747e3694da0317ef  kit/core.hpp
+[    0.0] 15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60cc189  kit/grid2l.cpp
+[    0.0] 09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b  kit/hint.cpp
+[    0.0] 32a68e76c0ec049b06e65d30cb54f1b44a1bec409f875d1ab596e0c44e7a70b6  kit/kernels.hpp
+[    0.0] 21423aff8fd65c04bf677a2226f8297eb971e4a46349eded3e120711416b0b35  kit/packers.hpp
+[    0.0] 534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4  kit/pagedtree.hpp
+[    0.0] aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3  kit/pagestore.hpp
+[    0.0] fce124047c4eecaeb53f34b3bca06b2a8f806f3b37a0f6fff7853f1d6a8a983b  kit/registry.cpp
+[    0.0] 9ad331058235c5af44f704bc2ed69d6ebf785d168a01ab15d2af5dea23243894  kit/scan.cpp
+[    0.0] 1ac086178880c9d47cd10a57a484ff56469e0c895f9bb2207dbd6870e4650161  kit/trees.cpp
+[    0.0] 73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52  kit/zonemap.cpp
+[    0.0] 879dfbd421f029de66d63cf485489c4c896004e4b2d74a4ff8b5c6d5217ec6b9  box_probe2.py
+[    0.0] fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+[    0.0] 9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+[    0.0] 0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3  prep_gulls.py
+[    0.0] 505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc  prep.py
+[    0.0] 5bf4d6a1674d0b2c50009aea4ae0d8b9aea0c29c230dbccb1922c541537cf0f1  runr.py
+[    0.0] fc1eb4be0dca5191a269e957c8de87c9c28d6748a472802bca5548156d1df16b  runs.py
+[    0.0] a8a77767bfdecfa1757a84e45f8396df40e75bdf97818791f08eed8d8039dff4  tobin.py
+[    0.0] 09a454d0e4cd20df699cbb8f9c8b7183ba0177b520fdb01fdfa071acc2b32a28  PLAN_R1.md
+[    0.0] afdd937edbdaca42def4300830dae705e413e32325beb2fe9c1586b8576f219f  PLAN_SHORT.md
+[    0.0] ea0ddbe4dc1159801dfc35409d9dc75926aff4ecfc011e0f35d80f6aeeb56d28  goR.sh
+[    0.0] 1e2b9c08a7f4b5172d4462b26e3ecdc053f9ff45faaed6be5582f7eaec36357c  goS.sh
+[    0.0] 3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+[    0.0] b643f024e4ba9819dc5cca4041989d0383378d7fc0674a99119bb0ed4d2e41c4  old/datasets.py
+[    0.0] 53737dd71a8692c2b94f11419e97e6963e23f3e35ce135c57325b7216f6fd065  old/hdsam_base.py
+[    0.0] 59f7e1697a8253c0c3346c86874354ce6189c0bede3582cabfe23b73057b949e  old/workloads.py
+[    0.0] start 16:15:48Z
+[    0.0] == prep gbif 16:15:48Z
+[    5.7] [    5.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004961
+[    5.7]             3903503 bytes, sha256 05ac79898d4bbc0d0e33e7080a83857f2447dd00a1e0353d7177bd3905a1e82a, 0.8 s
+[    6.1] [    5.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004330
+[    6.1]             18120894 bytes, sha256 c4150c848f3c4211f706bcf71203fcd973016cb11c3548a43abefe9b3f1d2165, 1.2 s
+[    6.1] [    5.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007092
+[    6.1]             17875753 bytes, sha256 fa876934bbfddfb871a2a3fab4ce75ed6914748314d14f80ce544e25da380c81, 1.2 s
+[    6.6] [    5.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001124
+[    6.6]             38339425 bytes, sha256 1879e8f27d3faf3730884637bac5b4074a59bf95ce2949d64cb0a70428d99e06, 1.7 s
+[    6.8] [    6.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000276
+[    6.8]             38572101 bytes, sha256 95b83dc89e3c87c5f51ef56bbc64e60cc888f911b8a66dc8f951831450cbdd53, 1.1 s
+[    7.0] [    6.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000320
+[    7.0]             30765214 bytes, sha256 1281a63f0335fec68e578227183fbbc47bddc50becae82fb96b538e592ac0092, 0.9 s
+[    7.1] [    6.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007732
+[    7.1]             17661613 bytes, sha256 062121f3037c56d93f2454cb8cc0f27156c32a275d78afc3c4f761a91fc0637c, 0.5 s
+[    7.2] [    6.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003215
+[    7.2]             45215313 bytes, sha256 ae503d5439f9c7a00e26a7316b01eea6bfdca5e93270e087dac198ed9009ef62, 1.1 s
+[    7.8] [    7.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008806
+[    7.8]             34616586 bytes, sha256 35990bd446096521317fb094d711c2f62f75b13952f68474c6b10ca3504781d1, 1.1 s
+[    8.1] [    7.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000554
+[    8.1]             40442229 bytes, sha256 70623579d4c96ca26f61b339a7bc2961fba50eed3eb4d85d13077087f61b3c27, 1.0 s
+[    8.1] [    7.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000138
+[    8.1]             40699441 bytes, sha256 a0707a108f93030e17a0d9df9b9e487c9c0bd8f8199f0128c592f500a5a4d0e3, 1.1 s
+[    8.3] [    7.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002797
+[    8.3]             41492038 bytes, sha256 c575976cde1e5ed5a1d95e7ea2d1eb13ab2c4daf8693af0e83b0ee9546687b0f, 1.1 s
+[    8.4] [    7.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008000
+[    8.4]             16832621 bytes, sha256 f95ea2ee540e4786e3c22c52cccf466d9389f1bf81da4b42beb2931989b2d7f1, 0.6 s
+[    8.8] [    8.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004361
+[    8.8]             26929553 bytes, sha256 e42a351433c6db433841d8738347af330df65074db264be7d9184e92d957cb52, 0.7 s
+[    8.9] [    8.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009227
+[    8.9]             24714901 bytes, sha256 6cf0ef6c976aa62d1843b27a46ec6d08717a0a6403c777084800e1e1e1e1fcbb, 0.8 s
+[    9.0] [    8.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007756
+[    9.0]             17647306 bytes, sha256 351445ef570dc9407e1daaa3fb073ae58490b7304c3edc6daa74097e1ed6b51a, 0.6 s
+[    9.2] [    8.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004226
+[    9.2]             4208834 bytes, sha256 ca56ca5a22fdaf85c9d6422cf99db2c7b62b9b081668c8d5315d718e110de4e0, 0.2 s
+[    9.5] [    8.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008947
+[    9.5]             48622162 bytes, sha256 ff3bbf0ea64c3403a87e69799b4cb40236c42b94a77770840ec1d25fcf216a28, 1.2 s
+[    9.9] [    9.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002673
+[    9.9]             41665019 bytes, sha256 507cb8b3724fd20bf17166b2043c8c9f0fd347d7b0b3053ae1819652390b688f, 1.1 s
+[    9.9] [    9.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003951
+[    9.9]             22395767 bytes, sha256 77b9ec8ff38db8e7b82f129d03d8978f139eb8b9f40734d17ab6ed7508f98b11, 0.7 s
+[   10.0] [    9.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007600
+[   10.0]             17718689 bytes, sha256 3fbd20c47c06137c882b5e1be8d3455d514338735a46efe54849304972161cae, 0.5 s
+[   10.0] [    9.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008955
+[   10.0]             1411878 bytes, sha256 3111fdb4f18cb4bdc05f6e2d5effbf93a731957ea83fb45209cd148911b23e4c, 0.1 s
+[   10.1] [    9.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000754
+[   10.1]             43408457 bytes, sha256 d89aa716194d6c915368f570fed54d6ef2b49806144f6b79d12609c0b8998ee2, 1.2 s
+[   10.2] [    9.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004339
+[   10.2]             5158979 bytes, sha256 31aa43a3ba05d4984e9a40ca793c88071b0faae192a4eb2a09c16d09b787da9c, 0.2 s
+[   10.3] [    9.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009848
+[   10.3]             3431276 bytes, sha256 d366a9c32643d6d7a65f366b69cd99d36540f9fd8ffee78af9b9589bbbd3f016, 0.2 s
+[   10.6] [    9.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007182
+[   10.6]             17720213 bytes, sha256 93983d63cc8af18b7479e12570ec98f8c54596d4f59d1126ddb07890e9c7ab81, 0.6 s
+[   11.2] [   10.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000571
+[   11.2]             42646407 bytes, sha256 ce737c2203528a520a2ee53b6ff3a01a74f2baf744f9dc28cdff342df5398ed3, 1.3 s
+[   14.8] [   14.0 s]   g_001124.parquet: 538713 records, total 538713
+[   15.4] [   14.6 s]   g_007092.parquet: 148306 records, total 687019
+[   16.1] [   15.4 s]   g_004330.parquet: 425850 records, total 1112869
+[   16.5] [   15.8 s]   g_004961.parquet: 172878 records, total 1285747
+[   17.9] [   17.1 s]   g_000276.parquet: 580434 records, total 1866181
+[   19.1] [   18.4 s]   g_000320.parquet: 429172 records, total 2295353
+[   20.8] [   20.1 s]   g_003215.parquet: 608913 records, total 2904266
+[   21.4] [   20.6 s]   g_007732.parquet: 145365 records, total 3049631
+[   21.7] [   20.9 s]   g_008806.parquet: 390619 records, total 3440250
+[   22.9] [   22.2 s]   g_000138.parquet: 546773 records, total 3987023
+[   24.3] [   23.6 s]   g_000554.parquet: 594697 records, total 4581720
+[   25.5] [   24.8 s]   g_002797.parquet: 579694 records, total 5161414
+[   25.9] [   25.1 s]   g_008000.parquet: 424179 records, total 5585593
+[   26.2] [   25.5 s]   g_004361.parquet: 493995 records, total 6079588
+[   26.6] [   25.8 s]   g_009227.parquet: 376724 records, total 6456312
+[   27.3] [   26.5 s]   g_008947.parquet: 866596 records, total 7322908
+[   27.7] [   27.0 s]   g_007756.parquet: 145232 records, total 7468140
+[   29.0] [   28.2 s]   g_002673.parquet: 562001 records, total 8030141
+[   30.2] [   29.5 s]   g_000754.parquet: 596329 records, total 8626470
+[   30.3] [   29.6 s]   g_004226.parquet: 123065 records, total 8749535
+[   31.0] [   30.3 s]   g_003951.parquet: 350428 records, total 9099963
+[   31.5] [   30.8 s]   g_007600.parquet: 146142 records, total 9246105
+[   31.6] [   30.8 s]   g_008955.parquet: 27059 records, total 9273164
+[   33.0] [   32.2 s]   g_000571.parquet: 594829 records, total 9867993
+[   33.1] [   32.4 s]   g_004339.parquet: 72848 records, total 9940841
+[   33.8] [   33.0 s]   g_007182.parquet: 146066 records, total 10086907
+[   34.0] [   33.3 s]   g_009848.parquet: 100360 records, total 10187267
+[   36.9] frozen list: 4212 requests, 2015-02-10T13:04:13 to 2026-12-23T23:38:45
+[   79.8] gbif8 n 10187267 d 8 train 1264 test 2948 groups in test 47 cold 120 limits of the test part known from training 0.2782 sha256 089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560 79 s
+[   79.8]    dimensions: lon, lat, date, month whole x1, elevation, depth, uncertainty, taxon
+[   80.9] checks 2118404  failures 0  open boxes 2849254  decided without exact values 1737724
+[   80.9] indexes with sorted blocks: 46
+[   80.9] certificate: open sides 3652775, lower bound 1001613 over all codes, in all runs
+[   80.9] RESULT: PASS
+[   80.9] == count 16:17:09Z
+[   81.0] [    82 s] == stream:gbif8 1298 s left
+[   81.0] [    82 s] gbif8 same boxes and queries as before: {'boxes': True, 'queries': True, 'n': True}
+[   81.1] [    82 s] gbif8: stream of 3262 requests, 2948 different, 983 counted in the tables
+[   81.1] [    82 s] == main:gbif8 1298 s left
+[  102.4] [   103 s]     packed leaves: order R, groups of 64 boxes, 31574 pages, 101.6 bits per box, 798.686 leaf pages per logged query
+[  123.3] [   124 s]     packed leaves: order R, groups of 322 boxes, 31575 pages, 101.6 bits per box, 797.956 leaf pages per logged query
+[  134.3] [   135 s] gbif8       K:colscan8:22.519              bytes 22.519 disk 30.452 open 26243 pages 28.48 near 3.565 before 28.48 near 3.565 s 51.874 default; cache places 55468; used after the log 55468; after the test 55468; pages of the file 75737 wrong 0
+[  134.8] [   135 s] gbif8       K:colscan8:19.638              bytes 19.638 disk 30.452 open 26243 pages 93.79 near 7.868 before 93.79 near 7.868 s 0.49 default; cache places 48302; used after the log 48302; after the test 48302; pages of the file 75737 wrong 0
+[  134.9] [   135 s] gbif8       K:qdtree:6.519                 bytes 6.519 disk 11.664 pages 304.21 near 10.103 before 304.21 near 10.103 s 52.16 leaf=4;pax=1; cache places 16185; used after the log 16185; after the test 16185; pages of the file 29011 wrong 0
+[  134.9] [   135 s]    k_colscan8_gbif8: 2 methods, 54 s
+[  135.2] [   136 s] gbif8       K:qdtree:3.638                 bytes 3.638 disk 11.664 pages 687.03 near 12.84 before 687.03 near 12.84 s 0.352 leaf=4;pax=1; cache places 9020; used after the log 9020; after the test 9020; pages of the file 29011 wrong 0
+[  135.3] [   136 s]    k_qdtree_gbif8: 2 methods, 54 s
+[  139.4] [   140 s] gbif8       K:zonemap:6.519                bytes 6.519 disk 11.103 pages 82.814 near 6.619 before 82.814 near 6.619 s 57.114 g=4;order=1;pax=1; cache places 16186; used after the log 16186; after the test 16186; pages of the file 27615 wrong 0
+[  142.3] [   143 s]     packed leaves: order B, groups of 64 boxes, 28735 pages, 92.4 bits per box, 217.137 leaf pages per logged query
+[  159.6] [   160 s]     packed leaves: order B, groups of 354 boxes, 28853 pages, 92.8 bits per box, 225.464 leaf pages per logged query
+[  166.3] [   167 s] gbif8       R:packed:64:6.324              bytes 6.519 disk 11.553 pages 110.83 near 8.936 before 110.83 near 8.936 fetch 315.77 s 76.954 cache places 15728; used after the log 15728; after the test 15728; pages of the file 28735 wrong 0
+[  167.2] [   168 s] gbif8       K:zonemap:3.638                bytes 3.638 disk 11.404 pages 961.1 near 16.52 before 961.1 near 16.52 s 27.774 g=3;order=1;pax=1; cache places 9020; used after the log 9020; after the test 9020; pages of the file 28363 wrong 0
+[  167.3] [   168 s]    k_zonemap_gbif8: 2 methods, 86 s
+[  170.0] [   171 s] gbif8       R:packed:64:3.443              bytes 3.638 disk 11.553 pages 389.63 near 15.028 before 389.63 near 15.028 fetch 663.01 cache places 8563; used after the log 8563; after the test 8563; pages of the file 28735 wrong 0
+[  170.1] [   171 s]    c_gbif8: 2 methods, 89 s
+[  181.4] [   182 s] gbif8_s     Z:zone:6.519                   bytes 6.518 disk 13.237 pages 4.75 near 0.875 before 4.75 near 0.875 s 10.863 rows:512:Q1; cache places 1390; used after the log 1390; after the test 1390; pages of the file 2993 wrong 0
+[  181.4] [   182 s] gbif8_s     Z:zone:3.638                   bytes 3.635 disk 21.198 pages 5.125 near 2.25 before 5.125 near 2.25 cols:512:Q1; cache places 688; used after the log 688; after the test 688; pages of the file 4793 wrong 0
+[  181.5] [   182 s]    zs_gbif8: 2 methods, 11 s
+[  198.5] [   199 s] gbif8       K:crtree:6.519                 bytes 6.519 disk 17.18 open 5075.4 pages 285.76 near 16.006 before 285.76 near 16.006 s 116.2 alpha=0.5;b=8;pack=2; cache places 16145; used after the log 16145; after the test 16145; pages of the file 42728 wrong 0
+[  203.3] [   204 s] gbif8       Z:zone:6.519:rows:0:Q1         bytes 6.519 disk 11.455 pages 116.41 near 6.182 before 116.41 near 6.182 s 21.537 rows:512:Q1; cache places 15391; used after the log 15391; after the test 15391; pages of the file 28490 wrong 0
+[  224.1] [   225 s] gbif8       Z:zone:3.638:cols:0:Q1         bytes 3.638 disk 18.703 pages 166.97 near 20.788 before 166.97 near 20.788 s 20.752 cols:512:Q1; cache places 7671; used after the log 7671; after the test 7671; pages of the file 46516 wrong 0
+[  224.1] [   225 s]    z_gbif8: 2 methods, 43 s
+[  239.7] [   240 s] gbif8       K:crtree:3.638                 bytes 3.638 disk 17.381 open 10567 pages 1652.5 near 19.856 before 1652.5 near 19.856 s 41.143 alpha=0;b=8;pack=2; cache places 8979; used after the log 8979; after the test 8979; pages of the file 43228 wrong 0
+[  239.7] [   240 s]    k_crtree_gbif8: 2 methods, 159 s
+[  239.9] [   240 s] == own:gbif8 1140 s left
+[  243.5] [   244 s]     price at 46 bits in the Hilbert order: 9.051e-07
+[  257.6] [   258 s]     tuned P9.05142e-07auto46: rule 0 sm 0.002 eps 1 prior 0.001, held-out pages 35.869 (start 36.239), 55 choices tried
+[  273.5] [   274 s] gbif8       P:auto:46:b                    bytes 6.519 disk 9.767 open 603.7 pages 274.14 near 47.162 before 158.68 near 19.548 cols 103.78 near 14.314 fetch 4384.2 s 11.806 cols; pages per logged query: rows 198.164, columns 106.098 wrong 0
+[  274.9] [   275 s]     price at 23 bits in the Hilbert order: 2.255e-05
+[  287.7] [   288 s]     tuned P2.25498e-05auto23: rule 0 sm 0.02 eps 0.4 prior 0.001, held-out pages 29.821 (start 36.342), 42 choices tried
+[  309.8] [   310 s] gbif8       P:auto:23:b                    bytes 3.638 disk 10.9 open 7069 pages 1171.1 near 55.064 before 428.2 near 23.001 cols 202.93 near 23.727 fetch 4443.2 s 10.225 cols; pages per logged query: rows 165.093, columns 103.832 wrong 0
+[  309.9] [   310 s]    oP_gbif8: 2 methods, 70 s
+[  315.8] [   316 s]     tuned Hauto64: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 25.857 (start 26.132), 24 choices tried
+[  327.9] [   328 s] gbif8       H:auto:46:b                    bytes 6.505 disk 10.295 open 1881.6 pages 423.43 near 37.881 before 191.09 near 15.804 cols 82.695 near 12.351 fetch 3963.8 s 6.147 cols; pages per logged query: rows 135.587, columns 64.082 wrong 0
+[  342.7] [   343 s] gbif8       H:auto:23:b                    bytes 3.651 disk 10.41 open 7536.8 pages 976.93 near 64.71 before 367.79 near 25.282 cols 211.38 near 24.288 fetch 4086.9 s 0.597 cols; pages per logged query: rows 210.037, columns 131.491 wrong 0
+[  342.8] [   343 s]    oH_gbif8: 2 methods, 33 s
+[  343.0] [   344 s] == curve:gbif8 1036 s left
+[  349.0] [   350 s]     packed leaves: order B, groups of 64 boxes, 28735 pages, 92.4 bits per box, 0.000 leaf pages per logged query
+[  353.6] [   354 s] gbif8       R:packed:64:1.577              bytes 1.772 disk 11.553 pages 672.93 near 17.933 before 672.93 near 17.933 fetch 1005.3 s 5.723 cache places 3922; used after the log 3922; after the test 3922; pages of the file 28735 wrong 0
+[  356.0] [   357 s] gbif8       R:packed:64:2.056              bytes 2.251 disk 11.553 pages 591.48 near 16.948 before 591.48 near 16.948 fetch 907.2 cache places 5113; used after the log 5113; after the test 5113; pages of the file 28735 wrong 0
+[  358.5] [   359 s] gbif8       R:packed:64:4.949              bytes 5.144 disk 11.553 pages 223.11 near 11.576 before 223.11 near 11.576 fetch 456.91 cache places 12308; used after the log 12308; after the test 12308; pages of the file 28735 wrong 0
+[  360.6] [   361 s] gbif8       R:packed:64:9.179              bytes 9.374 disk 11.553 pages 22.035 near 3.835 before 22.035 near 3.835 fetch 104.27 cache places 22829; used after the log 22829; after the test 22829; pages of the file 28735 wrong 0
+[  362.6] [   363 s] gbif8       R:packed:64:11.558             bytes 11.749 disk 11.553 before 0.606 near 0.193 cache places 28735; used after the log 26524; after the test 28501; pages of the file 28735 wrong 0
+[  362.6] [   363 s]    cc_gbif8: 5 methods, 20 s
+[  377.7] [   378 s] gbif8       Z:zone:1.772:rows:0:Q1         bytes 1.772 disk 11.455 pages 767.23 near 15.813 before 767.23 near 15.813 s 14.657 rows:512:Q1; cache places 3585; used after the log 3585; after the test 3585; pages of the file 28490 wrong 0
+[  377.7] [   378 s] gbif8       Z:zone:2.251:rows:0:Q1         bytes 2.251 disk 11.455 pages 644.6 near 14.346 before 644.6 near 14.346 rows:512:Q1; cache places 4776; used after the log 4776; after the test 4776; pages of the file 28490 wrong 0
+[  377.7] [   378 s] gbif8       Z:zone:5.144:rows:0:Q1         bytes 5.144 disk 11.455 pages 189.14 near 8.116 before 189.14 near 8.116 rows:512:Q1; cache places 11971; used after the log 11971; after the test 11971; pages of the file 28490 wrong 0
+[  377.7] [   378 s] gbif8       Z:zone:9.374:rows:0:Q1         bytes 9.374 disk 11.455 pages 29.613 near 2.895 before 30.014 near 2.885 rows:512:Q1; cache places 22492; used after the log 18501; after the test 22492; pages of the file 28490 wrong 0
+[  377.7] [   378 s] gbif8       Z:zone:11.753:rows:0:Q1        bytes 11.753 disk 11.455 pages 0.098 near 0.057 before 3.034 near 0.227 rows:512:Q1; cache places 28409; used after the log 18501; after the test 28397; pages of the file 28490 wrong 0
+[  377.7] [   378 s]    zc_gbif8: 5 methods, 15 s
+[  377.9] [   378 s] == split:gbif8 1002 s left
+[  392.1] [   393 s] gbif8       H:auto:18:k:0.6250             bytes 3.425 disk 10.42 open 15576 pages 338.77 near 24.345 fetch 829.87 s 0.917  wrong 0
+[  400.7] [   401 s] gbif8       H:auto:37:k:1.1250             bytes 6.303 disk 10.323 open 2454.9 pages 128.29 near 10.944 fetch 683.15 s 0.643  wrong 0
+[  400.8] [   401 s]    sH_gbif8: 2 methods, 23 s
+[  402.7] [   403 s]     price at 18 bits in the Hilbert order: 4.754e-05
+[  413.6] [   414 s]     tuned P4.75386e-05auto18: rule 0 sm 0.02 eps 0.4 prior 0.001, held-out pages 34.279 (start 40.965), 43 choices tried
+[  428.6] [   429 s] gbif8       P:auto:18:k:0.6250             bytes 3.414 disk 10.978 open 11673 pages 380.74 near 20.242 fetch 946.6 s 8.197  wrong 0
+[  430.3] [   431 s]     price at 37 bits in the Hilbert order: 3.113e-06
+[  437.9] [   438 s]     tuned P3.11293e-06auto37: rule 1 sm 0.02 eps 0.2 prior 0.02, held-out pages 30.727 (start 32.585), 21 choices tried
+[  451.3] [   452 s] gbif8       P:auto:37:k:1.1250             bytes 6.294 disk 9.892 open 1164.2 pages 127.08 near 16.55 fetch 787.45 s 5.096  wrong 0
+[  451.4] [   452 s]    sP_gbif8: 2 methods, 50 s
+[  451.9] [   452 s] wrong answers: {'gbif8': 0} answer counts that differ from the loader: {} stopped: [] failed: []
+[  451.9] [   452 s] stages: [['stream:gbif8', 0, 82], ['main:gbif8', 159, 240], ['own:gbif8', 103, 343], ['curve:gbif8', 35, 378], ['split:gbif8', 74, 452]]
+[  451.9] [   452 s] done
+[  451.9] end 16:23:20Z
+return code 0 seconds 451.9
+
+##### cell 3
+400420 bytes e5e60a4e789b691d1cc5ca699bc9b0ba84cdb4044d321d1737169a84927b8855
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[533896 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"BOX-R1a_packed_requests","archive_sha256":"94818223f5d4418406a0941bbbc27675e7cb918a6fe6a6c66d79be11777b8e5a","started_utc":"2026-12-24T16:15:48Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":451.9,"out_sha256":"e5e60a4e789b691d1cc5ca699bc9b0ba84cdb4044d321d1737169a84927b8855","out_bytes":400420,"files":[["out/per_query.npz",655782],["out/result.json",24944],["out/compile.log",210],["out/tuning.txt",41563]],"result":{"sets":{"gbif8":[{"method":"K:colscan8:22.519","n":10187267,"d":8,"queries":3262,"bits_per_box":180.15,"mem_bytes_per_box":22.519,"dir_bytes_per_box":22.519,"row_bytes_per_box":30.452,"col_bytes_per_box":0.0,"prof_pages":28.48,"prof_joined":10.996,"near":3.565,"packed_pages":28.48,"packed_joined":10.996,"packed_near":3.565,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":26243.194,"wrong":0,"kept":"default; cache places 55468; used after the log 55468; after the test 55468; pages of the file 75737","code_build_s":51.874,"order_s":0.0,"price":0,"answers":185627.63},{"method":"K:colscan8:19.638","n":10187267,"d":8,"queries":3262,"bits_per_box":157.1,"mem_bytes_per_box":19.638,"dir_bytes_per_box":19.638,"row_bytes_per_box":30.452,"col_bytes_per_box":0.0,"prof_pages":93.79,"prof_joined":36.639,"near":7.868,"packed_pages":93.79,"packed_joined":36.639,"packed_near":7.868,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":26243.194,"wrong":0,"kept":"default; cache places 48302; used after the log 48302; after the test 48302; pages of the file 75737","code_build_s":0.49,"order_s":0.0,"price":0,"answers":185627.63},{"method":"K:qdtree:6.519","n":10187267,"d":8,"queries":3262,"bits_per_box":52.15,"mem_bytes_per_box":6.519,"dir_bytes_per_box":6.519,"row_bytes_per_box":11.664,"col_bytes_per_box":0.0,"prof_pages":304.207,"prof_joined":77.83,"near":10.103,"packed_pages":304.207,"packed_joined":77.83,"packed_near":10.103,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"leaf=4;pax=1; cache places 16185; used after the log 16185; after the test 16185; pages of the file 29011","code_build_s":52.16,"order_s":0.0,"price":0,"answers":185627.63},{"method":"K:qdtree:3.638","n":10187267,"d":8,"queries":3262,"bits_per_box":29.1,"mem_bytes_per_box":3.638,"dir_bytes_per_box":3.638,"row_bytes_per_box":11.664,"col_bytes_per_box":0.0,"prof_pages":687.035,"prof_joined":98.536,"near":12.84,"packed_pages":687.035,"packed_joined":98.536,"packed_near":12.84,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"leaf=4;pax=1; cache places 9020; used after the log 9020; after the test 9020; pages of the file 29011","code_build_s":0.352,"order_s":0.0,"price":0,"answers":185627.63},{"method":"K:zonemap:6.519","n":10187267,"d":8,"queries":3262,"bits_per_box":52.15,"mem_bytes_per_box":6.519,"dir_bytes_per_box":6.519,"row_bytes_per_box":11.103,"col_bytes_per_box":0.0,"prof_pages":82.814,"prof_joined":31.581,"near":6.619,"packed_pages":82.814,"packed_joined":31.581,"packed_near":6.619,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"g=4;order=1;pax=1; cache places 16186; used after the log 16186; after the test 16186; pages of the file 27615","code_build_s":57.114,"order_s":0.0,"price":0,"answers":185627.63},{"method":"K:zonemap:3.638","n":10187267,"d":8,"queries":3262,"bits_per_box":29.1,"mem_bytes_per_box":3.638,"dir_bytes_per_box":3.638,"row_bytes_per_box":11.404,"col_bytes_per_box":0.0,"prof_pages":961.097,"prof_joined":125.602,"near":16.52,"packed_pages":961.097,"packed_joined":125.602,"packed_near":16.52,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"g=3;order=1;pax=1; cache places 9020; used after the log 9020; after the test 9020; pages of the file 28363","code_build_s":27.774,"order_s":0.0,"price":0,"answers":185627.63},{"method":"R:packed:64:6.324","n":10187267,"d":8,"queries":3262,"bits_per_box":50.59,"mem_bytes_per_box":6.519,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":110.825,"prof_joined":47.407,"near":8.936,"packed_pages":110.825,"packed_joined":47.407,"packed_near":8.936,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":315.768,"either_joined":75.039,"either_near":9.769,"open":0.0,"wrong":0,"kept":"cache places 15728; used after the log 15728; after the test 15728; pages of the file 28735","code_build_s":76.954,"order_s":7.39,"price":0,"answers":0.0},{"method":"R:packed:64:3.443","n":10187267,"d":8,"queries":3262,"bits_per_box":27.54,"mem_bytes_per_box":3.638,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":389.632,"prof_joined":114.97,"near":15.028,"packed_pages":389.632,"packed_joined":114.97,"packed_near":15.028,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":663.013,"either_joined":118.402,"either_near":15.321,"open":0.0,"wrong":0,"kept":"cache places 8563; used after the log 8563; after the test 8563; pages of the file 28735","code_build_s":0.0,"order_s":7.39,"price":0,"answers":0.0},{"method":"Z:zone:6.519:rows:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":52.15,"mem_bytes_per_box":6.519,"dir_bytes_per_box":6.519,"row_bytes_per_box":11.455,"col_bytes_per_box":0.0,"prof_pages":116.406,"prof_joined":24.09,"near":6.182,"packed_pages":116.406,"packed_joined":24.09,"packed_near":6.182,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 15391; used after the log 15391; after the test 15391; pages of the file 28490","code_build_s":21.537,"order_s":11.25,"price":0,"answers":0.0},{"method":"Z:zone:3.638:cols:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":29.1,"mem_bytes_per_box":3.638,"dir_bytes_per_box":3.638,"row_bytes_per_box":18.703,"col_bytes_per_box":0.0,"prof_pages":166.973,"prof_joined":65.219,"near":20.788,"packed_pages":166.973,"packed_joined":65.219,"packed_near":20.788,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"cols:512:Q1; cache places 7671; used after the log 7671; after the test 7671; pages of the file 46516","code_build_s":20.752,"order_s":11.09,"price":0,"answers":0.0},{"method":"K:crtree:6.519","n":10187267,"d":8,"queries":3262,"bits_per_box":52.15,"mem_bytes_per_box":6.519,"dir_bytes_per_box":6.519,"row_bytes_per_box":17.18,"col_bytes_per_box":0.0,"prof_pages":285.759,"prof_joined":98.394,"near":16.006,"packed_pages":285.759,"packed_joined":98.394,"packed_near":16.006,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":5075.365,"wrong":0,"kept":"alpha=0.5;b=8;pack=2; cache places 16145; used after the log 16145; after the test 16145; pages of the file 42728","code_build_s":116.204,"order_s":0.0,"price":0,"answers":185627.63},{"method":"K:crtree:3.638","n":10187267,"d":8,"queries":3262,"bits_per_box":29.1,"mem_bytes_per_box":3.638,"dir_bytes_per_box":3.638,"row_bytes_per_box":17.381,"col_bytes_per_box":0.0,"prof_pages":1652.532,"prof_joined":215.509,"near":19.856,"packed_pages":1652.532,"packed_joined":215.509,"packed_near":19.856,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":10566.975,"wrong":0,"kept":"alpha=0;b=8;pack=2; cache places 8979; used after the log 8979; after the test 8979; pages of the file 43228","code_build_s":41.143,"order_s":0.0,"price":0,"answers":185627.63},{"method":"P:auto:46:b","n":10187267,"d":8,"queries":3262,"bits_per_box":45.93,"mem_bytes_per_box":6.519,"dir_bytes_per_box":0.543,"row_bytes_per_box":9.767,"col_bytes_per_box":15.298,"prof_pages":274.137,"prof_joined":180.975,"near":47.162,"packed_pages":158.678,"packed_joined":90.736,"packed_near":19.548,"col_pages":103.775,"col_joined":51.409,"col_near":14.314,"either_pages":4384.172,"either_joined":443.246,"either_near":84.951,"open":603.699,"wrong":0,"kept":"cols; pages per logged query: rows 198.164, columns 106.098","code_build_s":11.806,"order_s":2.81,"price":3.383e-07,"answers":185627.63},{"method":"P:auto:23:b","n":10187267,"d":8,"queries":3262,"bits_per_box":22.89,"mem_bytes_per_box":3.638,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.9,"col_bytes_per_box":16.229,"prof_pages":1171.097,"prof_joined":408.756,"near":55.064,"packed_pages":428.204,"packed_joined":135.448,"packed_near":23.001,"col_pages":202.93,"col_joined":74.597,"col_near":23.727,"either_pages":4443.243,"either_joined":422.7,"either_near":89.177,"open":7068.979,"wrong":0,"kept":"cols; pages per logged query: rows 165.093, columns 103.832","code_build_s":10.225,"order_s":3.0,"price":1.398e-05,"answers":185627.63},{"method":"H:auto:46:b","n":10187267,"d":8,"queries":3262,"bits_per_box":45.82,"mem_bytes_per_box":6.505,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.295,"col_bytes_per_box":15.74,"prof_pages":423.428,"prof_joined":200.099,"near":37.881,"packed_pages":191.089,"packed_joined":76.475,"packed_near":15.804,"col_pages":82.695,"col_joined":43.621,"col_near":12.351,"either_pages":3963.817,"either_joined":316.631,"either_near":61.304,"open":1881.576,"wrong":0,"kept":"cols; pages per logged query: rows 135.587, columns 64.082","code_build_s":6.147,"order_s":1.8,"price":2.39e-06,"answers":185627.63},{"method":"H:auto:23:b","n":10187267,"d":8,"queries":3262,"bits_per_box":22.99,"mem_bytes_per_box":3.651,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.41,"col_bytes_per_box":15.74,"prof_pages":976.933,"prof_joined":330.323,"near":64.71,"packed_pages":367.794,"packed_joined":143.931,"packed_near":25.282,"col_pages":211.382,"col_joined":101.757,"col_near":24.288,"either_pages":4086.865,"either_joined":392.896,"either_near":78.196,"open":7536.798,"wrong":0,"kept":"cols; pages per logged query: rows 210.037, columns 131.491","code_build_s":0.597,"order_s":1.8,"price":6.069e-05,"answers":185627.63},{"method":"R:packed:64:1.577","n":10187267,"d":8,"queries":3262,"bits_per_box":12.62,"mem_bytes_per_box":1.772,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":672.926,"prof_joined":167.811,"near":17.933,"packed_pages":672.926,"packed_joined":167.811,"packed_near":17.933,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":1005.324,"either_joined":161.919,"either_near":18.45,"open":0.0,"wrong":0,"kept":"cache places 3922; used after the log 3922; after the test 3922; pages of the file 28735","code_build_s":5.723,"order_s":8.34,"price":0,"answers":0.0},{"method":"R:packed:64:2.056","n":10187267,"d":8,"queries":3262,"bits_per_box":16.45,"mem_bytes_per_box":2.251,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":591.484,"prof_joined":153.39,"near":16.948,"packed_pages":591.484,"packed_joined":153.39,"packed_near":16.948,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":907.195,"either_joined":151.517,"either_near":17.532,"open":0.0,"wrong":0,"kept":"cache places 5113; used after the log 5113; after the test 5113; pages of the file 28735","code_build_s":0.0,"order_s":8.34,"price":0,"answers":0.0},{"method":"R:packed:64:4.949","n":10187267,"d":8,"queries":3262,"bits_per_box":39.59,"mem_bytes_per_box":5.144,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":223.109,"prof_joined":78.616,"near":11.576,"packed_pages":223.109,"packed_joined":78.616,"packed_near":11.576,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":456.914,"either_joined":93.42,"either_near":11.679,"open":0.0,"wrong":0,"kept":"cache places 12308; used after the log 12308; after the test 12308; pages of the file 28735","code_build_s":0.0,"order_s":8.34,"price":0,"answers":0.0},{"method":"R:packed:64:9.179","n":10187267,"d":8,"queries":3262,"bits_per_box":73.43,"mem_bytes_per_box":9.374,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":22.035,"prof_joined":11.948,"near":3.835,"packed_pages":22.035,"packed_joined":11.948,"packed_near":3.835,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":104.268,"either_joined":37.176,"either_near":6.115,"open":0.0,"wrong":0,"kept":"cache places 22829; used after the log 22829; after the test 22829; pages of the file 28735","code_build_s":0.0,"order_s":8.34,"price":0,"answers":0.0},{"method":"R:packed:64:11.558","n":10187267,"d":8,"queries":3262,"bits_per_box":92.43,"mem_bytes_per_box":11.749,"dir_bytes_per_box":0.195,"row_bytes_per_box":11.553,"col_bytes_per_box":0.0,"prof_pages":0.0,"prof_joined":0.0,"near":0.0,"packed_pages":0.606,"packed_joined":0.378,"packed_near":0.193,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"cache places 28735; used after the log 26524; after the test 28501; pages of the file 28735","code_build_s":0.0,"order_s":8.34,"price":0,"answers":0.0},{"method":"Z:zone:1.772:rows:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":14.17,"mem_bytes_per_box":1.772,"dir_bytes_per_box":1.772,"row_bytes_per_box":11.455,"col_bytes_per_box":0.0,"prof_pages":767.226,"prof_joined":85.735,"near":15.813,"packed_pages":767.226,"packed_joined":85.735,"packed_near":15.813,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 3585; used after the log 3585; after the test 3585; pages of the file 28490","code_build_s":14.657,"order_s":8.48,"price":0,"answers":0.0},{"method":"Z:zone:2.251:rows:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":18.01,"mem_bytes_per_box":2.251,"dir_bytes_per_box":2.251,"row_bytes_per_box":11.455,"col_bytes_per_box":0.0,"prof_pages":644.604,"prof_joined":79.035,"near":14.346,"packed_pages":644.604,"packed_joined":79.035,"packed_near":14.346,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 4776; used after the log 4776; after the test 4776; pages of the file 28490","code_build_s":0.0,"order_s":8.48,"price":0,"answers":0.0},{"method":"Z:zone:5.144:rows:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":41.15,"mem_bytes_per_box":5.144,"dir_bytes_per_box":5.144,"row_bytes_per_box":11.455,"col_bytes_per_box":0.0,"prof_pages":189.143,"prof_joined":34.542,"near":8.116,"packed_pages":189.143,"packed_joined":34.542,"packed_near":8.116,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 11971; used after the log 11971; after the test 11971; pages of the file 28490","code_build_s":0.0,"order_s":8.48,"price":0,"answers":0.0},{"method":"Z:zone:9.374:rows:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":74.99,"mem_bytes_per_box":9.374,"dir_bytes_per_box":9.374,"row_bytes_per_box":11.455,"col_bytes_per_box":0.0,"prof_pages":29.613,"prof_joined":8.078,"near":2.895,"packed_pages":30.014,"packed_joined":7.725,"packed_near":2.885,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 22492; used after the log 18501; after the test 22492; pages of the file 28490","code_build_s":0.0,"order_s":8.48,"price":0,"answers":0.0},{"method":"Z:zone:11.753:rows:0:Q1","n":10187267,"d":8,"queries":3262,"bits_per_box":94.02,"mem_bytes_per_box":11.753,"dir_bytes_per_box":11.753,"row_bytes_per_box":11.455,"col_bytes_per_box":0.0,"prof_pages":0.098,"prof_joined":0.09,"near":0.057,"packed_pages":3.034,"packed_joined":0.483,"packed_near":0.227,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 28409; used after the log 18501; after the test 28397; pages of the file 28490","code_build_s":0.0,"order_s":8.48,"price":0,"answers":0.0},{"method":"H:auto:18:k:0.6250","n":10187267,"d":8,"queries":3262,"bits_per_box":17.97,"mem_bytes_per_box":3.425,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.42,"col_bytes_per_box":0.0,"prof_pages":338.769,"prof_joined":138.204,"near":24.345,"packed_pages":0.0,"packed_joined":0.0,"packed_near":0.0,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":829.868,"either_joined":163.315,"either_near":26.825,"open":15575.833,"wrong":0,"kept":"","code_build_s":0.917,"order_s":1.8,"price":0.0001362,"answers":185627.63},{"method":"H:auto:37:k:1.1250","n":10187267,"d":8,"queries":3262,"bits_per_box":37.0,"mem_bytes_per_box":6.303,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.323,"col_bytes_per_box":0.0,"prof_pages":128.293,"prof_joined":51.979,"near":10.944,"packed_pages":0.0,"packed_joined":0.0,"packed_near":0.0,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":683.155,"either_joined":94.871,"either_near":16.672,"open":2454.878,"wrong":0,"kept":"","code_build_s":0.643,"order_s":1.8,"price":7.948e-06,"answers":185627.63},{"method":"P:auto:18:k:0.6250","n":10187267,"d":8,"queries":3262,"bits_per_box":17.88,"mem_bytes_per_box":3.414,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.978,"col_bytes_per_box":0.0,"prof_pages":380.739,"prof_joined":107.358,"near":20.242,"packed_pages":0.0,"packed_joined":0.0,"packed_near":0.0,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":946.603,"either_joined":144.718,"either_near":27.51,"open":11673.255,"wrong":0,"kept":"","code_build_s":8.197,"order_s":3.16,"price":2.46e-05,"answers":185627.63},{"method":"P:auto:37:k:1.1250","n":10187267,"d":8,"queries":3262,"bits_per_box":36.93,"mem_bytes_per_box":6.294,"dir_bytes_per_box":0.543,"row_bytes_per_box":9.892,"col_bytes_per_box":0.0,"prof_pages":127.083,"prof_joined":70.306,"near":16.55,"packed_pages":0.0,"packed_joined":0.0,"packed_near":0.0,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":787.454,"either_joined":150.328,"either_near":24.003,"open":1164.191,"wrong":0,"kept":"","code_build_s":5.096,"order_s":2.98,"price":5.82e-06,"answers":185627.63}]},"facts":{"gbif8":{"n":10187267,"d":8,"train":1264,"test":2948,"sha256":"089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560","sha256_test":"e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12","same_as_before":{"boxes":true,"queries":true,"n":true},"stream":3262,"different":2948,"counted":983,"repeated":314}},"stages":[["stream:gbif8",0,82],["main:gbif8",159,240],["own:gbif8",103,343],["curve:gbif8",35,378],["split:gbif8",74,452]],"stopped":[],"failed":[],"from_S":{"gbif8":{"L":92.42,"S4":23,"S2":46,"bare":{"46":{"tree":"R:packed:64:6.324","zone":"Z:zone:6.519:rows:0:Q1"},"23":{"tree":"R:packed:64:3.443","zone":"Z:zone:3.638:cols:0:Q1"},"8":{"tree":"R:packed:64:1.577","zone":"Z:zone:1.772:rows:0:Q1"},"12":{"tree":"R:packed:64:2.056","zone":"Z:zone:2.251:rows:0:Q1"},"35":{"tree":"R:packed:64:4.949","zone":"Z:zone:5.144:rows:0:Q1"},"69":{"tree":"R:packed:64:9.179","zone":"Z:zone:9.374:rows:0:Q1"},"92":{"tree":"R:packed:64:11.558","zone":"Z:zone:11.753:rows:0:Q1"}},"memory":{"46":6.519,"23":3.638,"8":1.772,"12":2.251,"35":5.144,"69":9.374,"92":11.753},"sha256":"089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560","sha256_test":"e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12","n":10187267,"d":8,"test":983},"ais9":{"L":146.21,"S4":37,"S2":73,"bare":{"73":{"tree":"R:packed:64:9.622","zone":"Z:zone:9.967:rows:0:H"},"37":{"tree":"R:packed:64:5.139","zone":"Z:zone:5.484:cols:0:Q1"},"9":{"tree":"R:packed:64:1.634","zone":"Z:zone:1.979:rows:0:H"},"18":{"tree":"R:packed:64:2.758","zone":"Z:zone:3.103:rows:0:H"},"55":{"tree":"R:packed:64:7.366","zone":"Z:zone:7.711:rows:0:H"},"110":{"tree":"R:packed:64:14.254","zone":"Z:zone:14.599:rows:0:H"},"146":{"tree":"R:packed:64:16.577","zone":"Z:zone:16.922:rows:0:H"}},"memory":{"73":9.967,"37":5.484,"9":1.979,"18":3.103,"55":7.711,"110":14.599,"146":16.922},"sha256":"2e84dc2a182ab74cac8313f48d9df2501f72a023aa98cbece934d916a20a6b6a","sha256_test":"7f94e2095ddc326d699daf35324054e60d49b060cd5d541e69e1be5003a0e00c","n":7800669,"d":9,"test":720},"ais9s":{"L":147.26,"S4":37,"S2":74,"bare":{"74":{"tree":"R:packed:64:9.744","zone":"Z:zone:10.092:rows:0:H"},"37":{"tree":"R:packed:64:5.111","zone":"Z:zone:5.459:rows:0:H"}},"memory":{"74":10.092,"37":5.459},"sha256":"2e84dc2a182ab74cac8313f48d9df2501f72a023aa98cbece934d916a20a6b6a","sha256_test":"d31fffb27faca2bbd8f0aae07c551d460d41e81f2b46a2690bd8b90153494f33","n":7800669,"d":9,"test":720},"ais_tw17":{"L":354.56,"S4":89,"S2":177,"bare":{"177":{"tree":"R:packed:64:22.239","zone":"Z:zone:23.782:rows:0:R"},"89":{"tree":"R:packed:64:11.210","zone":"Z:zone:12.753:rows:0:R"}},"memory":{"177":23.782,"89":12.753},"sha256":"0792bc18e1d6493a5d1dc92d9e377f9a347c94276a2a788a740b8bb5ae190007","sha256_test":"47ef0cc08b6943b9b58eecc3e480aee84f80c53e11b1a7dc686c7380298ad56e","n":3656104,"d":17,"test":210},"gull_f":{"L":238.36,"S4":60,"S2":119,"bare":{"119":{"tree":"R:packed:64:15.173","zone":"Z:zone:15.613"},"60":{"tree":"R:packed:64:7.764","zone":"Z:zone:8.204"},"15":{"tree":"R:packed:64:2.097","zone":"Z:zone:2.537"},"30":{"tree":"R:packed:64:3.998","zone":"Z:zone:4.438"},"89":{"tree":"R:packed:64:11.401","zone":"Z:zone:11.841"},"179":{"tree":"R:packed:64:21.131","zone":"Z:zone:21.571"},"238":{"tree":"R:packed:64:21.131","zone":"Z:zone:21.571"}},"memory":{"119":15.613,"60":8.204,"15":2.537,"30":4.438,"89":11.841,"179":21.571,"238":21.571},"sha256":"f58b65babc08f605cd9059b1d25b4b3eade88740a29c36ad4d137768a5aadb12","sha256_test":"523c225ccd07b8e84fd3c76cd04bbf296a486a26c3d02b75aa0cc4b3c98cd939","n":89631,"d":6,"test":600},"gull_g":{"L":238.36,"S4":60,"S2":119,"bare":{"119":{"tree":"R:packed:64:15.177","zone":"Z:zone:15.617"},"60":{"tree":"R:packed:64:7.752","zone":"Z:zone:8.192"}},"memory":{"119":15.617,"60":8.192},"sha256":"f58b65babc08f605cd9059b1d25b4b3eade88740a29c36ad4d137768a5aadb12","sha256_test":"3acea023d0c904cb3bc015f1a6769bdf77d46b9df938c3be73d547c23a0b855f","n":89631,"d":6,"test":600},"gull_h":{"L":237.63,"S4":59,"S2":119,"bare":{"119":{"tree":"R:packed:64:15.177","zone":"Z:zone:15.617"},"59":{"tree":"R:packed:64:7.644","zone":"Z:zone:8.084"}},"memory":{"119":15.617,"59":8.084},"sha256":"f58b65babc08f605cd9059b1d25b4b3eade88740a29c36ad4d137768a5aadb12","sha256_test":"09ccbfecad4fdcaff40bebc8b5e369b8a1b00ea88a254f42b466a8e54b72a124","n":89631,"d":6,"test":600}},"fill":5,"seconds":452,"answers_that_differ":{"gbif8|K:colscan8:22.519":0,"gbif8|K:colscan8:19.638":0,"gbif8|K:qdtree:6.519":0,"gbif8|K:qdtree:3.638":0,"gbif8|K:zonemap:6.519":0,"gbif8|K:zonemap:3.638":0,"gbif8|K:crtree:6.519":0,"gbif8|K:crtree:3.638":0,"gbif8|P:auto:46:b":0,"gbif8|P:auto:23:b":0,"gbif8|H:auto:46:b":0,"gbif8|H:auto:23:b":0,"gbif8|H:auto:18:k:0.6250":0,"gbif8|H:auto:37:k:1.1250":0,"gbif8|P:auto:18:k:0.6250":0,"gbif8|P:auto:37:k:1.1250":0},"wrong":{"gbif8":0}}}
+===RESULT_JSON_END===
