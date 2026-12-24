@@ -1,0 +1,16 @@
+T1 open counted with multiplicity: O <= U <= kappa O               cases     46912  violations    0  
+T1 R and U fall when a bound gets a bit                            cases     46912  violations    0  
+T1 R and U supermodular                                            cases     46912  violations    0  
+   (one coordinate alone may gain more from the second bit than from the first: 12432 times, so the lattice form is needed)
+T1 greedy with jumps reaches 1 - 1/e of the best saving            cases      1878  violations    0  worst ratio seen 0.750; one bit at a time: 0.000
+T1b coverage instance: boxes not rejected = elements not covered   cases       300  violations    0  
+T2 greedy = best whole-number allocation                           cases       600  violations    0  
+T2 price rule = best allocation for the bits it uses               cases       448  violations    0  
+T2 whole bits lose at most Specht(2) = 1.0615 against real bits    cases     20000  violations    0  largest loss seen 1.0614
+T3 any partition into 2^S cells >= bound (K = 2, local search)     cases     90000  violations    0  best ratio to the bound found 1.0000
+T3 variable-length codes >= bound at their mean length             cases      4000  violations    0  lowest ratio 1.0000
+T4 open boxes / optimum = AM(r) / GM(r), r = true / assumed weight cases      5000  violations    0  
+T4 weights wrong by at most 2 either way cost at most Specht(4) = 1.2637 cases      5000  violations    0  
+T5 bits of the second corner <= ceil(log2(ceil(V/delta) + 2))      cases      4000  violations    0  
+T5 its cell lies in the interval that the search uses              cases      4000  violations    0  
+RESULT: PASS

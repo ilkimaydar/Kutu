@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kutu"
+version = "0.1.0"
+description = "finds all boxes that meet a query box, with few bits per box"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE*", "THIRD_PARTY*"]
+authors = [{name = "Ilkim Aydar"}]
+keywords = ["bounding boxes", "multidimensional index", "range search", "compression", "R-tree"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.7", "scipy>=1.10"]
+
+[project.urls]
+Homepage = "https://github.com/ilkimaydar/Kutu"
+Repository = "https://github.com/ilkimaydar/Kutu"
+Demo = "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
+
+[tool.setuptools]
+packages = ["kutu"]
+
+[tool.setuptools.package-data]
+"kutu" = ["engine/*.cpp", "engine/*.hpp", "engine/kit/*.cpp", "engine/kit/*.hpp", "data/*"]

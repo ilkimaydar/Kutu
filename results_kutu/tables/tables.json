@@ -1,0 +1,674 @@
+[
+ {
+  "name": "datasets",
+  "source": "datasets.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Data set"
+   },
+   {
+    "field": "what",
+    "head": "One box is"
+   },
+   {
+    "field": "boxes_million",
+    "head": "Million boxes",
+    "format": ".1f"
+   },
+   {
+    "field": "dims",
+    "head": "Dims.",
+    "format": "d"
+   },
+   {
+    "field": "asked",
+    "head": "Limited",
+    "format": "d"
+   },
+   {
+    "field": "queries",
+    "head": "Queries",
+    "format": ",d"
+   },
+   {
+    "field": "limited_per_query",
+    "head": "Per query",
+    "format": ".1f"
+   },
+   {
+    "field": "who",
+    "head": "Whose queries"
+   }
+  ],
+  "where": {
+   "place": "article"
+  }
+ },
+ {
+  "name": "table main",
+  "source": "table_main.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Data set",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Mem."
+   },
+   {
+    "field": "equal",
+    "head": "Equal",
+    "format": "sig3"
+   },
+   {
+    "field": "code",
+    "head": "One weight",
+    "format": "sig3"
+   },
+   {
+    "field": "crtree",
+    "head": "CR-tree",
+    "format": "sig3"
+   },
+   {
+    "field": "blocks",
+    "head": "Query blocks",
+    "format": "sig3"
+   },
+   {
+    "field": "zonemaps",
+    "head": "Zone maps",
+    "format": "sig3"
+   },
+   {
+    "field": "bare",
+    "head": "No codes",
+    "format": "sig3"
+   },
+   {
+    "field": "ours",
+    "head": "Price",
+    "format": "sig3"
+   },
+   {
+    "field": "hilbert",
+    "head": "Curve",
+    "format": "sig3"
+   },
+   {
+    "field": "over_code",
+    "head": "best other code",
+    "format": ".2f",
+    "interval": [
+     "over_code_low",
+     "over_code_high"
+    ]
+   },
+   {
+    "field": "over_bare",
+    "head": "no codes",
+    "format": ".2f",
+    "interval": [
+     "over_bare_low",
+     "over_bare_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "set"
+  },
+  "groups": [
+   {
+    "head": "Other codes",
+    "columns": [
+     "equal",
+     "code"
+    ]
+   },
+   {
+    "head": "Published indexes",
+    "columns": [
+     "crtree",
+     "blocks",
+     "zonemaps"
+    ]
+   },
+   {
+    "head": "Ours, by",
+    "columns": [
+     "ours",
+     "hilbert"
+    ]
+   },
+   {
+    "head": "Ours by price / other, 95% interval",
+    "columns": [
+     "over_code",
+     "over_bare"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "cost",
+  "source": "cost.csv",
+  "columns": [
+   {
+    "field": "what",
+    "head": "Step or part"
+   },
+   {
+    "field": "ships",
+    "head": "Ship tracks",
+    "format": "sig2"
+   },
+   {
+    "field": "gbif",
+    "head": "GBIF, 50 million",
+    "format": "sig2"
+   }
+  ]
+ },
+ {
+  "name": "bench",
+  "source": "bench.csv",
+  "columns": [
+   {
+    "field": "dims",
+    "head": "Dimensions",
+    "merge": true
+   },
+   {
+    "field": "limited",
+    "head": "Limited dimensions"
+   },
+   {
+    "field": "cells",
+    "head": "Settings",
+    "format": "d"
+   },
+   {
+    "field": "best",
+    "head": "Best single method"
+   },
+   {
+    "field": "best_ratio",
+    "head": "Its ratio",
+    "format": ".2f"
+   },
+   {
+    "field": "qdtree",
+    "head": "Query-driven blocks",
+    "format": ".2f"
+   },
+   {
+    "field": "crtree",
+    "head": "CR-tree",
+    "format": ".2f"
+   },
+   {
+    "field": "colscan8",
+    "head": "Byte scan",
+    "format": ".2f"
+   },
+   {
+    "field": "three",
+    "head": "Best of the three",
+    "format": ".2f"
+   }
+  ],
+  "rules_after": {
+   "field": "dims"
+  }
+ },
+ {
+  "name": "S fixed",
+  "source": "S_fixed.csv",
+  "columns": [
+   {
+    "field": "comparison",
+    "head": "Comparison"
+   },
+   {
+    "field": "criterion",
+    "head": "Criterion"
+   },
+   {
+    "field": "gbif",
+    "head": "GBIF",
+    "format": ".2f",
+    "interval": [
+     "gbif_low",
+     "gbif_high"
+    ]
+   },
+   {
+    "field": "ships",
+    "head": "Ship tracks",
+    "format": ".2f",
+    "interval": [
+     "ships_low",
+     "ships_high"
+    ]
+   },
+   {
+    "field": "windows",
+    "head": "Ship windows",
+    "format": ".2f",
+    "interval": [
+     "windows_low",
+     "windows_high"
+    ]
+   },
+   {
+    "field": "gulls",
+    "head": "Gull tracks",
+    "format": ".2f",
+    "interval": [
+     "gulls_low",
+     "gulls_high"
+    ]
+   },
+   {
+    "field": "outcome",
+    "head": "Outcome"
+   }
+  ]
+ },
+ {
+  "name": "S rules",
+  "source": "S_rules.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Rule"
+   },
+   {
+    "field": "gbif_4",
+    "head": "GBIF, 1/4",
+    "format": "sig3"
+   },
+   {
+    "field": "gbif_2",
+    "head": "GBIF, 1/2",
+    "format": "sig3"
+   },
+   {
+    "field": "ships_4",
+    "head": "Ship tracks, 1/4",
+    "format": "sig3"
+   },
+   {
+    "field": "ships_2",
+    "head": "Ship tracks, 1/2",
+    "format": "sig3"
+   },
+   {
+    "field": "windows_4",
+    "head": "Windows, 1/4",
+    "format": "sig3"
+   },
+   {
+    "field": "windows_2",
+    "head": "Windows, 1/2",
+    "format": "sig3"
+   },
+   {
+    "field": "gulls_4",
+    "head": "Gulls, 1/4",
+    "format": "sig3"
+   },
+   {
+    "field": "gulls_2",
+    "head": "Gulls, 1/2",
+    "format": "sig3"
+   }
+  ]
+ },
+ {
+  "name": "S same",
+  "source": "S_same.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Data set",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Memory"
+   },
+   {
+    "field": "ours",
+    "head": "Ours",
+    "format": "sig3"
+   },
+   {
+    "field": "code",
+    "head": "One weight per dimension",
+    "format": "sig3"
+   },
+   {
+    "field": "over_code",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "over_code_low",
+     "over_code_high"
+    ]
+   },
+   {
+    "field": "equal",
+    "head": "Equal bits",
+    "format": "sig3"
+   },
+   {
+    "field": "over_equal",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "over_equal_low",
+     "over_equal_high"
+    ]
+   },
+   {
+    "field": "bare",
+    "head": "No codes",
+    "format": "sig3"
+   },
+   {
+    "field": "over_bare",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "over_bare_low",
+     "over_bare_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "set"
+  }
+ },
+ {
+  "name": "S requests",
+  "source": "S_requests.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Data set",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Mem."
+   },
+   {
+    "field": "equal",
+    "head": "Equal bits",
+    "format": "sig3"
+   },
+   {
+    "field": "code",
+    "head": "One weight",
+    "format": "sig3"
+   },
+   {
+    "field": "bare",
+    "head": "No codes",
+    "format": "sig3"
+   },
+   {
+    "field": "crtree",
+    "head": "CR-tree",
+    "format": "sig3"
+   },
+   {
+    "field": "blocks",
+    "head": "Query blocks",
+    "format": "sig3"
+   },
+   {
+    "field": "zonemaps",
+    "head": "Zone maps",
+    "format": "sig3"
+   },
+   {
+    "field": "ours",
+    "head": "Ours",
+    "format": "sig3"
+   },
+   {
+    "field": "hilbert",
+    "head": "Ours, curve",
+    "format": "sig3"
+   },
+   {
+    "field": "over_code",
+    "head": "Ours / best other code",
+    "format": ".2f",
+    "interval": [
+     "over_code_low",
+     "over_code_high"
+    ]
+   },
+   {
+    "field": "over_bare",
+    "head": "Ours / no codes",
+    "format": ".2f",
+    "interval": [
+     "over_bare_low",
+     "over_bare_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "set"
+  }
+ },
+ {
+  "name": "S limited",
+  "source": "S_limited.csv",
+  "columns": [
+   {
+    "field": "requests",
+    "head": "Requests"
+   },
+   {
+    "field": "number",
+    "head": "Number",
+    "format": "d"
+   },
+   {
+    "field": "code_4",
+    "head": "Best other code, 1/4",
+    "format": ".2f",
+    "interval": [
+     "code_4_low",
+     "code_4_high"
+    ]
+   },
+   {
+    "field": "code_2",
+    "head": "Best other code, 1/2",
+    "format": ".2f",
+    "interval": [
+     "code_2_low",
+     "code_2_high"
+    ]
+   },
+   {
+    "field": "bare_4",
+    "head": "No codes, 1/4",
+    "format": ".2f",
+    "interval": [
+     "bare_4_low",
+     "bare_4_high"
+    ]
+   },
+   {
+    "field": "bare_2",
+    "head": "No codes, 1/2",
+    "format": ".2f",
+    "interval": [
+     "bare_2_low",
+     "bare_2_high"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "S sweeps",
+  "source": "S_sweeps.csv",
+  "columns": [
+   {
+    "field": "property",
+    "head": "Property",
+    "merge": true
+   },
+   {
+    "field": "value",
+    "head": "Value"
+   },
+   {
+    "field": "ours",
+    "head": "Ours",
+    "format": "sig3"
+   },
+   {
+    "field": "other",
+    "head": "Best other code",
+    "format": "sig3"
+   },
+   {
+    "field": "over_best",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "over_best_low",
+     "over_best_high"
+    ]
+   },
+   {
+    "field": "equal",
+    "head": "Equal bits",
+    "format": "sig3"
+   },
+   {
+    "field": "over_equal",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "over_equal_low",
+     "over_equal_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "property"
+  }
+ },
+ {
+  "name": "milliseconds per counting query from a cold disk, memory about half of the packed size",
+  "source": "cold_now.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Boxes",
+    "merge": true
+   },
+   {
+    "field": "name",
+    "head": "Index"
+   },
+   {
+    "field": "ms",
+    "head": "ms",
+    "format": "sig3",
+    "align": "r",
+    "interval": [
+     "ms_lo",
+     "ms_hi"
+    ]
+   },
+   {
+    "field": "ms_median",
+    "head": "Median",
+    "format": "sig3",
+    "align": "r"
+   },
+   {
+    "field": "requests",
+    "head": "Reads",
+    "format": "sig3",
+    "align": "r"
+   }
+  ]
+ },
+ {
+  "name": "the order of the boxes, with the bits of our index",
+  "source": "orders.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Boxes",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Memory / packed size",
+    "merge": true
+   },
+   {
+    "field": "order",
+    "head": "Order"
+   },
+   {
+    "field": "pages",
+    "head": "Pages",
+    "format": "sig3",
+    "align": "r"
+   },
+   {
+    "field": "pages_by_price",
+    "head": "Pages, grouped by price",
+    "format": "sig3",
+    "align": "r"
+   },
+   {
+    "field": "ratio",
+    "head": "Ratio",
+    "format": ".2f",
+    "align": "r",
+    "interval": [
+     "low",
+     "high"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a log about other questions, ship tracks",
+  "source": "change_pages.csv",
+  "columns": [
+   {
+    "field": "share",
+    "head": "Memory / packed size",
+    "merge": true
+   },
+   {
+    "field": "bar",
+    "head": "Index and log"
+   },
+   {
+    "field": "pages",
+    "head": "Pages per query",
+    "format": "sig3",
+    "align": "r"
+   }
+  ]
+ }
+]

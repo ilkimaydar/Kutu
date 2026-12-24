@@ -1,0 +1,19 @@
+file	sha256 of the file as it was used	difference
+DATA_SOURCES.md	fafe6e9247d4cd3f0ff4c8c1a2194cf9deead10e7e56597c38089accd1788731	words replaced in comments and texts, the program is the same
+README.md	1cd78f060e2668f2fa38e9142920156aa8e8b37899c71e310dfa10de79220ef2	front page of the experiments, written for the public repository
+code/PLAN_SHORT.md	afdd937edbdaca42def4300830dae705e413e32325beb2fe9c1586b8576f219f	words replaced in comments and texts, the program is the same
+code/eval_short.py	8445e6fad0efb8b69c7a41a03d75b880e7e9f6f30fd87bc56487222e5f79ea50	words replaced in comments and texts, the program is the same
+code/extra_short.py	9ff076a3d1b27305ed772c3421a34ecd683dc54ba35a1b9a3e2c586e0e15163f	changed: folder of this repository
+code/keys_short.py	ce2f2d98a335e4ebc98dd2577ca81987011c342d55d7769f1e1a0dfd12309704	changed: folder of this repository
+code/kit/core.hpp	ce9bc3d22f28e576e23657d8531bbfe78abf5c7a76f0428d747e3694da0317ef	words replaced in comments and texts, the program is the same
+code/kit/grid2l.cpp	15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60cc189	words replaced in comments and texts, the program is the same
+code/kit/hint.cpp	09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b	words replaced in comments and texts, the program is the same
+code/kit/pagestore.hpp	612bc8e1750fc49f9f1c2fe5672252c8fcabe71c1d393bfc0a92fa21472d4bdd	words replaced in comments and texts, the program is the same
+code/kit/zonemap.cpp	e3010f216f9cdea30ad26b637da3ac11ed4c08887f1ae32fd3bf20906e640188	words replaced in comments and texts, the program is the same
+code/prep.py	505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc	words replaced in comments and texts, the program is the same
+code/prep_gulls.py	0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3	changed: the three functions that it needs stand in gulls.py; the same
+code/running_case/case.cpp	80ffa4e6ad5c50cb523c78a3c81d3349e7cf14c1410200f18d079a20334a8fd4	words replaced in comments and texts, the program is the same
+code/running_case/run.py	1932469e25eda7c433b5738bd6e395301c9c75dc7dcc418d8af95363d1a27665	changed: words of a message
+code/tobin.py	a8a77767bfdecfa1757a84e45f8396df40e75bdf97818791f08eed8d8039dff4	changed: folder of the data
+results/RUNS.md	d1e56cb6b40b0751b4d674c29621b5e607bf611a10b9083ea20a0729883eacf8	words replaced in comments and texts, the program is the same
+results/csv/keys.json	4d9f51e852770c2c672837366674d7eba01d96d4b4058bd6cac4fb541e188d2f	words replaced in comments and texts, the program is the same

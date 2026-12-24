@@ -1,0 +1,30 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3",
+ "made-up data if set": [],
+ "runs": [
+  {
+   "name": "S1a",
+   "what": "pages per query, GBIF records and requests",
+   "command": "cd code; bash goS.sh gbif \"thin:gbif8:3,main:gbif8,parts:gbif8,years:gbif8,older:gbif8,curve:gbif8,floors:gbif8\" 26.5",
+   "minutes": 27.6
+  },
+  {
+   "name": "S1b",
+   "what": "the same, ship tracks and ship windows",
+   "command": "cd code; bash goS.sh ais \"main:ais9,main:ais9s,main:ais_tw17,parts:ais9,parts:ais9s,dims:ais9,older:ais9,older:ais9s,older:ais_tw17,curve:ais9,growth:ais9,floors:ais9,floors:ais9s\" 26.5",
+   "minutes": 27.7
+  },
+  {
+   "name": "S3",
+   "what": "the same, gull tracks and synthetic boxes",
+   "command": "cd code; bash goS.sh gulls \"main:gull_f,main:gull_g,main:gull_h,parts:gull_f,parts:gull_g,parts:gull_h,older:gull_f,older:gull_g,older:gull_h,curve:gull_f,growth:gull_f,ends:-,floors:gull_f,floors:gull_g,floors:gull_h\" 26.5",
+   "minutes": 26.4
+  },
+  {
+   "name": "S2",
+   "what": "milliseconds per query from a cold disk",
+   "command": "cd code; bash goS2.sh",
+   "minutes": 16.4
+  }
+ ]
+}

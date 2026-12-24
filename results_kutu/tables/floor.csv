@@ -1,0 +1,7 @@
+set,share,rule,method,open_tests,floor,floor_unsorted,floor_apart,open_boxes,parts,status
+GBIF records,1/2,ours,P:auto:46,535.053,463.205,463.205,463.211,512.08,1,final
+GBIF records,1/2,equal,B:eqv:46,55019.255,318.245,318.245,381.896,33438.948,1,final
+GBIF records,1/2,code,H:col2:46,1637.635,459.68,459.68,459.688,1433.313,1,final
+GBIF records,1/4,ours,P:auto:23,8250.075,503.326,877.251,2429.102,5123.173,1,final
+GBIF records,1/4,equal,B:eqv:23,155212.919,467.316,854.241,2799.68,80629.58,1,final
+GBIF records,1/4,code,H:col2:23,26077.928,500.26,807.298,1806.595,16886.389,1,final

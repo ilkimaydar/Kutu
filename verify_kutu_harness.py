@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Checks the software: self test, sources equal to those of the experiments, every published method against a loop over all boxes, tables and figures from the result files.
+Four to six minutes, most of it for the compiler."""
+import importlib
+import os
+import pkgutil
+import subprocess
+import sys
+import tempfile
+
+import numpy as np
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DONE = []
+
+
+def check(name, good, more=""):
+    DONE.append(bool(good))
+    print(f"{'PASS' if good else 'FAIL'}  {name} {more}", flush=True)
+
+
+def run(*cmd, cwd=ROOT):
+    return subprocess.run([sys.executable, "-B", *cmd], cwd=cwd, capture_output=True, text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"))
+
+
+def text(*p):
+    with open(os.path.join(ROOT, *p), encoding="utf-8") as f:
+        return f.read()
+
+
+def main():
+    r = run("-m", "kutu.selftest")
+    check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1] + r.stderr[-400:])
+    r = run("sync_metadata.py", "--check")
+    check("name, author, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
+    import kutu as package
+    names = [m.name for m in pkgutil.walk_packages(package.__path__, "kutu.") if not m.name.endswith("selftest")]
+    check("every module of the package can be loaded", all(importlib.import_module(n) for n in names), f"{len(names)} modules")
+    files = ["boxbits.hpp", "bbcli.cpp", *sorted("kit/" + f for f in os.listdir(os.path.join(ROOT, "study", "code", "kit")))]
+    same = [f for f in files if text("kutu", "engine", f) == text("study", "code", f)]
+    check("C++ sources equal those of the experiments", len(same) == len(files), f"{len(same)} files")
+    g = np.random.default_rng(5)
+    low = g.random((30_000, 4), dtype=np.float32)
+    high = low + g.exponential(0.01, low.shape).astype(np.float32)
+    ask = lambda k: [{0: (x, x + 0.03), 3: (y, y + 0.1)} for x, y in g.random((k, 2))]      # noqa: E731
+    log, later = ask(120), ask(60)
+    for relation in ("intersects", "inside"):
+        R = package.compare(low, high, log, later, bits=32, relation=relation)
+        check(f"{relation}: {len(R)} methods against a loop over all boxes", len(R) == len(package.METHODS) and not any(r["wrong answers"] for r in R), "; ".join(f"{r['method']} {r['pages per query']:.1f}" for r in R) + " pages per query")
+    lib = package.Index(low, high, log, bits=32).search(later, ids=False)
+    check("the library finds as many boxes as the loop", abs(lib.counts.mean() - _answers(package, low, high, log, later)) < 0.006, f"{lib.counts.mean():.2f} boxes per query")
+    with tempfile.TemporaryDirectory() as d:
+        r = run("export_kutu_tables.py", "--out", d)
+        check("tables", r.returncode == 0 and os.path.getsize(os.path.join(d, "tables.md")) > 300, r.stdout.strip())
+        check("tables equal the stored ones", open(os.path.join(d, "tables.md"), encoding="utf-8").read() == text("results_kutu", "tables", "tables.md"))
+        r = run("plot_kutu_figures.py", "--out", d)
+        check("figures", r.returncode == 0, f"{sum(f.endswith('.pdf') for f in os.listdir(d))} drawn" + (r.stdout[-600:] + r.stderr[-600:] if r.returncode else ""))
+    print(f"{sum(DONE)} of {len(DONE)} checks passed")
+    return 0 if all(DONE) else 1
+
+
+def _answers(package, low, high, log, later):
+    """boxes per query by the loop, in double precision"""
+    l, h = low.astype(float), high.astype(float)
+    return float(np.mean([np.logical_and.reduce([(l[:, j] <= b) & (h[:, j] >= a) for j, (a, b) in q.items()]).sum() for q in later]))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

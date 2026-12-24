@@ -1,0 +1,3 @@
+set,boxes,build_ours_s,build_code_s,build_equal_s,build_tree_s,build_zone_s,memory_ours_bytes,disk_ours_bytes,packed_bytes,packed_bits,budget_bits,uncompressed_bytes,memory_ours_gb,uncompressed_gb,filler_s,recounted,recount_differs,threads,status
+Ship tracks,7800669,19.5,11.4,9.2,10.0,3.1,9.73,13.132,18.978,151.824,73,72,0.07590050937000001,0.561648168,152.2,16,0,8,final
+"GBIF, 50 million",50000000,65.1,8.1,4.9,62.2,25.1,7.35,14.313,11.299,90.392,53,64,0.3675,3.2,218.8,16,0,8,final

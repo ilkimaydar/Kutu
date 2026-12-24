@@ -1,0 +1,9 @@
+what,ships,gbif,status
+"Building, bits by cuts (ours) (s)",19.5,65.1,final
+"Building, one weight, learned (s)",11.4,67.1,final
+"Building, one weight, counted (s)",1.7,8.1,final
+"Building, equal bits (s)",9.2,4.9,final
+"Building, R-tree (s)",10.0,62.2,final
+Codes and directory (bytes per box),9.73,7.35,final
+"Packed boxes, our order (bytes per box)",13.132,14.313,final
+"Packed boxes, R-tree (bytes per box)",18.978,11.299,final

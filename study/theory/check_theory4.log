@@ -1,0 +1,4 @@
+60 cases, 400 draws each: largest deviation 2.90 standard errors, 120 comparisons
+limit u -> 0: C/R 1.699999 rho 1.7
+limit m -> infinity: C/R 0.25 K_q / c 0.25
+PASS

@@ -1,0 +1,5 @@
+set,what,boxes,boxes_million,dims,asked,queries,limited_per_query,who,place,source,tag
+GBIF records,a species record with its uncertainty,10187267,10.187267,8,6,4212,2.022317188983856,users of GBIF,article,a file of ours,gbif8
+Ship tracks,a vessel between two reports,7800669,7.800669,9,7,1440,4.666666666666667,"speed regulation, and ours",article,a file of ours,ais9
+Ship windows,a vessel during 16 minutes,3656104,3.656104,17,5,300,5.0,"ours, from gate to gate",article,a file of ours,ais_tw17
+Gull tracks,a gull between two fixes,89631,0.089631,6,6,2568,3.6999999999999997,"ours, by period and region",article,draws.json,gulls

@@ -1,0 +1,7 @@
+T3 non-uniform densities, prefix codes                                   cases    3000 violations   0 lowest ratio 1.044
+C5 pair code above the bound and inside its bit limit (V >= 4 cells)     cases    4000 violations   0 largest ratio to the bound 1.632
+P7 convex along random segments                                          cases     400 violations   0 
+P7 best whole-number allocation >= relaxed optimum                       cases     120 violations   0 median ratio 1.0088, largest 1.0565
+S1 remark 3: two boxes, R = |E| + uncovered elements                     cases     300 violations   0 
+Specht s(2), s(4), s(16): 1.0615 1.2637 2.3943
+RESULT: PASS

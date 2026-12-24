@@ -1,0 +1,921 @@
+##### cell 1
+{
+ "job": "BOX-02b_cold_disk_100_million",
+ "archive_sha256": "12ae199f9b87d3b09b1f7003ab4d538527dfceebe099d110913afb2404768bfc",
+ "started_utc": "2026-12-24T04:02:10Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[    0.0] CPU(s):                                  8
+[    0.0] Model name:                              AMD EPYC 7B12
+[    0.0] L2 cache:                                2 MiB (4 instances)
+[    0.0] L3 cache:                                16 MiB (1 instance)
+[    0.0] Mem:              50           6          29           0          16          44
+[    0.0] overlay         226G  6.4G  220G   3% /
+[    0.1] g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[    0.1] 9be6e693e751bdacb2564ff84af184b49848fd11fdd3420190df6416a6c274d2  boxbits.hpp
+[    0.1] 7e1c135a0e42f5d18a8852656e753991d43e41fbb77e6b8f3811e8852e18121a  bbcli.cpp
+[    0.1] 9d7985da33394ed7b743e1cc0077ecac548defed6622d3867272f5b45ed61522  bbtest.cpp
+[    0.1] 879dfbd421f029de66d63cf485489c4c896004e4b2d74a4ff8b5c6d5217ec6b9  box_probe2.py
+[    0.1] fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+[    0.1] 2931bc972b63626ca5d89a66e02ef5979743d29df381518b4b430aa97a046612  engine_files.py
+[    0.1] 9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+[    0.1] b1b29e3c9bec43c64a4fa742ac44bc946c4deac2380efc16451be91101307c75  prep100.py
+[    0.1] 8ddc4b673b93ff435c96f53be4bde9e226207d6cc20542688ad91574fd39d143  prep.py
+[    0.1] 113f974c09f4b957dd5b490de943e681131b997f8be7946c314958b2ff6d30f6  run2b.py
+[    0.1] 5474da41ecd1e5f78e0b876c27a3e82687477472e72155795953826bf41dc728  PLAN_BOX02b.md
+[    0.1] 97a4dd860d771e246444641a0923ae212466202d92297987ba2cd5ad55dd32a6  go2b.sh
+[   48.1] checks 2195156  failures 0  open boxes 10084126  decided without exact values 7233184
+[   48.1] indexes with sorted blocks: 180
+[   48.1] certificate: open sides 10840617, lower bound 2735867 over all codes, in all runs
+[   48.1] RESULT: PASS
+[   48.2] == python3 prep.py ais data (04:02:59Z, free memory 49 GB, free disk 220G)
+[   51.5] [    2.9 s] https://noaaocm.blob.core.windows.net/ais/csv2/csv2024/ais-2024-04-10.csv.zst
+[   51.5]             223046308 bytes, sha256 ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739, 2.9 s
+[   57.2] [    8.7 s] columns: mmsi, base_date_time, longitude, latitude, sog, cog, heading, vessel_name, imo, call_sign, vessel_type, status, length, width, draft, cargo, transceiver
+[   57.2] [    8.7 s] rows and vessels: {'rows': 7921315, 'kept': 7921014, 'vessels': 17050, 't0': 1712707200, 't_min': 1712707200, 't_max': 1712793599} read in 5.7 s
+[   60.2] zones of the training part: chesapeake, delaware_bay, great_south_channel, midatlantic_coast, morehead_city
+[   77.6] ais9 n 7800669 d 9 train 720 test 720 groups in test 240 cold 120 limits of the test part known from training 0.342 sha256 2e84dc2a182ab74cac8313f48d9df2501f72a023aa98cbece934d916a20a6b6a 29 s
+[   77.6]    dimensions: time, lon, lat, sog whole x10, cos_course, sin_course, length whole x1, draft whole x10, vtype whole x1
+[   88.7] ais_tw17 n 3656104 d 17 train 90 test 210 groups in test 210 cold 120 limits of the test part known from training 0.04 sha256 0792bc18e1d6493a5d1dc92d9e377f9a347c94276a2a788a740b8bb5ae190007 40 s
+[   88.7]    dimensions: time, lon0, lat0, lon1, lat1, lon2, lat2, lon3, lat3, lon4, lat4, lon5, lat5, lon6, lat6, lon7, lat7
+[   88.8] == python3 run2b.py ./bbcli data out/ais9 disk --times ais9 --cold ais9 --filler 78.5 --threads 8 (04:03:39Z, free memory 49 GB, free disk 219G)
+[   93.0] [     4 s] ais9      R:eqv:72               bits 72 bytes 9.608 rows 73.143 open 179.26 pages 22.399 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 10.994 med 6.83 p95 34.129 qps 79103 order 1.76 code 0.375 wrong 0
+[   97.4] [     8 s]     tuned Rcol272: rule 1 sm 0.02 eps 0.2 prior 0.001, held-out pages 0.028 (start 0.505), 24 choices tried
+[   98.6] [    10 s] ais9      R:col2:72              bits 71.99 bytes 9.607 rows 73.143 open 3.149 pages 1.028 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 9.572 med 7.12 p95 25.42 qps 99714 order 1.76 code 5.266 wrong 0
+[  105.3] [    16 s]     tuned Rautou72: rule 0 sm 0.002 eps 0.4 prior 0.0001, held-out pages 0.000 (start 0.035), 39 choices tried
+[  106.1] [    17 s] ais9      R:autou:72             bits 70.41 bytes 9.409 rows 73.143 open 2.226 pages 0.863 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 10.739 med 7.76 p95 28.29 qps 88055 order 1.76 code 7.263 wrong 0
+[  111.8] [    23 s]     tuned Rauto72: rule 0 sm 0.02 eps 0.4 prior 0.001, held-out pages 0.000 (start 0.018), 32 choices tried
+[  113.4] [    24 s] ais9      R:auto:72              bits 71.88 bytes 9.595 rows 73.143 open 1.085 pages 0.772 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 13.651 med 9.31 p95 38.41 qps 83983 order 1.76 code 7 wrong 0
+[  114.2] [    25 s] ais9      R:eqv:144              bits 141.16 bytes 18.253 rows 73.143 open 1.328 pages 0.578 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 9.672 med 6.97 p95 26.74 qps 95316 order 1.76 code 0.508 wrong 0
+[  122.1] [    33 s]     tuned Rcol2144: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 0.000 (start 0.000), 24 choices tried
+[  123.8] [    35 s] ais9      R:col2:144             bits 145.43 bytes 18.788 rows 73.143 open 0.093 pages 0.039 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 11.059 med 8.159 p95 29.46 qps 85830 order 1.76 code 9.258 wrong 0
+[  132.2] [    43 s]     tuned Rautou144: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 0.000 (start 0.000), 24 choices tried
+[  133.7] [    45 s] ais9      R:autou:144            bits 144.79 bytes 18.707 rows 73.143 open 0.093 pages 0.039 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 10.937 med 8.06 p95 28.73 qps 94589 order 1.76 code 9.661 wrong 0
+[  140.4] [    51 s]     tuned Rauto144: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 0.000 (start 0.000), 24 choices tried
+[  141.3] [    52 s] ais9      R:auto:144             bits 143.22 bytes 18.513 rows 73.143 open 0.093 pages 0.076 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 13.145 med 9.28 p95 35.21 qps 97656 order 1.76 code 7.362 wrong 0
+[  144.1] [    55 s] ais9      R:exact:64:64          bits 576 bytes 73.144 rows 73.143 open 0 pages 25.094 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 6.769 med 4.351 p95 19.831 qps 93656 order 1.69 code 0.98 wrong 0
+[  146.3] [    57 s] ais9      R:exact:128:64         bits 576 bytes 72.573 rows 73.143 open 0 pages 19.521 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 6.759 med 4.51 p95 19.49 qps 1.0789e+05 order 1.68 code 0.297 wrong 0
+[  148.5] [    59 s] ais9      R:exact:256:64         bits 576 bytes 72.289 rows 73.143 open 0 pages 16.272 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 7.108 med 4.43 p95 20.66 qps 71999 order 1.75 code 0.277 wrong 0
+[  151.8] [    63 s] ais9      C:exact:128:64         bits 576 bytes 73.145 rows 73.143 open 0 pages 20.56 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 6.926 med 4.85 p95 19.16 qps 1.0711e+05 order 2.84 code 0.261 wrong 0
+[  210.7] [   122 s] ais9      scan                   bits 576 bytes 72.148 rows 73.143 open 0 pages 0 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 12811 med 12292 p95 16736 qps 455.5 order 2.84 code 0.209 wrong 0
+[  227.2] [   138 s] ais9      sketch                 bits 144 bytes 18.002 rows 73.143 open 169.2 pages 14.019 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 3208.1 med 3195.6 p95 3579.2 qps 1778.1 order 2.84 code 1.696 wrong 0
+[  227.3] [   138 s] PASS OK ais9 in memory, all methods among themselves: answers that differ 0
+[  227.3] [   138 s] ais9: memory, 72 bits against the fastest exact tree R:exact:128:64: time, sorted 2.02, not sorted 1.59, bytes 0.132 (no claim, reported)
+[  227.3] [   138 s] ais9: memory, 144 bits against the fastest exact tree R:exact:128:64: time, sorted 1.94, not sorted 1.62, bytes 0.255 (no claim, reported)
+[  234.3] [   145 s]     packed leaves: groups of 64 boxes, 34806 pages, 146.2 bits per box, 32.513 leaf pages per logged query
+[  242.5] [   154 s]     packed leaves: groups of 224 boxes, 34898 pages, 146.6 bits per box, 35.243 leaf pages per logged query
+[  242.7] [   154 s] ais9      R:packed:64            bits 146.21 bytes 18.621 rows 18.276 open 0 pages 28.208 P 28.208 joined 12.532 near 2.626 ansp 12.597 either 28.208 ejoined 12.532 enear 2.626 us 72.673 med 42.16 p95 214.62 qps 0 order 1.81 code 14.863 wrong 0
+[  250.9] [   162 s] ais9      R:eqv:37:p             bits 37 bytes 5.251 rows 18.278 open 926.3 pages 22.181 P 22.181 joined 7.975 near 2.228 ansp 12.597 either 22.358 ejoined 8.015 enear 2.225 us 19.29 med 9.11 p95 68.25 qps 0 order 1.76 code 0.225 wrong 0
+[  252.0] [   163 s] ais9      R:rot2:37:p            bits 36.95 bytes 5.244 rows 18.278 open 633.47 pages 18.522 P 18.522 joined 7.29 near 1.99 ansp 12.597 either 18.814 ejoined 7.399 enear 1.989 us 16.788 med 8.26 p95 57.69 qps 0 order 1.76 code 0.834 wrong 0
+[  252.6] [   164 s] ais9      R:col2:37:p            bits 36.73 bytes 5.218 rows 18.278 open 205.57 pages 14.644 P 14.644 joined 7.132 near 2.025 ansp 12.597 either 16.587 ejoined 7.651 enear 2.01 us 11.678 med 7.51 p95 33.03 qps 0 order 1.76 code 0.393 wrong 0
+[  253.5] [   164 s] ais9      R:autou:37:p           bits 36.42 bytes 5.178 rows 18.278 open 132.22 pages 10.793 P 10.793 joined 5.994 near 1.758 ansp 12.597 either 14.926 ejoined 6.936 enear 1.782 us 10.791 med 7.14 p95 30.67 qps 0 order 1.76 code 0.67 wrong 0
+[  260.2] [   171 s] ais9      R:auto:37:p            bits 37 bytes 5.252 rows 17.7 open 40.068 pages 5.325 P 5.325 joined 3.686 near 1.351 ansp 11.274 either 12.44 ejoined 6.657 enear 1.697 us 12.929 med 8.52 p95 36.22 qps 0 order 1.76 code 0.672 wrong 0
+[  260.7] [   172 s] ais9      R:eqv:73:p             bits 73 bytes 9.751 rows 18.278 open 165.8 pages 13.318 P 13.318 joined 6.511 near 1.872 ansp 12.597 either 15.169 ejoined 6.956 enear 1.854 us 10.64 med 6.99 p95 30.66 qps 0 order 1.76 code 0.314 wrong 0
+[  261.6] [   173 s] ais9      R:rot2:73:p            bits 72.89 bytes 9.738 rows 18.278 open 62.731 pages 7.292 P 7.292 joined 3.949 near 1.368 ansp 12.597 either 13.251 ejoined 6.342 enear 1.686 us 11.587 med 8.06 p95 31.77 qps 0 order 1.76 code 0.72 wrong 0
+[  262.4] [   173 s] ais9      R:col2:73:p            bits 72.13 bytes 9.642 rows 18.278 open 3.144 pages 0.883 P 0.883 joined 0.708 near 0.535 ansp 12.597 either 12.622 ejoined 6.165 enear 1.611 us 10.332 med 7.591 p95 27.14 qps 0 order 1.76 code 0.592 wrong 0
+[  263.1] [   174 s] ais9      R:autou:73:p           bits 72.48 bytes 9.686 rows 18.278 open 2.017 pages 0.601 P 0.601 joined 0.521 near 0.393 ansp 12.597 either 12.615 ejoined 6.161 enear 1.61 us 10.191 med 7.66 p95 26.271 qps 0 order 1.76 code 0.461 wrong 0
+[  270.2] [   181 s] ais9      R:auto:73:p            bits 72.84 bytes 9.734 rows 18.899 open 0.993 pages 0.335 P 0.335 joined 0.136 near 0.129 ansp 15.707 either 15.718 ejoined 5.213 enear 1.617 us 14.426 med 9.81 p95 40.311 qps 0 order 1.76 code 0.868 wrong 0
+[  270.3] [   181 s] PASS OK ais9 all rules among themselves: answers that differ 0
+[  281.2] [   192 s] ais9      R:auto:73:p            bits 72.84 bytes 9.734 rows 18.899 open 1.237 pages 0.43 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 17.741 med 14.5 p95 40.14 qps 0 order 1.76 code 1.14 wrong 0
+[  281.3] [   192 s] PASS OK ais9 300 queries against brute force: answers that differ 0
+[  288.3] [   199 s]     prepared R:eqv:37:p, 5.25 bytes per box in memory, 18.28 on disk
+[  289.6] [   201 s]     prepared R:rot2:37:p, 5.24 bytes per box in memory, 18.28 on disk
+[  291.3] [   202 s]     prepared R:col2:37:p, 5.22 bytes per box in memory, 18.28 on disk
+[  292.8] [   204 s]     prepared R:autou:37:p, 5.18 bytes per box in memory, 18.28 on disk
+[  300.3] [   211 s]     prepared R:auto:37:p, 5.25 bytes per box in memory, 17.70 on disk
+[  301.2] [   212 s]     prepared R:eqv:73:p, 9.75 bytes per box in memory, 18.28 on disk
+[  303.3] [   214 s]     prepared R:rot2:73:p, 9.74 bytes per box in memory, 18.28 on disk
+[  305.1] [   216 s]     prepared R:col2:73:p, 9.64 bytes per box in memory, 18.28 on disk
+[  306.7] [   218 s]     prepared R:autou:73:p, 9.69 bytes per box in memory, 18.28 on disk
+[  314.6] [   226 s]     prepared R:auto:73:p, 9.73 bytes per box in memory, 18.90 on disk
+[  320.8] [   232 s]     packed leaves: groups of 64 boxes, 34806 pages, 146.2 bits per box, 0.000 leaf pages per logged query
+[  320.9] [   232 s]     prepared R:packed:64, 0.35 bytes per box in memory, 18.28 on disk
+[  327.4] [   238 s]     packed leaves: groups of 64 boxes, 34806 pages, 146.2 bits per box, 0.000 leaf pages per logged query
+[  327.5] [   239 s]     prepared R:packed:64:4.907, 5.25 bytes per box in memory, 18.28 on disk
+[  333.7] [   245 s]     packed leaves: groups of 64 boxes, 34806 pages, 146.2 bits per box, 0.000 leaf pages per logged query
+[  333.8] [   245 s]     prepared R:packed:64:9.389, 9.73 bytes per box in memory, 18.28 on disk
+[  335.8] [   247 s]     prepared R:auto:73, 9.72 bytes per box in memory, 73.14 on disk
+[  338.5] [   250 s]     prepared R:exact:0:64, 1.31 bytes per box in memory, 73.14 on disk
+[  339.7] [   251 s]     prepared R:exact:0:64:9.734, 11.04 bytes per box in memory, 73.14 on disk
+[  460.9] [   372 s]     filler 78.5 GB in 121 s
+[  472.2] [   383 s] {'control_us_before_filler': 17.1, 'control_us_after_filler': 864.8, 'filler_gb': 78.5, 'o_direct': 1}
+[  472.2] [   383 s] {'control_us_end': 853.2, 'queries_done': 300, 'queries_wanted': 300}
+[  472.2] [   383 s] ais9      R:eqv:37:p             bytes 5.251 rows 18.278 open 1141.4 pages 27.62 reads 2.593 dpages 27.62 along 44.327 us 2245.4 med 389.1 p95 7824.3 wrong 0
+[  472.2] [   383 s] ais9      R:rot2:37:p            bytes 5.244 rows 18.278 open 765.16 pages 24.01 reads 2.553 dpages 24.01 along 41.037 us 1660.7 med 388.8 p95 7815.1 wrong 0
+[  472.2] [   383 s] ais9      R:col2:37:p            bytes 5.218 rows 18.278 open 253.71 pages 18.193 reads 2.43 dpages 18.193 along 38.46 us 1626.7 med 323.4 p95 7905.7 wrong 0
+[  472.2] [   383 s] ais9      R:autou:37:p           bytes 5.178 rows 18.278 open 172.78 pages 14.117 reads 2.25 dpages 14.117 along 34.93 us 1958.4 med 273.4 p95 8043.8 wrong 0
+[  472.2] [   383 s] ais9      R:auto:37:p            bytes 5.252 rows 17.7 open 58.333 pages 7.27 reads 1.803 dpages 7.27 along 23.14 us 1730.7 med 262.5 p95 7345 wrong 0
+[  472.2] [   383 s] ais9      R:eqv:73:p             bytes 9.751 rows 18.278 open 207.93 pages 17.18 reads 2.34 dpages 17.18 along 37.223 us 2031.1 med 302.5 p95 8365.4 wrong 0
+[  472.2] [   383 s] ais9      R:rot2:73:p            bytes 9.738 rows 18.278 open 72.74 pages 9.033 reads 1.787 dpages 9.033 along 20.653 us 1640.3 med 203.4 p95 6417 wrong 0
+[  472.2] [   383 s] ais9      R:col2:73:p            bytes 9.642 rows 18.278 open 3.97 pages 1.16 reads 0.683 dpages 1.16 along 1.7 us 811.5 med 60.9 p95 3382.7 wrong 0
+[  472.2] [   383 s] ais9      R:autou:73:p           bytes 9.686 rows 18.278 open 2.51 pages 0.75 reads 0.477 dpages 0.75 along 1.143 us 612.3 med 49.1 p95 2919.2 wrong 0
+[  472.2] [   383 s] ais9      R:auto:73:p            bytes 9.734 rows 18.899 open 1.237 pages 0.43 reads 0.163 dpages 0.43 along 0.103 us 165.7 med 41.6 p95 793.9 wrong 0
+[  472.2] [   383 s] ais9      R:packed:64            bytes 0.345 rows 18.276 open 0 pages 34.087 reads 2.97 dpages 34.087 along 66.95 us 1833.5 med 564.4 p95 9474.1 wrong 0
+[  472.2] [   383 s] ais9      R:packed:64:4.907      bytes 5.252 rows 18.276 open 0 pages 34.087 reads 1.14 dpages 6.703 along 14.297 us 1996.3 med 208.8 p95 7802.4 wrong 0
+[  472.2] [   383 s] ais9      R:packed:64:9.389      bytes 9.734 rows 18.276 open 0 pages 34.087 reads 1.14 dpages 6.703 along 14.297 us 1562.8 med 188.8 p95 8023.2 wrong 0
+[  472.2] [   383 s] ais9      R:auto:73              bytes 9.716 rows 73.143 open 1.237 pages 0.887 reads 0.163 dpages 0.887 along 0.42 us 331.4 med 42.5 p95 958.5 wrong 0
+[  472.2] [   383 s] ais9      R:exact:0:64           bytes 1.307 rows 73.143 open 0 pages 31.597 reads 4.29 dpages 31.597 along 99.43 us 4285 med 765.2 p95 18397 wrong 0
+[  472.2] [   383 s] ais9      R:exact:0:64:9.734     bytes 11.041 rows 73.143 open 0 pages 31.597 reads 2.103 dpages 10.793 along 38.123 us 3647.6 med 207.9 p95 16384 wrong 0
+[  472.2] [   383 s] PASS OK ais9 cold disk, all methods among themselves: answers that differ 0
+[  472.2] [   383 s] PASS CTL ais9 control read in microseconds: before the filler, after it, after the queries [17.1, 864.8, 853.2]
+[  472.9] [   384 s] FAIL H2 (reported) ais9 cold disk, L/4 = 37 bits, 300 queries: time of ours / best other code (col2), ours / packed R-tree with a cache of the same bytes; ours / equal bits [0.7708, 0.4935, 1.2063, 192]; ours / packed R-tree without cache [0.9439, 0.6549, 1.3487, 192]; sorted / not sorted [0.8837, 0.5854, 1.3544, 192] [[1.0639, 0.7238, 1.5769, 192], [0.867, 0.5603, 1.3875, 192]]
+[  473.5] [   384 s] PASS H2 ais9 cold disk, L/2 = 73 bits, 300 queries: time of ours / best other code (col2), ours / packed R-tree with a cache of the same bytes; ours / equal bits [0.0816, 0.0501, 0.129, 192]; ours / packed R-tree without cache [0.0904, 0.0563, 0.1372, 192]; sorted / not sorted [0.2707, 0.1692, 0.4255, 192] [[0.2042, 0.1166, 0.3277, 192], [0.1061, 0.0661, 0.1603, 192]]
+[  473.9] [   385 s] ais9: packed pages against pages of floats, ours at L/2 [0.5001, 0.268, 0.9119, 192], exact R-tree [0.4279, 0.3331, 0.5634, 192]; ours at L/2 / exact R-tree with float pages and a cache [0.0454, 0.0283, 0.0688, 192]
+[  473.9] [   385 s] done
+[  474.0] == python3 prep.py gbif data (04:10:04Z, free memory 49 GB, free disk 137G)
+[  481.1] [    6.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004961
+[  481.1]             3903503 bytes, sha256 05ac79898d4bbc0d0e33e7080a83857f2447dd00a1e0353d7177bd3905a1e82a, 4.6 s
+[  491.5] [   17.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007092
+[  491.5]             17875753 bytes, sha256 fa876934bbfddfb871a2a3fab4ce75ed6914748314d14f80ce544e25da380c81, 15.0 s
+[  491.7] [   17.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004330
+[  491.7]             18120894 bytes, sha256 c4150c848f3c4211f706bcf71203fcd973016cb11c3548a43abefe9b3f1d2165, 15.2 s
+[  503.9] [   29.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001124
+[  503.9]             38339425 bytes, sha256 1879e8f27d3faf3730884637bac5b4074a59bf95ce2949d64cb0a70428d99e06, 27.4 s
+[  506.9] [   32.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000276
+[  506.9]             38572101 bytes, sha256 95b83dc89e3c87c5f51ef56bbc64e60cc888f911b8a66dc8f951831450cbdd53, 25.8 s
+[  510.5] [   36.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000320
+[  510.5]             30765214 bytes, sha256 1281a63f0335fec68e578227183fbbc47bddc50becae82fb96b538e592ac0092, 19.0 s
+[  515.0] [   40.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007732
+[  515.0]             17661613 bytes, sha256 062121f3037c56d93f2454cb8cc0f27156c32a275d78afc3c4f761a91fc0637c, 11.1 s
+[  519.7] [   45.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003215
+[  519.7]             45215313 bytes, sha256 ae503d5439f9c7a00e26a7316b01eea6bfdca5e93270e087dac198ed9009ef62, 28.0 s
+[  528.0] [   53.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008806
+[  528.0]             34616586 bytes, sha256 35990bd446096521317fb094d711c2f62f75b13952f68474c6b10ca3504781d1, 21.2 s
+[  535.2] [   60.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000138
+[  535.2]             40699441 bytes, sha256 a0707a108f93030e17a0d9df9b9e487c9c0bd8f8199f0128c592f500a5a4d0e3, 24.6 s
+[  538.7] [   64.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008000
+[  538.7]             16832621 bytes, sha256 f95ea2ee540e4786e3c22c52cccf466d9389f1bf81da4b42beb2931989b2d7f1, 10.6 s
+[  540.1] [   65.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000554
+[  540.1]             40442229 bytes, sha256 70623579d4c96ca26f61b339a7bc2961fba50eed3eb4d85d13077087f61b3c27, 25.1 s
+[  546.0] [   71.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002797
+[  546.0]             41492038 bytes, sha256 c575976cde1e5ed5a1d95e7ea2d1eb13ab2c4daf8693af0e83b0ee9546687b0f, 26.3 s
+[  556.8] [   82.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004361
+[  556.8]             26929553 bytes, sha256 e42a351433c6db433841d8738347af330df65074db264be7d9184e92d957cb52, 21.6 s
+[  562.1] [   87.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009227
+[  562.1]             24714901 bytes, sha256 6cf0ef6c976aa62d1843b27a46ec6d08717a0a6403c777084800e1e1e1e1fcbb, 23.4 s
+[  568.9] [   94.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007756
+[  568.9]             17647306 bytes, sha256 351445ef570dc9407e1daaa3fb073ae58490b7304c3edc6daa74097e1ed6b51a, 22.9 s
+[  569.1] [   94.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008947
+[  569.1]             48622162 bytes, sha256 ff3bbf0ea64c3403a87e69799b4cb40236c42b94a77770840ec1d25fcf216a28, 28.9 s
+[  569.1] [   94.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004226
+[  569.1]             4208834 bytes, sha256 ca56ca5a22fdaf85c9d6422cf99db2c7b62b9b081668c8d5315d718e110de4e0, 0.2 s
+[  569.4] [   95.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002673
+[  569.4]             41665019 bytes, sha256 507cb8b3724fd20bf17166b2043c8c9f0fd347d7b0b3053ae1819652390b688f, 12.6 s
+[  569.4] [   95.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000754
+[  569.4]             43408457 bytes, sha256 d89aa716194d6c915368f570fed54d6ef2b49806144f6b79d12609c0b8998ee2, 7.3 s
+[  569.4] [   95.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007600
+[  569.4]             17718689 bytes, sha256 3fbd20c47c06137c882b5e1be8d3455d514338735a46efe54849304972161cae, 0.3 s
+[  569.4] [   95.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003951
+[  569.4]             22395767 bytes, sha256 77b9ec8ff38db8e7b82f129d03d8978f139eb8b9f40734d17ab6ed7508f98b11, 0.4 s
+[  569.5] [   95.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008955
+[  569.5]             1411878 bytes, sha256 3111fdb4f18cb4bdc05f6e2d5effbf93a731957ea83fb45209cd148911b23e4c, 0.1 s
+[  569.5] [   95.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004339
+[  569.5]             5158979 bytes, sha256 31aa43a3ba05d4984e9a40ca793c88071b0faae192a4eb2a09c16d09b787da9c, 0.1 s
+[  569.6] [   95.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009848
+[  569.6]             3431276 bytes, sha256 d366a9c32643d6d7a65f366b69cd99d36540f9fd8ffee78af9b9589bbbd3f016, 0.1 s
+[  569.8] [   95.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007182
+[  569.8]             17720213 bytes, sha256 93983d63cc8af18b7479e12570ec98f8c54596d4f59d1126ddb07890e9c7ab81, 0.3 s
+[  570.2] [   95.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000571
+[  570.2]             42646407 bytes, sha256 ce737c2203528a520a2ee53b6ff3a01a74f2baf744f9dc28cdff342df5398ed3, 0.8 s
+[  572.1] [   97.7 s]   g_001124.parquet: 538713 records, total 538713
+[  572.6] [   98.3 s]   g_007092.parquet: 148306 records, total 687019
+[  573.0] [   98.6 s]   g_004330.parquet: 425850 records, total 1112869
+[  573.2] [   98.9 s]   g_004961.parquet: 172878 records, total 1285747
+[  574.5] [  100.2 s]   g_000276.parquet: 580434 records, total 1866181
+[  575.5] [  101.1 s]   g_000320.parquet: 429172 records, total 2295353
+[  576.9] [  102.5 s]   g_003215.parquet: 608913 records, total 2904266
+[  577.5] [  103.1 s]   g_007732.parquet: 145365 records, total 3049631
+[  577.8] [  103.4 s]   g_008806.parquet: 390619 records, total 3440250
+[  579.1] [  104.7 s]   g_000138.parquet: 546773 records, total 3987023
+[  580.5] [  106.1 s]   g_000554.parquet: 594697 records, total 4581720
+[  581.8] [  107.4 s]   g_002797.parquet: 579694 records, total 5161414
+[  582.1] [  107.7 s]   g_008000.parquet: 424179 records, total 5585593
+[  582.5] [  108.1 s]   g_004361.parquet: 493995 records, total 6079588
+[  582.8] [  108.5 s]   g_009227.parquet: 376724 records, total 6456312
+[  583.5] [  109.1 s]   g_008947.parquet: 866596 records, total 7322908
+[  584.1] [  109.7 s]   g_007756.parquet: 145232 records, total 7468140
+[  585.4] [  111.0 s]   g_002673.parquet: 562001 records, total 8030141
+[  586.7] [  112.3 s]   g_000754.parquet: 596329 records, total 8626470
+[  586.8] [  112.4 s]   g_004226.parquet: 123065 records, total 8749535
+[  587.5] [  113.2 s]   g_003951.parquet: 350428 records, total 9099963
+[  588.1] [  113.7 s]   g_007600.parquet: 146142 records, total 9246105
+[  588.1] [  113.7 s]   g_008955.parquet: 27059 records, total 9273164
+[  589.5] [  115.1 s]   g_000571.parquet: 594829 records, total 9867993
+[  589.7] [  115.3 s]   g_004339.parquet: 72848 records, total 9940841
+[  590.2] [  115.8 s]   g_007182.parquet: 146066 records, total 10086907
+[  590.3] [  115.9 s]   g_009848.parquet: 100360 records, total 10187267
+[  592.0] frozen list: 4212 requests, 2015-02-10T13:04:13 to 2026-12-23T23:38:45
+[  638.3] gbif8 n 10187267 d 8 train 1264 test 2948 groups in test 47 cold 120 limits of the test part known from training 0.2782 sha256 089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560 164 s
+[  638.3]    dimensions: lon, lat, date, month whole x1, elevation, depth, uncertainty, taxon
+[  638.6] == python3 run2b.py ./bbcli data out/gbif8 disk --times gbif8 --threads 8 (04:12:49Z, free memory 49 GB, free disk 135G)
+[  685.2] [    47 s] gbif8     R:eqv:64               bits 63.92 bytes 8.545 rows 64 open 42465 pages 3574.4 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 2084.9 med 7.57 p95 13347 qps 2423.9 order 3.08 code 0.332 wrong 0
+[  689.3] [    51 s]     tuned Rcol264: rule 1 sm 0.02 eps 0.2 prior 0.001, held-out pages 8.647 (start 13.835), 24 choices tried
+[  726.0] [    87 s] gbif8     R:col2:64              bits 63 bytes 8.417 rows 64 open 811.73 pages 295.32 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 1830.9 med 7.811 p95 12263 qps 2972.5 order 3.08 code 5.048 wrong 0
+[  730.6] [    92 s]     tuned Rautou64: rule 0 sm 0.02 eps 0.2 prior 0.02, held-out pages 8.062 (start 8.062), 28 choices tried
+[  768.2] [   129 s] gbif8     R:autou:64             bits 63.97 bytes 8.537 rows 64 open 682.98 pages 249.76 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 1880.6 med 8.31 p95 12488 qps 2941.7 order 3.08 code 5.322 wrong 0
+[  774.4] [   136 s]     tuned Rauto64: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 6.394 (start 6.498), 28 choices tried
+[  819.9] [   181 s] gbif8     R:auto:64              bits 64 bytes 8.543 rows 64 open 509.03 pages 224.19 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 2312.1 med 8.95 p95 14668 qps 2488.7 order 3.08 code 7.067 wrong 0
+[  857.2] [   218 s] gbif8     R:eqv:128              bits 109.3 bytes 14.218 rows 64 open 1059.3 pages 411.52 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 1882.6 med 7.92 p95 12328 qps 2868.9 order 3.08 code 0.491 wrong 0
+[  861.5] [   223 s]     tuned Rcol2128: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 5.517 (start 13.516), 24 choices tried
+[  900.4] [   262 s] gbif8     R:col2:128             bits 72.92 bytes 9.656 rows 64 open 503.89 pages 219.12 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 1948.4 med 8.06 p95 13108 qps 2893 order 3.08 code 4.914 wrong 0
+[  904.5] [   266 s]     tuned Rautou128: rule 2 sm 0.02 eps 1 prior 0.1, held-out pages 5.517 (start 5.517), 24 choices tried
+[  945.4] [   307 s] gbif8     R:autou:128            bits 72.82 bytes 9.644 rows 64 open 503.89 pages 219.12 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 2013.1 med 8.6 p95 13490 qps 2490.5 order 3.08 code 5.042 wrong 0
+[  954.4] [   316 s]     tuned Rauto128: rule 1 sm 0.05 eps 0.4 prior 0.1, held-out pages 4.991 (start 5.128), 39 choices tried
+[ 1011.5] [   373 s] gbif8     R:auto:128             bits 65.82 bytes 8.771 rows 64 open 503.89 pages 197.08 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 2959.4 med 11.031 p95 18172 qps 1683.2 order 3.08 code 9.688 wrong 0
+[ 1064.0] [   425 s] gbif8     R:exact:64:64          bits 512 bytes 65.017 rows 64 open 0 pages 9549.2 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 2397.2 med 6.42 p95 17871 qps 1979.6 order 3.72 code 1.195 wrong 0
+[ 1108.1] [   469 s] gbif8     R:exact:128:64         bits 512 bytes 64.509 rows 64 open 0 pages 5593.8 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 2008.5 med 6.03 p95 14303 qps 2019.8 order 3.07 code 0.621 wrong 0
+[ 1147.2] [   509 s] gbif8     R:exact:256:64         bits 512 bytes 64.256 rows 64 open 0 pages 3230.8 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 1752.5 med 5.79 p95 11988 qps 2068.8 order 3.14 code 0.503 wrong 0
+[ 1189.8] [   551 s] gbif8     C:exact:128:64         bits 512 bytes 65.018 rows 64 open 0 pages 5593.6 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 1899.1 med 5.71 p95 13681 qps 2209.1 order 4.41 code 0.485 wrong 0
+[ 1438.3] [   800 s] gbif8     scan                   bits 512 bytes 64.132 rows 64 open 0 pages 0 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 12986 med 11614 p95 21940 qps 332.2 order 4.41 code 0.252 wrong 0
+[ 1518.7] [   880 s] gbif8     sketch                 bits 128 bytes 16.002 rows 64 open 31694 pages 12735 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 3812.4 med 3487 p95 6004.2 qps 971.7 order 4.41 code 3.951 wrong 0
+[ 1518.7] [   880 s] PASS OK gbif8 in memory, all methods among themselves: answers that differ 0
+[ 1518.7] [   880 s] gbif8: memory, 64 bits against the fastest exact tree R:exact:256:64: time, sorted 1.32, not sorted 1.07, bytes 0.133 (no claim, reported)
+[ 1518.7] [   880 s] gbif8: memory, 128 bits against the fastest exact tree R:exact:256:64: time, sorted 1.69, not sorted 1.15, bytes 0.137 (no claim, reported)
+[ 1518.8] [   880 s] done
+[ 1518.8] == python3 prep100.py data gbif100 1e8 7 (04:27:29Z, free memory 49 GB, free disk 135G)
+[ 1521.2] [     2 s] 281 files, 7.26 GB; the first 27 are those of gbif8
+[ 1521.5] [    2.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004961
+[ 1521.5]             3903503 bytes, sha256 05ac79898d4bbc0d0e33e7080a83857f2447dd00a1e0353d7177bd3905a1e82a, 0.3 s
+[ 1522.1] [    3.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004330
+[ 1522.1]             18120894 bytes, sha256 c4150c848f3c4211f706bcf71203fcd973016cb11c3548a43abefe9b3f1d2165, 0.9 s
+[ 1522.3] [    3.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000320
+[ 1522.3]             30765214 bytes, sha256 1281a63f0335fec68e578227183fbbc47bddc50becae82fb96b538e592ac0092, 1.0 s
+[ 1522.3] [    3.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008000
+[ 1522.3]             16832621 bytes, sha256 f95ea2ee540e4786e3c22c52cccf466d9389f1bf81da4b42beb2931989b2d7f1, 0.8 s
+[ 1522.3] [    3.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007732
+[ 1522.3]             17661613 bytes, sha256 062121f3037c56d93f2454cb8cc0f27156c32a275d78afc3c4f761a91fc0637c, 1.1 s
+[ 1522.4] [    3.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007092
+[ 1522.4]             17875753 bytes, sha256 fa876934bbfddfb871a2a3fab4ce75ed6914748314d14f80ce544e25da380c81, 1.1 s
+[ 1522.4] [    3.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001124
+[ 1522.4]             38339425 bytes, sha256 1879e8f27d3faf3730884637bac5b4074a59bf95ce2949d64cb0a70428d99e06, 1.1 s
+[ 1522.5] [    3.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008806
+[ 1522.5]             34616586 bytes, sha256 35990bd446096521317fb094d711c2f62f75b13952f68474c6b10ca3504781d1, 1.3 s
+[ 1522.6] [    3.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000276
+[ 1522.6]             38572101 bytes, sha256 95b83dc89e3c87c5f51ef56bbc64e60cc888f911b8a66dc8f951831450cbdd53, 1.4 s
+[ 1522.7] [    3.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002797
+[ 1522.7]             41492038 bytes, sha256 c575976cde1e5ed5a1d95e7ea2d1eb13ab2c4daf8693af0e83b0ee9546687b0f, 1.4 s
+[ 1522.8] [    3.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004226
+[ 1522.8]             4208834 bytes, sha256 ca56ca5a22fdaf85c9d6422cf99db2c7b62b9b081668c8d5315d718e110de4e0, 0.3 s
+[ 1522.9] [    3.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008955
+[ 1522.9]             1411878 bytes, sha256 3111fdb4f18cb4bdc05f6e2d5effbf93a731957ea83fb45209cd148911b23e4c, 0.1 s
+[ 1522.9] [    3.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004361
+[ 1522.9]             26929553 bytes, sha256 e42a351433c6db433841d8738347af330df65074db264be7d9184e92d957cb52, 0.8 s
+[ 1523.2] [    4.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007756
+[ 1523.2]             17647306 bytes, sha256 351445ef570dc9407e1daaa3fb073ae58490b7304c3edc6daa74097e1ed6b51a, 0.9 s
+[ 1523.2] [    4.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009227
+[ 1523.2]             24714901 bytes, sha256 6cf0ef6c976aa62d1843b27a46ec6d08717a0a6403c777084800e1e1e1e1fcbb, 0.9 s
+[ 1523.2] [    4.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004339
+[ 1523.2]             5158979 bytes, sha256 31aa43a3ba05d4984e9a40ca793c88071b0faae192a4eb2a09c16d09b787da9c, 0.3 s
+[ 1523.3] [    4.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000138
+[ 1523.3]             40699441 bytes, sha256 a0707a108f93030e17a0d9df9b9e487c9c0bd8f8199f0128c592f500a5a4d0e3, 2.0 s
+[ 1523.3] [    4.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007600
+[ 1523.3]             17718689 bytes, sha256 3fbd20c47c06137c882b5e1be8d3455d514338735a46efe54849304972161cae, 0.6 s
+[ 1523.3] [    4.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000554
+[ 1523.3]             40442229 bytes, sha256 70623579d4c96ca26f61b339a7bc2961fba50eed3eb4d85d13077087f61b3c27, 2.0 s
+[ 1523.4] [    4.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009848
+[ 1523.4]             3431276 bytes, sha256 d366a9c32643d6d7a65f366b69cd99d36540f9fd8ffee78af9b9589bbbd3f016, 0.2 s
+[ 1523.4] [    4.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003951
+[ 1523.4]             22395767 bytes, sha256 77b9ec8ff38db8e7b82f129d03d8978f139eb8b9f40734d17ab6ed7508f98b11, 0.8 s
+[ 1523.4] [    4.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003215
+[ 1523.4]             45215313 bytes, sha256 ae503d5439f9c7a00e26a7316b01eea6bfdca5e93270e087dac198ed9009ef62, 2.2 s
+[ 1523.6] [    4.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005370
+[ 1523.6]             7522986 bytes, sha256 2b3c2790664506fbd419ec7e99c90c2755632171438550ebc99ebe7cd3da10f2, 0.4 s
+[ 1523.7] [    4.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008947
+[ 1523.7]             48622162 bytes, sha256 ff3bbf0ea64c3403a87e69799b4cb40236c42b94a77770840ec1d25fcf216a28, 1.4 s
+[ 1523.7] [    4.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000754
+[ 1523.7]             43408457 bytes, sha256 d89aa716194d6c915368f570fed54d6ef2b49806144f6b79d12609c0b8998ee2, 1.3 s
+[ 1523.7] [    4.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004351
+[ 1523.7]             5404571 bytes, sha256 297c3e8e0e4f3d6a90682aeb18877f8aebd75b597dab18d0ad3533e98b38da0e, 0.3 s
+[ 1523.8] [    4.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009132
+[ 1523.8]             11649951 bytes, sha256 6509cb09abf0609e1b3060b1beab1cbe916294f80bbf7cfcc2dcf45656908ee0, 0.5 s
+[ 1524.0] [    4.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007182
+[ 1524.0]             17720213 bytes, sha256 93983d63cc8af18b7479e12570ec98f8c54596d4f59d1126ddb07890e9c7ab81, 0.8 s
+[ 1524.2] [    5.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002673
+[ 1524.2]             41665019 bytes, sha256 507cb8b3724fd20bf17166b2043c8c9f0fd347d7b0b3053ae1819652390b688f, 1.9 s
+[ 1524.3] [    5.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004263
+[ 1524.3]             29146327 bytes, sha256 6264f459b1e6d2ce77d636fa6a61e7b782564af8360000b16793fdc342c9b2ea, 1.0 s
+[ 1524.3] [    5.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000571
+[ 1524.3]             42646407 bytes, sha256 ce737c2203528a520a2ee53b6ff3a01a74f2baf744f9dc28cdff342df5398ed3, 1.4 s
+[ 1524.4] [    5.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003038
+[ 1524.4]             462487 bytes, sha256 f74bb090bfcaa3a2806ff4595b982f9cf02ca2b67625ba90a9553d86a8a91a51, 0.1 s
+[ 1524.6] [    5.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005715
+[ 1524.6]             45981285 bytes, sha256 277bd0f67e3c2b10039bdfdcfe1f11f79bc1de14fc10def168b723af73a27330, 1.4 s
+[ 1524.6] [    5.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009078
+[ 1524.6]             21204783 bytes, sha256 ac502b615393d23be1eafe9b3a761ff635f9095899c2a2ba584c5e980e27c8d7, 1.0 s
+[ 1524.8] [    5.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007334
+[ 1524.8]             17698392 bytes, sha256 d30702690c2a5238d906845a094a3003eb39c0dbd1699e39087b3fbb37024d98, 1.0 s
+[ 1524.8] [    5.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009754
+[ 1524.8]             25226137 bytes, sha256 c78bf62df4d265817d3f6f0d37af31c2c2e309cc5c96d8507329ccb2b127194c, 1.2 s
+[ 1524.9] [    5.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000210
+[ 1524.9]             44222249 bytes, sha256 feb90497724c4bcaaf36d332e4a6f54262ac3f558fb3fa39754c5870f3b8d071, 1.5 s
+[ 1524.9] [    5.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008001
+[ 1524.9]             10218547 bytes, sha256 217a85a23f5de709effe231ba427c2747532375e324a49117f3b181e1f874648, 0.5 s
+[ 1525.0] [    5.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008726
+[ 1525.0]             1139167 bytes, sha256 61ac1b3a6bfc3a63c56be49529c52af9353ae2ef1722cfa9c57a4c05b76ddc8e, 0.1 s
+[ 1525.0] [    6.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007147
+[ 1525.0]             18040005 bytes, sha256 75f3267c518561104bc8d83e7d27483d07796e593cfad5262f5ce0ade2c716a3, 0.8 s
+[ 1525.2] [    6.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007949
+[ 1525.2]             42546200 bytes, sha256 85a8831dd97a68fdc7f4e66db394089fe23023b53052ecef8e41f100d457ed09, 1.5 s
+[ 1525.3] [    6.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001166
+[ 1525.3]             42360652 bytes, sha256 d7ead6813e0fad5616b59eb8f1794c1e553073986e283c46ddf6b8ac2de41b5f, 1.6 s
+[ 1525.4] [    6.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000843
+[ 1525.4]             42625205 bytes, sha256 1929f2e4950917f9dd9508d51e148f30fad694ad401d9454a93dd392c8ee9d8d, 1.3 s
+[ 1525.4] [    6.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000385
+[ 1525.4]             41539301 bytes, sha256 161a6944d3dfa6385018787d4055ed4fd676dc799ea4928b2cec10f03ca43105, 2.0 s
+[ 1525.4] [    6.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009969
+[ 1525.4]             18736867 bytes, sha256 fd03a6477c27de9e2568ac60bf9a4fcd02463d0feed11e193db21c2d901db39f, 0.8 s
+[ 1525.6] [    6.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003529
+[ 1525.6]             39396233 bytes, sha256 948d0f996808dcd75679350b1c1d11d96f5d4391a784e6ce8352cc94a1bb5609, 1.3 s
+[ 1525.7] [    6.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009216
+[ 1525.7]             4419287 bytes, sha256 d4fd1201d6e6ec1bc56bc70310ace24d02e1c543694c11378ae47f84e42ec12b, 0.3 s
+[ 1525.7] [    6.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000351
+[ 1525.7]             29357256 bytes, sha256 78f1340a8c5ebbe9b8f70979cf771709b278731cda229bae2511ec322c9ae417, 0.9 s
+[ 1525.7] [    6.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004126
+[ 1525.7]             22835341 bytes, sha256 f6c78e16d9554498275a985aadc5937502a3bfc5a14a6e35a83a5639b3429555, 0.9 s
+[ 1525.8] [    6.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008252
+[ 1525.8]             2256588 bytes, sha256 528de655ae2a66f037d7e7cd90a92ca869cd4f55da0d1232c05663b027e7323f, 0.2 s
+[ 1525.9] [    6.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003949
+[ 1525.9]             26052979 bytes, sha256 80c77a89976a8c57e2acd0b7946db484c718ce9f6fc93f5db3cc73ae2ec78d0f, 1.0 s
+[ 1525.9] [    6.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003535
+[ 1525.9]             38504558 bytes, sha256 2c854868e7c775abf41534ac3f91f305f9f688deae54fbe00e79fd68f020fc20, 1.2 s
+[ 1526.0] [    6.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002240
+[ 1526.0]             39752150 bytes, sha256 667f392bfc6be4ca310124ee380813c79a54bcb8fbdc4172eced81c1b5c1e173, 1.3 s
+[ 1526.0] [    6.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006839
+[ 1526.0]             20645982 bytes, sha256 6b5d00522ce5c121f4b02db55971ef83280861e7bdde1d5e21f261fbd49c1b31, 1.0 s
+[ 1526.3] [    7.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007089
+[ 1526.3]             17775743 bytes, sha256 c61ad73f98d7f62c3a95d413a7baff9bdbde6d9c7772f3e60a15bf4fbbb7686c, 0.9 s
+[ 1526.5] [    7.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007528
+[ 1526.5]             17695944 bytes, sha256 74dd63238c4a5e8cc1c97c06a34629aefe0152faff531384148ff5cd94802e9a, 0.7 s
+[ 1526.6] [    7.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001001
+[ 1526.6]             39243475 bytes, sha256 c6ded9eb5e17c7e2a3948aa6dcd36ff8b06f109d65fd0a28d67b409d54fc6f2a, 1.4 s
+[ 1526.6] [    7.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007363
+[ 1526.6]             20683480 bytes, sha256 6eebebeae0e2092a555ff5475a960cd237bc234205c033b293d84e897f413d7e, 0.8 s
+[ 1526.7] [    7.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007344
+[ 1526.7]             17723464 bytes, sha256 c03fb779a4bcc53006f06cca94d9e51d8434f030f8c39bc0a9b60326ff6282de, 0.8 s
+[ 1526.7] [    7.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007658
+[ 1526.7]             17663234 bytes, sha256 33ec91ea2bb36fa1fbe5a5ab0fd3b0ef29cf859e6eeeb9ad570baa55fcfbcb9c, 0.7 s
+[ 1526.7] [    7.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002890
+[ 1526.7]             40204479 bytes, sha256 af7c52ff2923d9c0f89bce84f8784f19132751d070bd87e9eda47d62c9b727c6, 1.4 s
+[ 1526.8] [    7.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005887
+[ 1526.8]             30905600 bytes, sha256 8e20405f64af8f856ea09bde8b4f0004c931c1b85b51667ceeb8265161e455a1, 1.1 s
+[ 1526.8] [    7.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000906
+[ 1526.8]             45132249 bytes, sha256 1591950b4b8fc1de3c46427178eee858e34233214ce7c60510d7e50f1fc5eea0, 1.5 s
+[ 1526.9] [    7.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000188
+[ 1526.9]             39256636 bytes, sha256 d9f559a2d68222dedc27e12aec6baa0254ebbeb25f8af3b2503f20a66a42a120, 1.2 s
+[ 1527.3] [    8.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002020
+[ 1527.3]             39938845 bytes, sha256 a317043a7628dc7e99ef84927dd88bd66be64f024514c3f14938d43a6ab69694, 1.3 s
+[ 1527.3] [    8.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009159
+[ 1527.3]             29193759 bytes, sha256 83fc9517eebad876453b5f95cd04f972db25aaa1a269be4e734ca80603419c09, 1.0 s
+[ 1527.5] [    8.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005827
+[ 1527.5]             26911064 bytes, sha256 b5e00fe502bb028b7f6cd922fefb3c1e2a01a5aed9a629dcd23b1248bde9b3f2, 0.9 s
+[ 1527.7] [    8.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007586
+[ 1527.7]             17700652 bytes, sha256 8fe4fb37d96c1f5df78ecd87ae0eb6dbad76158d563af9ade9c3b30235ccbd05, 0.8 s
+[ 1527.7] [    8.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009858
+[ 1527.7]             6198670 bytes, sha256 8ae68e2f16d732a53e21e6e2ca1ab4c520d187110dbda58243f6ac59a2171a73, 0.4 s
+[ 1527.7] [    8.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009340
+[ 1527.7]             20657161 bytes, sha256 e6e5101eae0ffbc3b9ac0b12c608386d769e8fb6d107acd7093ae00db281b0d6, 0.9 s
+[ 1527.7] [    8.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007442
+[ 1527.7]             17706062 bytes, sha256 8a757ddc63413e12f593a4f3453138cd1085498d8bef0b2c8af7602f64cac6e8, 0.8 s
+[ 1527.8] [    8.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008236
+[ 1527.8]             679800 bytes, sha256 d7d47add72eeb85905903fda13d4c699846ec9cbb49df7a902565a855c894c40, 0.1 s
+[ 1527.8] [    8.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002354
+[ 1527.8]             40548889 bytes, sha256 9cc28b5edbecb040cf6824c1c42f2e99265519bc25c2e98771c33c4e535dfd4f, 1.4 s
+[ 1527.9] [    8.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001998
+[ 1527.9]             38844478 bytes, sha256 5b81e3ceb8f52c138b9b0d33dd65673c3a5fe00d9f0d9c8bea0f3553b660d321, 1.3 s
+[ 1528.1] [    9.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001441
+[ 1528.1]             43780288 bytes, sha256 1adba36b5812a073a0689d879e948f5d611ef3d6fa2bf53eaa07d6fd98d4b7c5, 2.1 s
+[ 1528.1] [    9.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003594
+[ 1528.1]             5554964 bytes, sha256 3ef61b8864408e4e4a26e96964db009a4d9aae5b7450204e8ef6aaf229f62001, 0.4 s
+[ 1528.2] [    9.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002494
+[ 1528.2]             38847038 bytes, sha256 dffdae40128febaf135472b07e5be3d600c19fd79caeaf21351096fd78dcf0d4, 1.5 s
+[ 1528.2] [    9.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003212
+[ 1528.2]             41133095 bytes, sha256 4b8680634f3ed314e9762b03ae761a45cb310c1c7d593606102afe1944f7bd98, 1.5 s
+[ 1528.3] [    9.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002572
+[ 1528.3]             44022156 bytes, sha256 292e3561987e38c76e685a640f59c602248f15fba177a839f55dde1c06872f5b, 1.6 s
+[ 1528.6] [    9.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005556
+[ 1528.6]             12671987 bytes, sha256 51b068bfea6d79a3694900c76a348f3cafb7497ff072eba6d3a7419da9140bbd, 0.5 s
+[ 1528.7] [    9.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003543
+[ 1528.7]             42393922 bytes, sha256 4269948544bb3209406a30d643515a208e1ec31347229b6062a48bcd4f9d912c, 1.4 s
+[ 1528.8] [    9.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003118
+[ 1528.8]             40182269 bytes, sha256 98a4ac13139b78a8ca9e5a86f245ff594a3a7fcb8b87984760ff7a76573198b5, 1.3 s
+[ 1528.9] [    9.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009963
+[ 1528.9]             18165159 bytes, sha256 37a747ea618aecf7be79e79b11b9c8376977c268508feb7a09ba12933227967a, 0.8 s
+[ 1529.1] [   10.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001547
+[ 1529.1]             43912982 bytes, sha256 317813a1f64c9126ffbbb534cb55df79ce6ad58a72e94ff95fcff49cea5b98fe, 1.4 s
+[ 1529.2] [   10.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002985
+[ 1529.2]             45557487 bytes, sha256 10e9dfa09b7b5b29ff61bda9ccbe02d514b01f390a8f5762c3c9ad0eba83c7e8, 1.4 s
+[ 1529.2] [   10.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000344
+[ 1529.2]             46541804 bytes, sha256 65a661b9445f9c107780ce1c39912369ead57efb7fc3f39e973fc4c88981c167, 1.6 s
+[ 1529.3] [   10.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001859
+[ 1529.3]             38711891 bytes, sha256 05c7c1357b32e6f78937ee03482cb048e3784985840da726e4fda35a6f941a8f, 1.3 s
+[ 1529.3] [   10.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002728
+[ 1529.3]             41684263 bytes, sha256 eb2b2c09b0687d0adde7d3833d6699684f04265cc8265fafa43bfaa05bf4993d, 1.4 s
+[ 1529.3] [   10.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009686
+[ 1529.3]             29548494 bytes, sha256 c47830ef286f859a384693a8c6241a379c9854bfd14f418f4e4df1465ffa1734, 1.1 s
+[ 1529.3] [   10.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006097
+[ 1529.3]             24442336 bytes, sha256 47cb51478f53666b96ac581798a97edbdd71a00e24737dd9e437be97999d33f8, 0.9 s
+[ 1529.4] [   10.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008882
+[ 1529.4]             13173735 bytes, sha256 2506797fc4f39d0f6a1b04ca96fdbc6d7f03e6ff0512e4f3482fe520716f541a, 0.6 s
+[ 1529.6] [   10.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009482
+[ 1529.6]             33900829 bytes, sha256 ada5ea41b96cedfb0dd7452df0fca2453236451f925f22cd68a04e4d85f3485a, 1.5 s
+[ 1529.6] [   10.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004370
+[ 1529.6]             1149693 bytes, sha256 9875a9cff6347bbd23239d731dfc1c6f530012995f8ba8e937b764b9571635d2, 0.2 s
+[ 1529.8] [   10.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009051
+[ 1529.8]             25411766 bytes, sha256 c49e8b4cac8b28c5a5ed66d67d4f0f277b39bd7c8e9b4812d9764386fef8c4de, 0.9 s
+[ 1529.8] [   10.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008491
+[ 1529.8]             16792855 bytes, sha256 fbd14a5cf48a0bb84db5287fab42b123eff8e172659ad421ea2cbb63fc881825, 0.7 s
+[ 1529.8] [   10.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008290
+[ 1529.8]             34249998 bytes, sha256 b92b8a9b78b9e351ac7a32cbadf73d6cfb757305f6da42d1805d0a1d3d681f00, 1.1 s
+[ 1529.9] [   10.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/010025
+[ 1529.9]             1620856 bytes, sha256 35619c018ea0f03dee31afa951db1a13a5195382ada8200f8342a3a568e1fc60, 0.1 s
+[ 1529.9] [   10.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006927
+[ 1529.9]             17748164 bytes, sha256 0e4a7a8709b5b80234b9ee484c344c584db2ef6a5f1d3056715e231f9baf3f3e, 0.7 s
+[ 1530.0] [   10.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008778
+[ 1530.0]             42985300 bytes, sha256 3a35e06943afa9a954fa21443c38b471ffead61b584728d99be02e10e088582d, 1.4 s
+[ 1530.0] [   10.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008901
+[ 1530.0]             20723139 bytes, sha256 94df68a94a736af5f2564790d1ee07ac3d24fc486ba203eabb32289ba63da7ed, 0.7 s
+[ 1530.2] [   11.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008223
+[ 1530.2]             29853485 bytes, sha256 8f3b50e01b357f0bf68175abf658025cf64e24f9bb17b8b036391ed0ea0d8a41, 1.0 s
+[ 1530.4] [   11.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006671
+[ 1530.4]             18473227 bytes, sha256 e26cc1a4be27f3979d0ed3d4f20d86abf42f1ad31e8c08d2d4a02546b382ba28, 0.8 s
+[ 1530.4] [   11.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007470
+[ 1530.4]             34759193 bytes, sha256 759f585d6c7da2cc76f1250ed545d7fb1423fe42160a68fd1c8e9427fd4ebd39, 1.1 s
+[ 1530.6] [   11.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001037
+[ 1530.6]             41380191 bytes, sha256 f5da2493a0c43d7a074feffdd3271bfc7e6c8d603adc3695584c10b9579191dc, 1.3 s
+[ 1530.6] [   11.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001736
+[ 1530.6]             43777477 bytes, sha256 7452545c987742d51f105d234f0a8960a88b1225d7129a56db5222816dc067c6, 1.4 s
+[ 1530.6] [   11.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007019
+[ 1530.6]             17709494 bytes, sha256 ac01f54e3a8efcb8016a39a5311eb29c377ee13bb9a470ce4e1138425fa2297c, 0.7 s
+[ 1530.7] [   11.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009788
+[ 1530.7]             9671913 bytes, sha256 f7b5c640098098f90547458cc5342d0215dda827c0b83da8856e5997b582fc45, 0.5 s
+[ 1530.8] [   11.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006146
+[ 1530.8]             25932723 bytes, sha256 e5ffecf44ef354976b28430813b7dcf24f28117d0ccfe6e2cb455d197b245e8c, 0.8 s
+[ 1530.9] [   11.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009101
+[ 1530.9]             32326000 bytes, sha256 3d6100a01ae264baddb3c69b2d0fb0467f18c88429bb1be70c9888b4386fe8b6, 1.1 s
+[ 1531.0] [   12.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002049
+[ 1531.0]             38270652 bytes, sha256 e28b7029b7cb8b345502113cba32ced88839b580a364c9c64e8ea363737cb1df, 1.3 s
+[ 1531.1] [   12.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001303
+[ 1531.1]             35879415 bytes, sha256 944c6458597588ac4fff2b11d313acaa3831aeae5d06920c66c3d44d1b50a0f4, 1.2 s
+[ 1531.2] [   12.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008950
+[ 1531.2]             16616146 bytes, sha256 da04d7f93552ecade82bf5fa7f07781504d3855ad14f239d58942505740de3cf, 0.6 s
+[ 1531.2] [   12.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006736
+[ 1531.2]             17833206 bytes, sha256 ab622eaad383bc37030187e46dd5f2339257d8bcdb0b7e1fef3af4591d181ffe, 0.8 s
+[ 1531.4] [   12.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000877
+[ 1531.4]             43512119 bytes, sha256 113a810eeb1202398bee36844f26d83e1caf3b70f95580603f9c72efa9722104, 1.3 s
+[ 1531.5] [   12.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002116
+[ 1531.5]             39784892 bytes, sha256 04073983f44b85fa3b4472add248eb86d3f0f302d2e8708806d03b3987e77ad3, 1.9 s
+[ 1531.5] [   12.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001192
+[ 1531.5]             33141506 bytes, sha256 466322b4c4ae482858c18047dbdc8d6bafa74ac2f0bdf7ab72ea1f5979954c6e, 1.1 s
+[ 1531.5] [   12.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006383
+[ 1531.5]             23593951 bytes, sha256 1aec86bac8a327bce3a82b465b5363ff82a50a7d1c21148c971d1d90f8eea045, 1.0 s
+[ 1531.6] [   12.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006077
+[ 1531.6]             14460547 bytes, sha256 f5328c80dcce6596427539064529760505b95213e1972eb262abed0396dd8fb7, 0.6 s
+[ 1531.6] [   12.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006634
+[ 1531.6]             17861222 bytes, sha256 080c0e0592f347ff5381a1fd5ac086cc7e8e40ae08c5c795bd4713a358612483, 0.7 s
+[ 1531.7] [   12.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009454
+[ 1531.7]             625872 bytes, sha256 b81cd078f9f9c16d3e5fca61d399b4cf68a4122c11dbb2bd29314483513cac13, 0.1 s
+[ 1531.7] [   12.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005531
+[ 1531.7]             32255080 bytes, sha256 e39c2de5c26a7962089cb0c3cff5ad3b65cd3e992be12127388653bced77cebc, 1.1 s
+[ 1531.7] [   12.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008426
+[ 1531.7]             17709254 bytes, sha256 4ba5f50f04fac21a616028d1d5be5828bafe0dda40012097a37e964b131b332d, 0.6 s
+[ 1531.9] [   12.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009140
+[ 1531.9]             2332149 bytes, sha256 244250fb1b5a5e6fdb9c15b8464f0b431834d7f6cc47f473668d357234b22246, 0.3 s
+[ 1532.0] [   12.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005215
+[ 1532.0]             8875557 bytes, sha256 87931708662ef24e3efca2e11b043ca4b2ef09ba2447be98bd334fb301d9300c, 0.5 s
+[ 1532.3] [   13.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/010063
+[ 1532.3]             15965252 bytes, sha256 73fc5c86ecd2598cea045d4318660beb4b3490bf93ff9bffa0e6ea78e62aeaec, 0.9 s
+[ 1532.3] [   13.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005313
+[ 1532.3]             21917351 bytes, sha256 5a9700b95fc254b842d32c7f403874f748f43567aec6ba0f4572b2c69b253a58, 1.2 s
+[ 1532.3] [   13.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005375
+[ 1532.3]             5834556 bytes, sha256 2b2d4a87b3d1fda0604f18c8e379a1e5486a0680464103696da233e8c773c35e, 0.6 s
+[ 1532.5] [   13.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006798
+[ 1532.5]             25587299 bytes, sha256 0becd9d19c73110ebb0fae2fb8b1a67be0f65fb52c0e688e936bdd485eca2a25, 1.3 s
+[ 1532.5] [   13.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002484
+[ 1532.5]             41416836 bytes, sha256 c7b4c11f2594e2e0496cab5ce87a58e8c84853dcde4a294a876607d22c4daae3, 1.8 s
+[ 1532.5] [   13.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005171
+[ 1532.5]             12501543 bytes, sha256 6fd61b63527c655acdad3e03f80bf76359f83ef2282c7b900ab1c8144b0f70e2, 0.6 s
+[ 1532.6] [   13.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001203
+[ 1532.6]             47265068 bytes, sha256 78d6f1b0cd341be1f86b3f8d67510dd55c51b4c82f5b662646d634af62d1cf5c, 1.9 s
+[ 1532.7] [   13.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004887
+[ 1532.7]             1644280 bytes, sha256 ea8c0d61a38cd09bb28aaf21412c277d23d54c21d70ee9ea0053d903f77e9cba, 0.1 s
+[ 1532.8] [   13.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004355
+[ 1532.8]             17172363 bytes, sha256 36c4494804d0f31007d03f40db2ee792116fbe31869dd732c761d66afd780e72, 0.5 s
+[ 1532.9] [   13.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007355
+[ 1532.9]             26070079 bytes, sha256 1845256d5f546c549eb5528c39b4f2ec6cf23e70efd5a063ecf2cc1009dae05b, 0.9 s
+[ 1533.1] [   14.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007218
+[ 1533.1]             17730755 bytes, sha256 abf7289e3d0b05e326ae050ba0974162f2cde2b2dc838bf26b3ef065210982d0, 0.7 s
+[ 1533.1] [   14.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004598
+[ 1533.1]             12686089 bytes, sha256 6b327e12d0c4127009ea3b01f90806a522a301e638d031eec466090e49207c13, 0.6 s
+[ 1533.2] [   14.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008767
+[ 1533.2]             38807753 bytes, sha256 a49a8c76795637277a64ddcbfc9f2cfd4ae60632af63bed7d9d6f440a3a5138b, 1.7 s
+[ 1533.3] [   14.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009722
+[ 1533.3]             11657473 bytes, sha256 5fcb81d2a1f7a859b3988aba54eda601662dc7ba041f16e39dae36d2153af39e, 0.6 s
+[ 1533.3] [   14.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001109
+[ 1533.3]             40204059 bytes, sha256 93915f867943e7b9b10620bdf109350b7b857b7d187869d048652b939d8cd858, 1.6 s
+[ 1533.4] [   14.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000466
+[ 1533.4]             41947945 bytes, sha256 b04b23e906caed913263549c54a08974633df99ca28ff5e257d321e4df0d55bb, 1.7 s
+[ 1533.6] [   14.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009580
+[ 1533.6]             37604566 bytes, sha256 bb6b115b96caac42ee80106ccc67a2e8f6f606e085d719c65519ef0ee8eb271d, 2.1 s
+[ 1533.6] [   14.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008642
+[ 1533.6]             37614883 bytes, sha256 d643a1209bd39921d1d169f72e8690e3095d59075d8e555b587a73c2480f22c9, 1.1 s
+[ 1533.6] [   14.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007050
+[ 1533.6]             17729272 bytes, sha256 2a14ca5d8733339e53731a4eb8f9ce09a84e6480e0d6ecb11a38bd0e1ad05edb, 0.8 s
+[ 1533.7] [   14.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008285
+[ 1533.7]             4692001 bytes, sha256 65b6f7f6e2b0111ac720cfb76080d6348cfee252f78bd2532bb045717a7339db, 0.3 s
+[ 1533.7] [   14.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009455
+[ 1533.7]             1342760 bytes, sha256 9e0804635bae3ac56a90754e0ba53686c8216dc992e515d394274150cbfcf54a, 0.1 s
+[ 1533.8] [   14.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001700
+[ 1533.8]             46514916 bytes, sha256 f539240bacddfabdbe77f5ed97bd559739f3336537a1cb453943cdc982ed1681, 1.4 s
+[ 1533.8] [   14.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009623
+[ 1533.8]             12412722 bytes, sha256 5665c761c5a63fd4b71ecdf6072e56720ea9ce9dcfd30f2603e9a63938817de0, 0.6 s
+[ 1533.9] [   14.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000688
+[ 1533.9]             38674817 bytes, sha256 c126c861dcda586d7de0d065b4a792aa45cd14887f5ddfaf83d8b96c429adcfc, 1.3 s
+[ 1534.1] [   15.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002907
+[ 1534.1]             39107015 bytes, sha256 8fbe9ba95aebad8dc1cca4c510be0d8e5630a203e7f149880511dd1a72813c16, 1.3 s
+[ 1534.1] [   15.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003621
+[ 1534.1]             32159583 bytes, sha256 ca2d52cff7e872d0f746a9d89d5098d18a6696240abb370a9487c3f0996a04cc, 1.1 s
+[ 1534.2] [   15.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006497
+[ 1534.2]             7334379 bytes, sha256 4d3b87b6a7c9b1188509066fdbe5e10178f9c92ee91cf4aeb0b948cf06e36bd9, 0.4 s
+[ 1534.2] [   15.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005621
+[ 1534.2]             27963069 bytes, sha256 92dc5278514321b142a0afbd9a96282f41fcd9f8c5ea156adcf59105639f6720, 1.1 s
+[ 1534.4] [   15.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002082
+[ 1534.4]             38322262 bytes, sha256 e63b2095c42c6bb95ff17bf253e642feb582147e81678c63290c96946aa8bdd4, 1.2 s
+[ 1534.5] [   15.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003056
+[ 1534.5]             454022 bytes, sha256 12e4b06609e3b12d92768ee0fac986d8247e816e0a41755dbec1df7e1c733561, 0.1 s
+[ 1534.7] [   15.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006145
+[ 1534.7]             24528887 bytes, sha256 badbe92df4fb6657a6dc9c81165d9d9f3c1314591e239082e3c5c1af036097a1, 1.1 s
+[ 1534.7] [   15.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006080
+[ 1534.7]             25151538 bytes, sha256 a7658b1c81b19756a155fbb78639ff3477d8eb3773af53484c1d06555516e1ff, 1.0 s
+[ 1534.7] [   15.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/010116
+[ 1534.7]             19400339 bytes, sha256 eb04c5ab4bc221cf58372d0f05653a766766b62cb2c5d177c5edc611c7003b68, 0.8 s
+[ 1534.8] [   15.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005542
+[ 1534.8]             47335981 bytes, sha256 7cec7828a9ee133b2fc06ef91e3aa12399a310f2a17b0743438f1251d6e7fd4b, 1.5 s
+[ 1534.8] [   15.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008625
+[ 1534.8]             38154106 bytes, sha256 a1f4cd8140817fb4cbc651022013d6ba43c7ca3d5fce0e95e356926c04fd5dc8, 1.2 s
+[ 1534.9] [   15.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006559
+[ 1534.9]             26336668 bytes, sha256 3379011be2f8b4bfdfbb7b0069ac89e1280e4b163fb1ba44433859d996c667e8, 1.0 s
+[ 1534.9] [   15.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007426
+[ 1534.9]             17699908 bytes, sha256 abaa175ebab497dce1ed6c694ec2b5ebfffae043c8e589f101e6655d1fc720f4, 0.8 s
+[ 1535.0] [   15.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000501
+[ 1535.0]             40119044 bytes, sha256 37311e672600bbe3f5a824c94c4df028345b4000113ea708e6b7d3363522fffb, 1.3 s
+[ 1535.0] [   15.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009082
+[ 1535.0]             1094245 bytes, sha256 d7dde4879bb8ad35e02d2e6aa726c2ca836dce94a0e53a1c98cf5d1fcf53203b, 0.1 s
+[ 1535.0] [   16.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006128
+[ 1535.0]             24533829 bytes, sha256 0112d31fc276819a73190e3ffdb01dd903450853af2b8c9127473a5db42c5c67, 0.9 s
+[ 1535.2] [   16.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008477
+[ 1535.2]             10188101 bytes, sha256 b220d7a28cbfaff290d3d7d43cb8f3cee622a1a0d150e5e25eb665bf1d679e4e, 0.5 s
+[ 1535.4] [   16.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009249
+[ 1535.4]             1586000 bytes, sha256 e2d39b4555e4b20ac2cc7fb11f5b5977b3055e845291ecdb4f091aa415395c5c, 0.1 s
+[ 1535.4] [   16.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002709
+[ 1535.4]             39824372 bytes, sha256 778fd25fae7f69d816d07b7199d5e7cdc526d7817452aa1b35cdf736ba4c45e2, 1.3 s
+[ 1535.5] [   16.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006698
+[ 1535.5]             17791212 bytes, sha256 1d84cfac2f9c04dfe9c8564fddf926702e5821b8cad8bd768d71261129bef809, 0.7 s
+[ 1535.6] [   16.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008591
+[ 1535.6]             40121256 bytes, sha256 22e6be02b50b63f0fe7af7444c3ba468571ef5f525ac0a6eb87732b2d07cafc3, 1.3 s
+[ 1535.7] [   16.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009248
+[ 1535.7]             5753376 bytes, sha256 76029796afb63523511209c573a193a281949ac9c7384636629968ac1b1ec215, 0.3 s
+[ 1535.7] [   16.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003534
+[ 1535.7]             32865288 bytes, sha256 d12d1ae4899da5ad0f9b32958adc77ce014fefe6a07c3158566172a79b6e77c5, 1.1 s
+[ 1535.7] [   16.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006749
+[ 1535.7]             17791417 bytes, sha256 04592c2f541be4fac38ed7a419a7080c12753f202603a71b0cdc2ab00319702f, 0.7 s
+[ 1535.8] [   16.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006588
+[ 1535.8]             17821298 bytes, sha256 685ba8a585734b7d88caa4351bfce098855fa45515bed2f7b726ea9028dc8cca, 0.8 s
+[ 1535.8] [   16.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007277
+[ 1535.8]             17726114 bytes, sha256 b355b38aa48739181afaeca2cd89dc359c9501d76775eef1869ff02f975a35cf, 0.7 s
+[ 1535.9] [   16.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009768
+[ 1535.9]             36144514 bytes, sha256 8b82d5675b9c0449573f5b522d8890208ee251dd716d522e5c693555c181ba7e, 1.2 s
+[ 1536.0] [   16.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003531
+[ 1536.0]             40554216 bytes, sha256 807823e2febbd79f667bd33ab9ff952a6d52f29f4eb5af985eb903c3217dd505, 1.3 s
+[ 1536.2] [   17.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000426
+[ 1536.2]             41501035 bytes, sha256 9fd4f422802a8da1932f9192ce48e31223398443bd3e9db1d24565a51eaf10c4, 1.4 s
+[ 1536.3] [   17.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005925
+[ 1536.3]             24557455 bytes, sha256 e6a38437e7b50f2fd4a7de2c271e311074dbf4619d823d101da1b65a30535a38, 0.9 s
+[ 1536.4] [   17.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008970
+[ 1536.4]             3377615 bytes, sha256 1f3cfdc174f7cc15eded699d18f793b30e485acb67d6dcfad0e3b74f55a871f9, 0.2 s
+[ 1536.4] [   17.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003916
+[ 1536.4]             30702372 bytes, sha256 5b2074386bd875fe26bfaf87027f8127885e2c658f421085f88216bc4f404593, 0.9 s
+[ 1536.5] [   17.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006997
+[ 1536.5]             17738199 bytes, sha256 17b0d57ac9fdf3be317f48555c318b01fc6012fb9a3fbcd7dc9f42626805e68d, 0.7 s
+[ 1536.6] [   17.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004911
+[ 1536.6]             57085129 bytes, sha256 662fe92f34a1831e7ce7f50f74630454dbb576338b891d4e86a6fa1e531ebae8, 1.7 s
+[ 1536.6] [   17.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009407
+[ 1536.6]             2094803 bytes, sha256 45630e6523eefe9890e5cfdb813b5cd17e183f985801b45745217c9e00628c40, 0.1 s
+[ 1536.6] [   17.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008904
+[ 1536.6]             10318173 bytes, sha256 c8134dcc7bf6c5e1128353010cfdbda4e31d9ea897a6406336a102f45d9c1e7d, 0.3 s
+[ 1536.6] [   17.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008315
+[ 1536.6]             34459132 bytes, sha256 a6e0b5a0694fda11fcd97afc94ce9a2a8afee59f3622d2bc1d6b9c30d8d1dd12, 1.1 s
+[ 1536.7] [   17.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006338
+[ 1536.7]             30008419 bytes, sha256 6cbb0780c3ec257660b8a4b4d76ffb99be06a69a48b3d5f81a974a85b0b73e94, 1.0 s
+[ 1536.8] [   17.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005307
+[ 1536.8]             22586201 bytes, sha256 a91f043ab2fb4083b5e0181e46009ab72046bc7f586a74db2a3632d8b17f34b8, 0.8 s
+[ 1537.0] [   18.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000255
+[ 1537.0]             43923337 bytes, sha256 a63869f7bac250ae3f42cda50f1589581de3b1490caa63e58ac5ad9b8869cad0, 1.4 s
+[ 1537.1] [   18.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004732
+[ 1537.1]             10165872 bytes, sha256 1ae0bad3396b969992d282d3b3fa776974d1181d87e08c39f8804ea05bf9859b, 0.5 s
+[ 1537.2] [   18.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000492
+[ 1537.2]             45793227 bytes, sha256 2068aea6e7cbc23feb7ff353e55c84a693473871accca25ef092c46708ba2753, 1.4 s
+[ 1537.2] [   18.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003307
+[ 1537.2]             46391077 bytes, sha256 917cfbf0e1971db306a9f4781327fbe124c6da8fa03f918e11af6b43b1683d8c, 1.5 s
+[ 1537.3] [   18.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007043
+[ 1537.3]             17756862 bytes, sha256 0022fdd477383000b8d0aa571a1935e64700b7456ebea334de46baca2ecbb050, 0.6 s
+[ 1537.4] [   18.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008792
+[ 1537.4]             40125047 bytes, sha256 82b5365a110d9c31a675dbc72ddb662eae556b96ad4a3c4c8b23b5272e0a8394, 1.8 s
+[ 1537.4] [   18.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005537
+[ 1537.4]             30376135 bytes, sha256 e004aae4e573b40c0a91407acaecbba5b475df635490c0c87a6ae52cea6ec40f, 1.0 s
+[ 1537.5] [   18.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004622
+[ 1537.5]             20443243 bytes, sha256 2e649d62b0e138c4ae9070c7bbc690dd2ab7c8d84d3e81e69d5592e8c18e81ac, 0.9 s
+[ 1537.6] [   18.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006573
+[ 1537.6]             17873758 bytes, sha256 039aa49091e4b21b32b94d1c625c73a186758564f5460c9d3febfc2f0d2ff942, 0.8 s
+[ 1537.7] [   18.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006284
+[ 1537.7]             28975718 bytes, sha256 19a700e49953d41cf53334f01af403336391e0764f8d9def3e19499f6685a04c, 1.2 s
+[ 1538.0] [   18.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007170
+[ 1538.0]             17734639 bytes, sha256 174c679ea0146f3e9ec5c7d9c71d2a5fcb8ac6abb599bb9c7a266b9f5a9540f3, 0.8 s
+[ 1538.0] [   18.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002163
+[ 1538.0]             39619083 bytes, sha256 297cb2e4f2cb97344bacf4056304025686d2d5f7d1a1d1965db998cc4347b94d, 1.5 s
+[ 1538.2] [   19.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007048
+[ 1538.2]             17734790 bytes, sha256 e75098dd14f508b4b0ddfdfa98f7d8e0680541b58241ad9cb9630464c81a062e, 0.7 s
+[ 1538.2] [   19.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005945
+[ 1538.2]             24606839 bytes, sha256 ed48228553db17a48057a86b11240d874af0d3bbd6fedfd20f353c6bb2b2fe2e, 1.0 s
+[ 1538.2] [   19.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001852
+[ 1538.2]             45438606 bytes, sha256 c809c16e59689aaacb89b254500fda5a7b4ed9007179a5af29dd82a63b9842e6, 1.6 s
+[ 1538.2] [   19.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009126
+[ 1538.2]             17653825 bytes, sha256 64154bf4b87beac00cafcb7ca7b1f1aa23d65743cf5668f9235cb30f355247c8, 0.8 s
+[ 1538.3] [   19.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006800
+[ 1538.3]             26681554 bytes, sha256 a9cf4c28ae29f0cf95697fb8c533f386732a20680edbf8e67ce7ada3e6b4ac15, 1.1 s
+[ 1538.5] [   19.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008180
+[ 1538.5]             15007327 bytes, sha256 35e9027555c20df497a4c4e036b681167f80585f916fdf16ed1f3752459ef42f, 0.7 s
+[ 1538.5] [   19.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000590
+[ 1538.5]             40242851 bytes, sha256 d560b2360075862f3ed7edff013a18fdb1c157d12da9bead01c4c08d8bbb077c, 1.5 s
+[ 1538.7] [   19.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006521
+[ 1538.7]             2066615 bytes, sha256 084854483cea9f38fefd658c183ce6012cd645dbae2a7894a08957136a70788f, 0.2 s
+[ 1538.7] [   19.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003065
+[ 1538.7]             41881639 bytes, sha256 72d35ba58f5cacecc1819ebecbd410dfd0e333db42329752248241002c5a1cc9, 1.5 s
+[ 1538.9] [   19.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009053
+[ 1538.9]             29668120 bytes, sha256 06b60c561fdfe3e56282c615cc7e711a23686d15629efbeecf44054e8e3b81e7, 0.9 s
+[ 1539.0] [   20.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001480
+[ 1539.0]             28394909 bytes, sha256 b3131abf02a7ae335bc88529b17662e22be79d1a7d12b9cfbec26f8d1b769273, 1.0 s
+[ 1539.0] [   20.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003804
+[ 1539.0]             23629299 bytes, sha256 0fde0be311e2745052f29968a21df45962719bdd43a9b6d64215d7b0e558bfd9, 0.9 s
+[ 1539.1] [   20.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000304
+[ 1539.1]             42759560 bytes, sha256 802e1a1fc0c227f743518814a15b1bc8a2680af8ecf647a41dd687bde7abff3f, 1.5 s
+[ 1539.2] [   20.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001667
+[ 1539.2]             25649179 bytes, sha256 6ca3a608b4877c6194a5a1456a80df7b1b39d0f69cdd906eba6651170e25065d, 0.9 s
+[ 1539.3] [   20.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004651
+[ 1539.3]             23945945 bytes, sha256 6f11e7d7c0f9c08bea855aeec459c03445b7e7c57eaea115e16f2b864e9ef0b8, 0.9 s
+[ 1539.3] [   20.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009847
+[ 1539.3]             38760756 bytes, sha256 cdfe8bbb45c30e2d2d37414b0110eff5b8369bcc727f35735763daca78509c76, 1.1 s
+[ 1539.3] [   20.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001545
+[ 1539.3]             42733993 bytes, sha256 cb23d66ec22c44beeec064a9a956113a53028b10190d58aa1cf1a7ffe8b81aac, 1.9 s
+[ 1539.4] [   20.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009028
+[ 1539.4]             14350945 bytes, sha256 d70a8245cefb6cf124cbf366869d81cc7c41b42d40b7d9e60b75f62c4f54fa6a, 0.5 s
+[ 1539.4] [   20.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002067
+[ 1539.4]             40183460 bytes, sha256 a508f4f11a08862da981e31bf911adc0fb37488a1f614cc80c3bf549abf37f5e, 1.2 s
+[ 1539.5] [   20.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008908
+[ 1539.5]             796903 bytes, sha256 a48a420d31df8bb2d8cc12dd7d86b5beeaf2a5e649e424152028d00eb8cf2f44, 0.1 s
+[ 1539.5] [   20.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008288
+[ 1539.5]             29419446 bytes, sha256 e39aadaaba8d4a4aa7659202ecc4975fe587ce812cf8a900b07caf7a15837761, 1.0 s
+[ 1539.7] [   20.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006673
+[ 1539.7]             17933912 bytes, sha256 d1d992760ca438809263de44b5723650667cda293f51276fd81277748353cb97, 0.6 s
+[ 1539.8] [   20.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009975
+[ 1539.8]             18503232 bytes, sha256 dc3dcb14be89510490c38de0e018ba4cf6f4f81796736970c8a1e90b76cda010, 0.7 s
+[ 1539.9] [   20.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007728
+[ 1539.9]             17659662 bytes, sha256 f2476eef113c2db252e6b3e7dd3bde6efbad6673af240b0189e151aafe6f2bba, 0.6 s
+[ 1540.0] [   20.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000164
+[ 1540.0]             39226932 bytes, sha256 4c394342086634f04a1c20cabeeb365f267a34393ac976b6ba91fec0a5dbbae9, 1.3 s
+[ 1540.1] [   21.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002927
+[ 1540.1]             38619509 bytes, sha256 9e4a6b69dc74d16e8babc97cd97f3d9debfd3bfd6e6ba62f60d7344d29d7439f, 1.4 s
+[ 1540.4] [   21.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000934
+[ 1540.4]             37897982 bytes, sha256 63c323a005eadfb29fdbfc083746252d9095dc3db3e100bc23747b70efb9ab50, 1.4 s
+[ 1540.7] [   21.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000358
+[ 1540.7]             42397502 bytes, sha256 882e23aa97497aa8afbaae42ea25c26b13a63cb0a5f9cc6212ad5b2ff75dc17a, 1.5 s
+[ 1540.7] [   21.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000632
+[ 1540.7]             43720219 bytes, sha256 e756c5d22670008d170336c4a1f1c0bfa54befd80a4befa9087f2b78ff5295f1, 1.5 s
+[ 1540.8] [   21.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007892
+[ 1540.8]             40838117 bytes, sha256 7808533a9a180813c58d1f90599a10ab18889e9109ceb023f60dc099d6136660, 1.3 s
+[ 1540.8] [   21.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001682
+[ 1540.8]             39266408 bytes, sha256 42bf13f2a58c2340f9415dae9213ed996f017821485e1281b392c17cfc1fa533, 1.4 s
+[ 1540.8] [   21.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005908
+[ 1540.8]             26788271 bytes, sha256 a536c532c1b36b050e7b8e97db478b56ddc15fb5db29f6482f00f265ed96fc50, 0.9 s
+[ 1540.9] [   21.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008294
+[ 1540.9]             34178482 bytes, sha256 c7ccb1c78dc9c33eca154bd92bf2a8ae13da38522dd70cca6787a95713357e69, 1.6 s
+[ 1541.0] [   21.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009745
+[ 1541.0]             2184197 bytes, sha256 37fbc5a925cbc45c976b9d674700a3cf68fda3ceb4e72aeb85224dc101c223ab, 0.2 s
+[ 1541.0] [   21.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009206
+[ 1541.0]             8485369 bytes, sha256 ef81c6620af0a7448ff27fc486e52f4d5ef00f2116507017a3113a0542efa56d, 0.3 s
+[ 1541.0] [   21.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003867
+[ 1541.0]             30903234 bytes, sha256 a4b546dec2a99b8323271c88622b45a27874738a1889c731f73823c8d98304a1, 0.9 s
+[ 1541.0] [   21.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000708
+[ 1541.0]             34498109 bytes, sha256 80770b8dcd9778abf719811b724c805d3c06e25f1a1b3a0a48efd7a1cbcf4e89, 1.2 s
+[ 1541.0] [   22.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000803
+[ 1541.0]             35149810 bytes, sha256 cef062c4d19b726355e50988cddfffb207458de25716ce258d4cc21f2a48d052, 1.6 s
+[ 1541.1] [   22.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002871
+[ 1541.1]             40995016 bytes, sha256 ba9f406ea295aaef5371d2a6e6f1f38a85061b031ec2cb3f1fced8dbfdc546bc, 1.4 s
+[ 1541.2] [   22.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006513
+[ 1541.2]             13590976 bytes, sha256 ecf4b25b0e2f5b3c24b9dd1d27cee76ac3aaf9e2c8281c4efafb4641c940eae2, 0.5 s
+[ 1541.3] [   22.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007126
+[ 1541.3]             20217681 bytes, sha256 1de5564c44e8efa94c14c3b6eea3e5c9b40e780b539b0b69ad332e847af1fc2d, 0.9 s
+[ 1541.4] [   22.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002919
+[ 1541.4]             40231171 bytes, sha256 d100a3c7e4bcbaa16d37a4ced99fe717d393cb3a61233066f504ff84dddd0ba9, 1.4 s
+[ 1541.4] [   22.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009529
+[ 1541.4]             6013384 bytes, sha256 2a3eb86c7b82360658ab8d0f83140a44af37e672294872236a05a28158c33c2a, 0.4 s
+[ 1541.5] [   22.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006710
+[ 1541.5]             17804610 bytes, sha256 0716e0101363307f2f7283c217bbd5fa9b00ac39b34648c457bc7cd7fbd40db1, 0.7 s
+[ 1541.7] [   22.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007240
+[ 1541.7]             17744994 bytes, sha256 f405c5b234d87aed6e10941da7cec166854c950c5a64a8447da62d050a4551e9, 0.8 s
+[ 1541.7] [   22.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004408
+[ 1541.7]             15683740 bytes, sha256 9317d06999f0b3f240495f61dd7d1bb668b0dbe13e49872a925af625500ff9f0, 0.7 s
+[ 1541.7] [   22.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004982
+[ 1541.7]             18347527 bytes, sha256 a7210d82c5c9869b8611305049a0c69a365ba4d11d8eaa427d6c023f6c6832ac, 0.8 s
+[ 1541.8] [   22.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009700
+[ 1541.8]             23809048 bytes, sha256 b2881c27989a13a6a38b69d35fb45e50f8e0ce48b1e0b892f7c98813ed823182, 0.8 s
+[ 1541.9] [   22.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005859
+[ 1541.9]             17140131 bytes, sha256 e5aaa444062cbd6e21d1e33961babe231b54fcb89e08e3b7ef045eab2b49edd4, 0.7 s
+[ 1541.9] [   22.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008943
+[ 1541.9]             34557415 bytes, sha256 28cb5ad8a6cf7f1af666f6c972f9c85e7c35fd042d2b4cef247bace19bf58793, 1.1 s
+[ 1541.9] [   22.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007107
+[ 1541.9]             17716303 bytes, sha256 18dcacaba26f7780ca932a547412d78fa832be139045904d786b403aaffb125a, 0.5 s
+[ 1541.9] [   22.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009063
+[ 1541.9]             19144659 bytes, sha256 11804d1da802ef52943def1cb525fc03270c1555a5b49fc0a826dd69cdd2c52c, 0.9 s
+[ 1541.9] [   22.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003996
+[ 1541.9]             25204567 bytes, sha256 61061843cf24e96227d111aaba1754a4c84d17da1578a64eb10883578b06b1e0, 1.0 s
+[ 1542.0] [   22.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005141
+[ 1542.0]             2432535 bytes, sha256 8950c371355b74454d272b65513aa017bbba8bebea30f742ff681dbced4a9751, 0.1 s
+[ 1542.0] [   23.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009993
+[ 1542.0]             6757315 bytes, sha256 43fa5751f1f805f2c62360c5aa8c76533698ca7937228791ced067a25766a5ee, 0.3 s
+[ 1542.1] [   23.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009134
+[ 1542.1]             1726478 bytes, sha256 319a92eb68238bf4a9342dda97c43b8849e290eb9979afd6baddd71c46d3197e, 0.2 s
+[ 1542.1] [   23.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004612
+[ 1542.1]             3847293 bytes, sha256 60126e9b500d4751bbd7f491d7831730bf9f5143770997b207e466e42e24e561, 0.2 s
+[ 1542.2] [   23.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007454
+[ 1542.2]             17736626 bytes, sha256 8cd932cb333403e3f38a3afae94683b70cb9a5bb34777341725cf1c1ae62e323, 0.6 s
+[ 1542.2] [   23.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000062
+[ 1542.2]             348757 bytes, sha256 096c30e6350ec634c8e2cd4a5bee0e1b7ac72c366e86120a4ae783b9d664f911, 0.0 s
+[ 1542.4] [   23.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004858
+[ 1542.4]             11542540 bytes, sha256 e7815c209bacd3464abb7debfef8971005abe54835413a7b2d0775a64432e60a, 0.5 s
+[ 1542.4] [   23.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008482
+[ 1542.4]             16322221 bytes, sha256 601fbfabfbcd71a1d2813740082780b76fd59b9f73f070398a72e9187ce4972f, 0.7 s
+[ 1542.7] [   23.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006932
+[ 1542.7]             17743476 bytes, sha256 3b506e3a557285d124bebf825af234f7fb7a2a4267a23468e790644dd6a0aa98, 0.8 s
+[ 1542.7] [   23.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004279
+[ 1542.7]             42554241 bytes, sha256 83f520979360ec3af5e240708a7cae04179f477f75581173d4b8c54c13148781, 1.3 s
+[ 1542.8] [   23.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001427
+[ 1542.8]             48636682 bytes, sha256 f29851f7fd948f0a8c237eb34cc60132880c291d3863cedbf7d09bdc0acf1033, 1.5 s
+[ 1542.9] [   23.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004990
+[ 1542.9]             19485663 bytes, sha256 ecf8a3de6658d3676c3736de457e1ea1caceafcbd2e2f2d6c68ed4f480fad04f, 0.8 s
+[ 1542.9] [   23.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007257
+[ 1542.9]             17730840 bytes, sha256 39226903dae56334720fa3c9ddf4c0df96d2de1e128595cd159b79d864ed96ef, 0.7 s
+[ 1542.9] [   23.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003910
+[ 1542.9]             22468253 bytes, sha256 b9a2e8a9e9525554e586884d38d5170a0508a8b13693d3d8a699d87f5ef3ac68, 0.8 s
+[ 1542.9] [   23.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007605
+[ 1542.9]             36118194 bytes, sha256 a6afb0e3e4276769b1193db3fb6800599be932593895296ba136a0a573cea587, 1.0 s
+[ 1543.0] [   24.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004367
+[ 1543.0]             8952442 bytes, sha256 5ef269c4acfd2f4fe179bfca100f7e5808c628ea3767171764ff5ecd6dc5fb60, 0.4 s
+[ 1543.1] [   24.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007821
+[ 1543.1]             16034250 bytes, sha256 1ca6dbe85c6e66632c6ade56acef3a428554f9de0e54c120b008c53dac6d9d5e, 0.7 s
+[ 1543.1] [   24.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008267
+[ 1543.1]             30425700 bytes, sha256 f92daa645aff7127be759497ac1b63ccea129780ededde6273c3e060b6c8313b, 1.1 s
+[ 1543.2] [   24.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007029
+[ 1543.2]             31742717 bytes, sha256 3a3954ee7ab5acbcb35227f089b5d5c34ca782a303b7b2da6afa0f2e203652bf, 1.2 s
+[ 1543.4] [   24.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001662
+[ 1543.4]             39538877 bytes, sha256 690c4274546f93bfe015ef9068dd5f4718dfa9f5c1578b780f9504bf7d1e3d20, 1.7 s
+[ 1543.6] [   24.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/006078
+[ 1543.6]             24581308 bytes, sha256 b77dc2d710b57ea9fea888e6e524c2427e5b65e6d7b27406a7e9c9b80e79db36, 0.7 s
+[ 1543.6] [   24.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/010129
+[ 1543.6]             28811914 bytes, sha256 57a73d908203bf9e49643cd97abe448dacd407beac8eeac66e6f0cba819109f4, 0.9 s
+[ 1543.6] [   24.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008387
+[ 1543.6]             34772937 bytes, sha256 9edb8fe17e72d1506f550821a57c671638c1e9d198851939c8b6462551944f57, 0.9 s
+[ 1543.7] [   24.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009058
+[ 1543.7]             20948863 bytes, sha256 fe73dc0f1fcdb718a87bdde1755a328f08d0154f94a6750986f7c28c39df1a76, 0.5 s
+[ 1543.7] [   24.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004672
+[ 1543.7]             37421638 bytes, sha256 1d1d1de74f1b8d98524e740c271d13d5f93de06cb3df2bddcc4ee59d836db5a8, 1.3 s
+[ 1543.7] [   24.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000952
+[ 1543.7]             39438667 bytes, sha256 cd5c57187c1a73c1a94265701922e42d15de993b94067efbdb05ae5407e9cd99, 0.9 s
+[ 1543.7] [   24.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005608
+[ 1543.7]             33787304 bytes, sha256 1f58688a95c718e7dcb251409507f74d9e67ae197e7f4d8affa30f9a5aeb3e4d, 0.8 s
+[ 1543.8] [   24.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004416
+[ 1543.8]             34322914 bytes, sha256 e67c2c5ce4d512900db597209c984de78e958bfc4baf861b93c9083d1c56216e, 0.8 s
+[ 1544.3] [   25.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005417
+[ 1544.3]             71185811 bytes, sha256 66c564fc170ed4358f4602a279c5b421996765c203bcaf60ded07d211dc19f11, 1.4 s
+[ 1544.4] [    25 s] downloaded
+[ 1604.7] [    86 s] read 104662605 records
+[ 1610.9] [    92 s] taxon tree: 144660 names in the 10187267 records of gbif8, 608247 in all files
+[ 1618.8] [   100 s] boxes 100000000
+[ 1619.0] [   100 s] 4212 requests, 3445 ask for one taxon, 311 for a span of taxa
+[ 1654.6] [   136 s] scaled
+[ 1670.3] [   151 s] written
+[ 1675.8] [   157 s] gbif100 done: 100000000 boxes, sha256 32ba9cadd0c39c978c28d637327e33f4370bd9964a70ec01df1e613fd3cad825
+[ 1676.1] == python3 run2b.py ./bbcli data out/gbif100 disk --cold gbif100 --filler 78.5 --threads 8 (04:30:07Z, free memory 49 GB, free disk 129G)
+[ 1787.7] [   111 s]     packed leaves: groups of 64 boxes, 323462 pages, 106.0 bits per box, 8679.679 leaf pages per logged query
+[ 1906.7] [   230 s]     packed leaves: groups of 309 boxes, 323341 pages, 106.0 bits per box, 8665.392 leaf pages per logged query
+[ 2893.3] [  1217 s] gbif100   R:packed:64            bits 105.95 bytes 13.467 rows 13.244 open 0 pages 29305 P 29305 joined 4007.2 near 259.57 ansp 9985 either 31383 ejoined 3878.1 enear 263.95 us 1.5168e+05 med 30.35 p95 1.0534e+06 qps 0 order 36.61 code 226.89 wrong 0
+[ 3448.6] [  1772 s] gbif100   R:eqv:26:p             bits 25.99 bytes 3.816 rows 13.248 open 2.9011e+06 pages 26167 P 26167 joined 2709.8 near 239.71 ansp 9994 either 28280 ejoined 2628.3 enear 246.43 us 50632 med 21.29 p95 3.1721e+05 qps 0 order 42.39 code 3.313 wrong 0
+[ 3656.6] [  1980 s] gbif100   R:rot2:26:p            bits 25.78 bytes 3.775 rows 13.248 open 8.8894e+05 pages 18062 P 18062 joined 3023.8 near 235.7 ansp 9994 either 20999 ejoined 2910.3 enear 248.65 us 27292 med 16.36 p95 1.5798e+05 qps 0 order 42.39 code 5.976 wrong 0
+[ 3660.2] [  1984 s]     tuned Rcol264: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 10.676 (start 16.145), 24 choices tried
+[ 3860.1] [  2184 s] gbif100   R:col2:26:p            bits 25.86 bytes 3.786 rows 13.248 open 9.0566e+05 pages 18486 P 18486 joined 3060 near 236.16 ansp 9994 either 21380 ejoined 2940.8 enear 248.74 us 25932 med 15.51 p95 1.5864e+05 qps 0 order 42.39 code 6.185 wrong 0
+[ 3866.9] [  2191 s]     tuned Rautou64: rule 0 sm 0.005 eps 1 prior 0.1, held-out pages 10.272 (start 10.333), 35 choices tried
+[ 4022.6] [  2346 s] gbif100   R:autou:26:p           bits 25.94 bytes 3.795 rows 13.248 open 3.1706e+05 pages 16045 P 16045 joined 3224.7 near 231.33 ansp 9994 either 19412 ejoined 3095 enear 245.9 us 19837 med 16.06 p95 1.1531e+05 qps 0 order 42.39 code 11.435 wrong 0
+[ 4031.7] [  2355 s]     tuned Rauto64: rule 0 sm 0.02 eps 0.4 prior 0.1, held-out pages 8.282 (start 8.457), 33 choices tried
+[ 4282.3] [  2606 s] gbif100   R:auto:26:p            bits 25.85 bytes 3.786 rows 13.219 open 1.4566e+05 pages 10787 P 10787 joined 4186.4 near 216.44 ansp 9499.8 either 15069 ejoined 4067.5 enear 238.69 us 25422 med 15.84 p95 1.6809e+05 qps 0 order 42.39 code 16.949 wrong 0
+[ 4524.7] [  2848 s] gbif100   R:eqv:53:p             bits 52.91 bytes 7.181 rows 13.248 open 1.0507e+06 pages 17814 P 17814 joined 3503 near 238.04 ansp 9994 either 20839 ejoined 3311.7 enear 249.24 us 32972 med 18.76 p95 2.0908e+05 qps 0 order 42.39 code 3.898 wrong 0
+[ 4677.5] [  3001 s] gbif100   R:rot2:53:p            bits 51.55 bytes 6.997 rows 13.248 open 34195 pages 6156.4 P 6156.4 joined 2338.8 near 173.57 ansp 9994 either 12530 ejoined 2290.3 enear 234.05 us 20578 med 15.02 p95 1.2679e+05 qps 0 order 42.39 code 3.441 wrong 0
+[ 4827.8] [  3152 s] gbif100   R:col2:53:p            bits 52.53 bytes 7.12 rows 13.248 open 36338 pages 6313.1 P 6313.1 joined 2405 near 180.96 ansp 9994 either 12589 ejoined 2324.6 enear 236.51 us 20811 med 15.25 p95 1.2971e+05 qps 0 order 42.39 code 3.586 wrong 0
+[ 4983.6] [  3307 s] gbif100   R:autou:53:p           bits 52.74 bytes 7.146 rows 13.248 open 13611 pages 3171.8 P 3171.8 joined 1719.8 near 187.53 ansp 9994 either 10898 ejoined 1985 enear 246.63 us 21393 med 15.28 p95 1.3562e+05 qps 0 order 42.39 code 5.638 wrong 0
+[ 5210.4] [  3534 s] gbif100   R:auto:53:p            bits 52.6 bytes 7.13 rows 13.205 open 9631.8 pages 2126 P 2126 joined 1319.9 near 162.16 ansp 9944.5 either 10448 ejoined 1952 enear 239.82 us 23202 med 14.08 p95 1.4333e+05 qps 0 order 42.39 code 7.373 wrong 0
+[ 5211.4] [  3535 s] PASS OK gbif100 all rules among themselves: answers that differ 0
+[ 5348.8] [  3673 s] gbif100   R:auto:53:p            bits 52.6 bytes 7.13 rows 13.205 open 915.12 pages 549.48 P 0 joined 0 near 0 ansp 0 either 0 ejoined 0 enear 0 us 16699 med 10.15 p95 1.3044e+05 qps 0 order 42.39 code 9.633 wrong 0
+[ 5349.4] [  3673 s] PASS OK gbif100 300 queries against brute force: answers that differ 0
+[ 5417.0] [  3741 s]     prepared R:eqv:26:p, 3.82 bytes per box in memory, 13.25 on disk
+[ 5430.7] [  3754 s]     prepared R:rot2:26:p, 3.78 bytes per box in memory, 13.25 on disk
+[ 5444.0] [  3768 s]     prepared R:col2:26:p, 3.79 bytes per box in memory, 13.25 on disk
+[ 5459.2] [  3783 s]     prepared R:autou:26:p, 3.80 bytes per box in memory, 13.25 on disk
+[ 5527.5] [  3851 s]     prepared R:auto:26:p, 3.79 bytes per box in memory, 13.22 on disk
+[ 5543.0] [  3867 s]     prepared R:eqv:53:p, 7.18 bytes per box in memory, 13.25 on disk
+[ 5562.5] [  3886 s]     prepared R:rot2:53:p, 7.00 bytes per box in memory, 13.25 on disk
+[ 5580.6] [  3904 s]     prepared R:col2:53:p, 7.12 bytes per box in memory, 13.25 on disk
+[ 5598.0] [  3922 s]     prepared R:autou:53:p, 7.15 bytes per box in memory, 13.25 on disk
+[ 5669.5] [  3993 s]     prepared R:auto:53:p, 7.13 bytes per box in memory, 13.21 on disk
+[ 5734.7] [  4058 s]     packed leaves: groups of 309 boxes, 323341 pages, 106.0 bits per box, 0.000 leaf pages per logged query
+[ 5736.2] [  4060 s]     prepared R:packed:64, 0.22 bytes per box in memory, 13.24 on disk
+[ 5803.0] [  4127 s]     packed leaves: groups of 309 boxes, 323341 pages, 106.0 bits per box, 0.000 leaf pages per logged query
+[ 5891.6] [  4215 s]     prepared R:packed:64:3.563, 3.79 bytes per box in memory, 13.24 on disk
+[ 5977.9] [  4302 s]     packed leaves: groups of 309 boxes, 323341 pages, 106.0 bits per box, 0.000 leaf pages per logged query
+[ 6053.3] [  4377 s]     prepared R:packed:64:6.907, 7.13 bytes per box in memory, 13.24 on disk
+[ 6084.9] [  4409 s]     prepared R:auto:53, 7.12 bytes per box in memory, 64.00 on disk
+[ 6106.7] [  4430 s]     prepared R:exact:0:64, 1.02 bytes per box in memory, 64.00 on disk
+[ 6273.6] [  4597 s]     prepared R:exact:0:64:7.130, 8.15 bytes per box in memory, 64.00 on disk
+[ 6476.2] [  4800 s]     filler 78.5 GB in 202 s
+[ 7443.0] [  5767 s] {'control_us_before_filler': 712.0, 'control_us_after_filler': 808.1, 'filler_gb': 78.5, 'o_direct': 1}
+[ 7443.0] [  5767 s] {'control_us_end': 685.6, 'queries_done': 222, 'queries_wanted': 300}
+[ 7443.0] [  5767 s] gbif100   R:eqv:26:p             bytes 3.816 rows 13.248 open 6.6907e+05 pages 13261 reads 176.4 dpages 13261 along 9718.2 us 1.9332e+05 med 93.4 p95 1.0139e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:rot2:26:p            bytes 3.775 rows 13.248 open 64348 pages 6116 reads 175.2 dpages 6116 along 8444.5 us 1.983e+05 med 17.6 p95 1.232e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:col2:26:p            bytes 3.786 rows 13.248 open 78331 pages 6525.5 reads 175.14 dpages 6525.5 along 8596.4 us 2.0957e+05 med 15.9 p95 1.2847e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:autou:26:p           bytes 3.795 rows 13.248 open 47738 pages 5549.8 reads 170.28 dpages 5549.8 along 7156.5 us 2.1203e+05 med 43.3 p95 1.2256e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:auto:26:p            bytes 3.786 rows 13.219 open 14007 pages 2872.2 reads 150.6 dpages 2872.2 along 6643.9 us 2.0572e+05 med 13.6 p95 1.3847e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:eqv:53:p             bytes 7.181 rows 13.248 open 1.2664e+05 pages 6309.9 reads 178.1 dpages 6309.9 along 10233 us 2.3837e+05 med 98 p95 1.126e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:rot2:53:p            bytes 6.997 rows 13.248 open 1311.1 pages 509.23 reads 98.788 dpages 509.23 along 2303.4 us 1.5602e+05 med 13.2 p95 9.7932e+05 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:col2:53:p            bytes 7.12 rows 13.248 open 1641.6 pages 609.08 reads 107.36 dpages 609.08 along 2749.2 us 1.6919e+05 med 12 p95 9.3555e+05 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:autou:53:p           bytes 7.146 rows 13.248 open 999.26 pages 457.28 reads 91.658 dpages 457.28 along 2054.4 us 1.4262e+05 med 11.7 p95 9.8711e+05 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:auto:53:p            bytes 7.13 rows 13.205 open 425.39 pages 204.53 reads 62.342 dpages 204.53 along 1078.9 us 1.041e+05 med 11.8 p95 5.0253e+05 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:packed:64            bytes 0.223 rows 13.244 open 0 pages 17723 reads 198.34 dpages 17723 along 11311 us 2.7219e+05 med 148.5 p95 1.5032e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:packed:64:3.563      bytes 3.786 rows 13.244 open 0 pages 17723 reads 190.12 dpages 8737.3 along 9241.3 us 3.0054e+05 med 69.5 p95 2.1608e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:packed:64:6.907      bytes 7.13 rows 13.244 open 0 pages 17723 reads 111.44 dpages 1821.9 along 3214.9 us 3.2632e+05 med 34.7 p95 2.3482e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:auto:53              bytes 7.117 rows 64 open 425.39 pages 236.22 reads 115.35 dpages 236.22 along 957.88 us 1.4557e+05 med 16.4 p95 6.2806e+05 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:exact:0:64           bytes 1.016 rows 64 open 0 pages 58330 reads 858.87 dpages 58330 along 41559 us 7.3298e+05 med 172.9 p95 3.8127e+06 wrong 0
+[ 7443.0] [  5767 s] gbif100   R:exact:0:64:7.130     bytes 8.146 rows 64 open 0 pages 58330 reads 805.23 dpages 41577 along 34373 us 7.3514e+05 med 111.3 p95 6.1553e+06 wrong 0
+[ 7444.3] [  5768 s] PASS OK gbif100 cold disk, all methods among themselves: answers that differ 0
+[ 7444.4] [  5768 s] PASS CTL gbif100 control read in microseconds: before the filler, after it, after the queries [712.0, 808.1, 685.6]
+[ 7444.5] [  5768 s] FAIL H2 (reported) gbif100 cold disk, L/4 = 26 bits, 222 queries: time of ours / best other code (eqv), ours / packed R-tree with a cache of the same bytes; ours / equal bits [1.0641, 0.8439, 1.3635, 37]; ours / packed R-tree without cache [0.7558, 0.6076, 1.0885, 37]; sorted / not sorted [0.9702, 0.8957, 1.0764, 37] [[1.0641, 0.8439, 1.3635, 37], [0.6845, 0.539, 0.9955, 37]]
+[ 7444.7] [  5768 s] PASS H2 gbif100 cold disk, L/2 = 53 bits, 222 queries: time of ours / best other code (rot2), ours / packed R-tree with a cache of the same bytes; ours / equal bits [0.4367, 0.2945, 0.747, 37]; ours / packed R-tree without cache [0.3824, 0.2567, 0.6484, 37]; sorted / not sorted [0.7299, 0.6127, 0.8843, 37] [[0.6672, 0.527, 0.8979, 37], [0.319, 0.2174, 0.4783, 37]]
+[ 7444.7] [  5768 s] gbif100: packed pages against pages of floats, ours at L/2 [0.7151, 0.6342, 0.8287, 37], exact R-tree [0.3714, 0.3208, 0.4296, 37]; ours at L/2 / exact R-tree with float pages and a cache [0.1416, 0.0909, 0.197, 37]
+[ 7444.8] [  5769 s] done
+[ 7445.0] SUMMARY
+[ 7445.0] PASS OK ais9 in memory, all methods among themselves: answers that differ 0
+[ 7445.0] PASS OK ais9 all rules among themselves: answers that differ 0
+[ 7445.0] PASS OK ais9 300 queries against brute force: answers that differ 0
+[ 7445.0] PASS OK ais9 cold disk, all methods among themselves: answers that differ 0
+[ 7445.0] PASS CTL ais9 control read in microseconds: before the filler, after it, after the queries [17.1, 864.8, 853.2]
+[ 7445.0] FAIL H2 (reported) ais9 cold disk, L/4 = 37 bits, 300 queries: time of ours / best other code (col2), ours / packed R-tree with a cache of the same bytes; ours / equal bits [0.7708, 0.4935, 1.2063, 192]; ours / packed R-tree without cache [0.9439, 0 [[1.0639, 0.7238, 1.5769, 192], [0.867, 0.5603, 1.3875, 192]]
+[ 7445.0] PASS H2 ais9 cold disk, L/2 = 73 bits, 300 queries: time of ours / best other code (col2), ours / packed R-tree with a cache of the same bytes; ours / equal bits [0.0816, 0.0501, 0.129, 192]; ours / packed R-tree without cache [0.0904, 0. [[0.2042, 0.1166, 0.3277, 192], [0.1061, 0.0661, 0.1603, 192]]
+[ 7445.0] PASS OK gbif100 all rules among themselves: answers that differ 0
+[ 7445.0] PASS OK gbif100 300 queries against brute force: answers that differ 0
+[ 7445.0] PASS OK gbif100 cold disk, all methods among themselves: answers that differ 0
+[ 7445.0] PASS CTL gbif100 control read in microseconds: before the filler, after it, after the queries [712.0, 808.1, 685.6]
+[ 7445.0] FAIL H2 (reported) gbif100 cold disk, L/4 = 26 bits, 222 queries: time of ours / best other code (eqv), ours / packed R-tree with a cache of the same bytes; ours / equal bits [1.0641, 0.8439, 1.3635, 37]; ours / packed R-tree without cache [0.7558,  [[1.0641, 0.8439, 1.3635, 37], [0.6845, 0.539, 0.9955, 37]]
+[ 7445.0] PASS H2 gbif100 cold disk, L/2 = 53 bits, 222 queries: time of ours / best other code (rot2), ours / packed R-tree with a cache of the same bytes; ours / equal bits [0.4367, 0.2945, 0.747, 37]; ours / packed R-tree without cache [0.3824,  [[0.6672, 0.527, 0.8979, 37], [0.319, 0.2174, 0.4783, 37]]
+[ 7445.0] PASS OK gbif8 in memory, all methods among themselves: answers that differ 0
+return code 0 seconds 7445.1
+
+##### cell 3
+491896 bytes 8b94ac03fec867dc001aa2b7c1f5751bf42ced86d56b0e5527ab550afff5148b
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[655864 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"BOX-02b_cold_disk_100_million","archive_sha256":"12ae199f9b87d3b09b1f7003ab4d538527dfceebe099d110913afb2404768bfc","started_utc":"2026-12-24T04:02:10Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":7445.1,"out_sha256":"8b94ac03fec867dc001aa2b7c1f5751bf42ced86d56b0e5527ab550afff5148b","out_bytes":491896,"files":[["out/ais9/per_query.npz",121619],["out/ais9/result.json",40010],["out/gbif8/per_query.npz",128596],["out/gbif8/result.json",29228],["out/gbif100/per_query.npz",258272],["out/gbif100/result.json",23063]]}
+===RESULT_JSON_END===

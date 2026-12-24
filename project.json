@@ -1,0 +1,55 @@
+{
+ "name": "Kutu",
+ "package": "kutu",
+ "summary": "finds all boxes that meet a query box, with few bits per box",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "bounding boxes",
+  "multidimensional index",
+  "range search",
+  "compression",
+  "R-tree"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "scipy>=1.10"
+ ],
+ "packages": [
+  "kutu"
+ ],
+ "package_data": {
+  "kutu": [
+   "engine/*.cpp",
+   "engine/*.hpp",
+   "engine/kit/*.cpp",
+   "engine/kit/*.hpp",
+   "data/*"
+  ]
+ },
+ "notebooks": [
+  "Quickstart",
+  "Benchmarks"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Kutu",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
+ }
+}
