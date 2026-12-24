@@ -3,8 +3,22 @@ Same boxes as in the pilot (89,631 pieces of tracks, 6 dimensions); the draws f,
 Writes gull_f.box/.tr/.te/.json and the same for g and h; the three box files are one file."""
 import hashlib, json, os, sys, urllib.request
 import numpy as np
+def fetch(name):
+    """the file from its public address. The address sometimes answers "too many requests" (HTTP 429): a pause and another try, and at last the same file through git"""
+    import subprocess, tempfile, time
+    for wait in (5, 15, 40, 0):
+        try:
+            return urllib.request.urlopen("https://raw.githubusercontent.com/movingpandas/movingpandas-examples/main/data/" + name, timeout=120).read()
+        except OSError as e:
+            print("again:", name, repr(e)[:120], flush=True)
+            time.sleep(wait)
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout", "https://github.com/movingpandas/movingpandas-examples", t + "/r"], check=True)
+        return subprocess.run(["git", "-C", t + "/r", "show", "HEAD:data/" + name], check=True, capture_output=True).stdout
+
+
 out = sys.argv[1]; os.makedirs(out, exist_ok=True); LOCAL = os.environ.get("BOX_LOCAL_GPKG"); f, h = "gulls.gpkg", "b80fdde29becb33f75db5def654e017adc5435fd86788cad11112ebc3ef7ce90"
-b = open(os.path.join(LOCAL, f), "rb").read() if LOCAL else urllib.request.urlopen("https://raw.githubusercontent.com/movingpandas/movingpandas-examples/main/data/" + f, timeout=120).read(); s = hashlib.sha256(b).hexdigest(); print(f, len(b), "bytes, sha256", s, flush=True); assert s == h, "checksum differs"; open(os.path.join(out, f), "wb").write(b)
+b = open(os.path.join(LOCAL, f), "rb").read() if LOCAL else fetch(f); s = hashlib.sha256(b).hexdigest(); print(f, len(b), "bytes, sha256", s, flush=True); assert s == h, "checksum differs"; open(os.path.join(out, f), "wb").write(b)
 import gulls as D; W = D
 from tobin import wbox, wq
 D.DATA = out; code = {"not_disjoint": 0, "covered_by": 1, "covers": 2, "equal": 3}; sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()

@@ -106,22 +106,23 @@ python plot_kutu_figures.py        # results_kutu/figures/*.pdf and *.png
 
 * `results_kutu/tables/`: the numbers behind our tables and figures as CSV and JSON, `tables.json` (how each table is printed), `tables.md`.
 * `results_kutu/figures/`: our figures.
-* `study/results/`: what every run wrote, with the pages of every query and method (not only means).
+* `study/results/`: what every run wrote, with the pages of every query and method (not only means); `study/results/bench/` holds the raw counts of our comparison of fourteen published indexes. `study/results/RUNS.md` says what each run holds.
 
 ## Structure
 
 * `kutu/`: the package. `index.py` (index, comparison), `engine/` (the index `boxbits.hpp`, one C++17 header; `api.cpp`, its interface for Python; `bbcli.cpp`, the command line tool of the experiments; `kit/`, the published methods), `selftest.py`.
 * `study/`: programs, plan and results of the experiments, and the checks of the statements behind the method; start with `study/README.md` and `study/DATA_SOURCES.md` (addresses, versions, checksums and licences of all public data).
 * `project.json` with name, author, version and addresses; `sync_metadata.py` writes them into all other files.
-* `verify_kutu_theory.py`, `verify_kutu_harness.py`, `run_kutu_benchmarks.py`, `export_kutu_tables.py`, `plot_kutu_figures.py`, `figures/` (the programs of the figures).
+* `verify_kutu_theory.py`, `verify_kutu_harness.py`, `run_kutu_benchmarks.py`, `export_kutu_tables.py`, `plot_kutu_figures.py`, `figures/` (the programs of the figures), `tests/` (the index against brute force on small sets that hypothesis draws, `python -m pytest tests`).
 
 ## Where it does not help
 
 * **Queries that return the boxes themselves.** Every box of the answer has to be read then, whatever the codes say, and an R-tree that caches pages is the better choice. The index is for counts and identifiers: maps, statistics, the pruning of blocks.
-* **Users who come back to the same places.** The hardest rival has no codes at all and spends its memory on cached pages. On the ship tracks, with a quarter of the packed size as memory, it reads 2.0 pages per query and our index 2.9. With half of the packed size ours is ahead on all four sets.
-* **Fewer reads are not always less time.** For 50 million species records on a cold disk, an R-tree with a page cache answers in 11 ms, our index in 26 ms.
+* **Users who come back to the same places.** An index without codes can cache pages instead. On the ship tracks, with a quarter of the packed size as memory, it reads 2.0 pages per query and our index 2.9. With half of the packed size ours is ahead on all four sets.
+* **Small requests from a cold disk.** For 50 million species records on a cold disk, an R-tree with a page cache answers in 11 ms, our index in 26 ms.
 * **Another subject tomorrow.** The bits follow past queries. With a log about other questions, and a quarter of the packed size as memory, the index reads 38 pages per query on the ship tracks, more than the 15 of equal bits. It has to be built again when the questions change.
-* **Queries that fall everywhere alike.** On synthetic boxes one weight per dimension is nearly as good: our index reads 0.69 to 0.96 times its pages.
+* **New places.** The blocks of `rule="ours"` follow the places that the log asks for. The rule `"ours, blocks along a curve"` gives the same bits to blocks along a Hilbert curve, and on the ship tracks, with a quarter of the packed size, it reads 2.1 pages per query in place of 2.9; on the gull tracks it is the other way round. Begin with it if you do not know where the next questions fall.
+* **Queries that fall everywhere alike.** On synthetic boxes the advantage over one weight per dimension is smaller: our index reads 0.69 to 0.96 times its pages.
 * **Boxes that come one by one.** Data are meant to arrive in batches, because a new box forces its block to be written again.
 
 ## Citation

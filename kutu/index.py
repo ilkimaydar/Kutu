@@ -26,10 +26,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FLAGS = ["-O3", "-march=native", "-std=c++17", "-fopenmp", "-pthread", "-w"]
 KIT = ("registry", "trees", "zonemap", "scan", "grid2l", "hint")
 RELATIONS = {"intersects": 0, "inside": 1, "contains": 2, "equals": 3}
-RULES = {"ours": ("P", "auto"), "equal bits": ("H", "eqv"), "one weight per dimension": ("H", "col2"), "weights as published": ("H", "rot2")}
-METHODS = {"ours": "P:auto:{S}:b", "equal bits": "H:eqv:{S}:b", "weights as published": "H:rot2:{S}:b", "one weight per dimension": "H:col2:{S}:b", "packed R-tree": "R:packed:64:{C}", "block index": "Z:zone:{M}",
+RULES = {"ours": ("P", "auto"), "ours, blocks along a curve": ("H", "auto"), "equal bits": ("H", "eqv"), "one weight per dimension": ("H", "col2"), "weights as published": ("H", "rot2")}
+METHODS = {"ours": "P:auto:{S}:b", "ours, blocks along a curve": "H:auto:{S}:b", "equal bits": "H:eqv:{S}:b", "weights as published": "H:rot2:{S}:b", "one weight per dimension": "H:col2:{S}:b", "packed R-tree": "R:packed:64:{C}", "block index": "Z:zone:{M}",
            "query-driven blocks": "K:qdtree:{M}", "CR-tree": "K:crtree:{M}", "zone maps": "K:zonemap:{M}", "one byte per side": "K:colscan8:{B}"}
-"""ours: bits by the cuts of the logged queries. The next three share the bits in another way on the same kind of index: equally, by the published rule of Rotem, Stockinger and Wu
+"""ours: bits by the cuts of the logged queries, on blocks of boxes that the same queries ask for together; along a curve: the same bits on blocks along a Hilbert curve, which do not follow
+the places of the log. The next three share the bits in another way on the same kind of index: equally, by the published rule of Rotem, Stockinger and Wu
 (2006), by the best weight per dimension. The others keep no bits of the bounds and use the same memory for a directory and a page cache that the log has filled, or are published
 methods with their own code: query-driven blocks (Qd-tree, 2020), CR-tree (2001), zone maps, a scan of one byte per side."""
 
@@ -148,7 +149,7 @@ class Answers:
 class Index:
     """Index(low, high, log, bits=32): low and high hold one row per box; log is a list of queries that were asked before; bits is the memory for all bounds of a box together.
 
-    Without a log every side gets the same number of bits. names: names of the dimensions, usable in queries in place of their numbers. rule: "ours" or one of the rivals on the
+    Without a log every side gets the same number of bits. names: names of the dimensions, usable in queries in place of their numbers. rule: "ours", "ours, blocks along a curve" or one of the rivals on the
     same index: "equal bits", "one weight per dimension", "weights as published"."""
 
     def __init__(self, low, high, log: Sequence[Mapping] = (), *, bits: float = 32, relation: str = "intersects", names: Sequence[str] = (), rule: str = "ours", rounded: bool = False):

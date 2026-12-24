@@ -99,7 +99,7 @@ def parts():
     n = len(V); w = 0.88 / n; col = [fs.RAMP[1], fs.RAMP[3], fs.RAMP[5], fs.RAMP[8], "#bdbdbd"]; lab = ["bits per side", "+ second corner", "+ sorted side", "+ blocks by price", "or by a curve"]
     for i, v in enumerate(V):
         b = keep(a, lab[i], a.bar(np.arange(len(G)) + (i - (n - 1) / 2) * w, v, w * 0.92, color=col[i], edgecolor="#ffffff", linewidth=0.6, label=lab[i], zorder=3), "bars")
-        [a.annotate(f"{z:.0f}" if z >= 1 else "<1", (r.get_x() + r.get_width() / 2, z), xytext=(0, 1.5), textcoords="offset points", ha="center", va="bottom", fontsize=8, zorder=6) for r, z in zip(b, v)]
+        [a.annotate(f"{z:.0f}" if z >= 1 else "<1", (r.get_x() + r.get_width() / 2, z), xytext=(0 if z >= 1 or i < n - 1 else 6, 1.5), textcoords="offset points", ha="center", va="bottom", fontsize=8, zorder=6) for r, z in zip(b, v)]
     a.set_xticks(np.arange(len(G)), [f"{s.replace(' records', '')}\n{w_}" for s, w_ in G]); a.tick_params(axis="x", length=0); fs.grid(a); a.axhline(100, color=fs.SOFT, lw=1.0, ls=(0, (4, 2.6)), zorder=4); a.set_ylim(0, 116); a.set_yticks([0, 50, 100]); a.set_xlim(-0.5, len(G) - 0.5); a.set_ylabel("percent of equal bits"); fig.legend(*a.get_legend_handles_labels(), loc="outside lower center", ncols=3, frameon=False, columnspacing=1.0, handletextpad=0.4, handlelength=1.4); mark(fig, R)
     fs.save(fig, out("parts"), status=state(R), data=R, alt="Bars of pages in percent of equal bits for two data sets at a quarter and at half of the packed size. The parts make the bars shorter, except for the second corner on the ship tracks at a quarter; the grouping by price and the Hilbert curve have the shortest bars.")
 def ends():

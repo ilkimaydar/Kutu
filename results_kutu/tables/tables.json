@@ -525,13 +525,8 @@
   "source": "S_sweeps.csv",
   "columns": [
    {
-    "field": "property",
-    "head": "Property",
-    "merge": true
-   },
-   {
-    "field": "value",
-    "head": "Value"
+    "field": "setting",
+    "head": "Setting"
    },
    {
     "field": "ours",

@@ -61,7 +61,7 @@ def main():
             r = Index(low, high, log, bits=40, relation=relation, rule=rule).search(later, relation)
             same.append(all(np.array_equal(a, truth(low, high, q, relation)) for a, q in zip(r.ids, later)))
             found, read = r.counts.sum(), r.undecided.mean()
-        check(f"{relation}: four rules, 60 queries each, {found} boxes, every answer equals the loop", all(same) and found > 0)
+        check(f"{relation}: {len(RULES)} rules, 60 queries each, {found} boxes, every answer equals the loop", all(same) and found > 0)
     g, low, high = sample(12_000, 5, 8)
     i = Index(low, high, (), bits=30, names=["x", "count", "y", "z", "t"])
     a, b = i.search({"x": (0.1, 0.2), "count": (3, 5)}), truth(low, high, {0: (0.1, 0.2), 1: (3, 5)}, "intersects")

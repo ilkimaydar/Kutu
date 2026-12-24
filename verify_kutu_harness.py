@@ -36,6 +36,8 @@ def main():
     import kutu as package
     names = [m.name for m in pkgutil.walk_packages(package.__path__, "kutu.") if not m.name.endswith("selftest")]
     check("every module of the package can be loaded", all(importlib.import_module(n) for n in names), f"{len(names)} modules")
+    r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests")
+    check("the index against brute force on small sets that hypothesis draws", r.returncode == 0, r.stdout.strip().split("\n")[-1] + (r.stdout[-800:] if r.returncode else ""))
     files = ["boxbits.hpp", "bbcli.cpp", *sorted("kit/" + f for f in os.listdir(os.path.join(ROOT, "study", "code", "kit")))]
     same = [f for f in files if text("kutu", "engine", f) == text("study", "code", f)]
     check("C++ sources equal those of the experiments", len(same) == len(files), f"{len(same)} files")

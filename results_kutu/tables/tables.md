@@ -68,14 +68,14 @@ Written by `export_kutu_tables.py` from the files in this folder. "open": this r
 | Pages, half: ours relative to best other code | at most 0.80 on GBIF and on both ship sets | 0.71 [0.56, 0.92] | 0.22 [0.15, 0.31] | 1.00 [0.00, 1.00] | 0.46 [0.35, 0.57] | not reached |
 | Pages, half: ours relative to better index without codes | at most 0.50 on GBIF and on the ship tracks | 0.68 [0.50, 0.97] | 0.02 [0.01, 0.04] | 0.00 [0.00, 0.01] | 0.04 [0.03, 0.05] | not reached |
 | Pages, half: ours relative to best published index | at most 0.50 on GBIF and on the ship tracks | 0.09 [0.06, 0.14] | 0.01 [0.00, 0.01] | 0.00 [0.00, 0.01] | 0.03 [0.02, 0.04] | reached |
-| Time from a cold disk, half: ours relative to best other code | at most 0.80 | 0.90 [0.63, 1.68] | 0.61 [0.44, 0.85] | – [–, –] | – [–, –] | not reached |
-| Time from a cold disk, half: ours relative to better index without codes | at most 0.50 | 2.28 [1.64, 3.91] | 0.09 [0.07, 0.12] | – [–, –] | – [–, –] | not reached |
-| Pages, a quarter: old requests in the log relative to requests of the test years | at most 1.25 | 1.12 [1.01, 1.26] | – [–, –] | – [–, –] | – [–, –] | reached |
-| Pages, a quarter: log of one kind of query, ours relative to equal bits on a Hilbert curve | at most 1.25 | – [–, –] | 0.45 [0.41, 0.50] | – [–, –] | – [–, –] | reached |
-| Pages, half: old requests in the log relative to requests of the test years | at most 1.25 | 1.11 [1.02, 1.22] | – [–, –] | – [–, –] | – [–, –] | reached |
-| Pages, half: log of one kind of query, ours relative to equal bits on a Hilbert curve | at most 1.25 | – [–, –] | 0.10 [0.09, 0.11] | – [–, –] | – [–, –] | reached |
-| Bits for one page per query: ours relative to equal bits | at most 0.85 | – [–, –] | – [–, –] | – [–, –] | 0.54 [0.52, 0.56] | reached on this set |
-| Bits for one page per query: ours relative to one weight per dimension | below 1 | – [–, –] | – [–, –] | – [–, –] | 0.67 [0.64, 0.70] | reached on this set |
+| Time from a cold disk, half: ours relative to best other code | at most 0.80 | 0.90 [0.63, 1.68] | 0.61 [0.44, 0.85] | – | – | not reached |
+| Time from a cold disk, half: ours relative to better index without codes | at most 0.50 | 2.28 [1.64, 3.91] | 0.09 [0.07, 0.12] | – | – | not reached |
+| Pages, a quarter: old requests in the log relative to requests of the test years | at most 1.25 | 1.12 [1.01, 1.26] | – | – | – | reached |
+| Pages, a quarter: log of one kind of query, ours relative to equal bits on a Hilbert curve | at most 1.25 | – | 0.45 [0.41, 0.50] | – | – | reached |
+| Pages, half: old requests in the log relative to requests of the test years | at most 1.25 | 1.11 [1.02, 1.22] | – | – | – | reached |
+| Pages, half: log of one kind of query, ours relative to equal bits on a Hilbert curve | at most 1.25 | – | 0.10 [0.09, 0.11] | – | – | reached |
+| Bits for one page per query: ours relative to equal bits | at most 0.85 | – | – | – | 0.54 [0.52, 0.56] | reached on this set |
+| Bits for one page per query: ours relative to one weight per dimension | below 1 | – | – | – | 0.67 [0.64, 0.70] | reached on this set |
 
 **S rules** (`S_rules.csv`)
 
@@ -130,16 +130,16 @@ Written by `export_kutu_tables.py` from the files in this folder. "open": this r
 
 **S sweeps** (`S_sweeps.csv`)
 
-| Property | Value | Ours | Best other code | Ratio | Equal bits | Ratio |
-|---|---|---|---|---|---|---|
-| number of dimensions | 4 | 46.8 | 53.3 | 0.88 [0.85, 0.91] | 55.3 | 0.85 [0.82, 0.88] |
-|  | 8 | 98.4 | 103 | 0.96 [0.91, 1.01] | 127 | 0.77 [0.74, 0.81] |
-|  | 16 | 61.6 | 75.2 | 0.82 [0.79, 0.84] | 136 | 0.45 [0.43, 0.48] |
-|  | 32 | 1.08 | 1.33 | 0.81 [0.74, 0.88] | 58.5 | 0.02 [0.02, 0.02] |
-| variation of the box sizes | 0 | 62.0 | 83.9 | 0.74 [0.71, 0.77] | 184 | 0.34 [0.31, 0.36] |
-|  | 1 | 98.4 | 103 | 0.96 [0.91, 1.01] | 127 | 0.77 [0.74, 0.81] |
-|  | 2 | 177 | 238 | 0.74 [0.73, 0.76] | 260 | 0.68 [0.66, 0.70] |
-|  | 3 | 293 | 427 | 0.69 [0.67, 0.70] | 476 | 0.62 [0.60, 0.63] |
+| Setting | Ours | Best other code | Ratio | Equal bits | Ratio |
+|---|---|---|---|---|---|
+| 4 dimensions | 46.8 | 53.3 | 0.88 [0.85, 0.91] | 55.3 | 0.85 [0.82, 0.88] |
+| 8 dimensions | 98.4 | 103 | 0.96 [0.91, 1.01] | 127 | 0.77 [0.74, 0.81] |
+| 16 dimensions | 61.6 | 75.2 | 0.82 [0.79, 0.84] | 136 | 0.45 [0.43, 0.48] |
+| 32 dimensions | 1.08 | 1.33 | 0.81 [0.74, 0.88] | 58.5 | 0.02 [0.02, 0.02] |
+| variation of the sizes 0 | 62.0 | 83.9 | 0.74 [0.71, 0.77] | 184 | 0.34 [0.31, 0.36] |
+| variation of the sizes 1 | 98.4 | 103 | 0.96 [0.91, 1.01] | 127 | 0.77 [0.74, 0.81] |
+| variation of the sizes 2 | 177 | 238 | 0.74 [0.73, 0.76] | 260 | 0.68 [0.66, 0.70] |
+| variation of the sizes 3 | 293 | 427 | 0.69 [0.67, 0.70] | 476 | 0.62 [0.60, 0.63] |
 
 **milliseconds per counting query from a cold disk, memory about half of the packed size** (`cold_now.csv`)
 
