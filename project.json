@@ -1,7 +1,7 @@
 {
  "name": "Kutu",
  "package": "kutu",
- "summary": "finds all boxes that meet a query box, with few bits per box",
+ "summary": "exact index for millions of boxes that keeps a few bits per bound and spends them where past queries cut",
  "version": "0.1.0",
  "year": 2026,
  "license": "MIT",
@@ -52,7 +52,7 @@
   "arxiv": "",
   "doi_preprint": "",
   "doi_software": "",
-  "space": "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
+  "space": ""
  },
  "tested": {
   "3.10": [

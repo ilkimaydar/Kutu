@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "kutu"
 version = "0.1.0"
-description = "finds all boxes that meet a query box, with few bits per box"
+description = "exact index for millions of boxes that keeps a few bits per bound and spends them where past queries cut"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -21,7 +21,6 @@ tested = ["numpy==2.2.6; python_version == '3.10'", "matplotlib==3.10.9; python_
 [project.urls]
 Homepage = "https://github.com/ilkimaydar/Kutu"
 Repository = "https://github.com/ilkimaydar/Kutu"
-Demo = "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
 
 [tool.setuptools]
 packages = ["kutu"]

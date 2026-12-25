@@ -28,7 +28,7 @@
   },
   {
    "name": "R1a",
-   "what": "GBIF once more with fairer rivals: packed pages, filled caches, the whole stream of requests",
+   "what": "GBIF with packed pages and filled caches for the rivals, the whole stream of requests",
    "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR.sh gbif \"stream:gbif8,main:gbif8,own:gbif8,curve:gbif8,split:gbif8\" 23",
    "minutes": 7.5
   },
@@ -43,6 +43,24 @@
    "what": "cold disk once more, with blocks along the Hilbert curve",
    "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR2.sh",
    "minutes": 15.3
+  },
+  {
+   "name": "R5a",
+   "what": "the codes of the rivals in all three orders of the boxes at every size of the memory, GBIF and gull tracks",
+   "command": "cp -r code work; cp code/later_runs/runs_r5a.py work/runs.py; cd work; bash goS.sh gulls,gbif \"codes:gull_f,orders:gull_f,thin:gbif8:3,codes:gbif8,orders:gbif8\" 23",
+   "minutes": 8.6
+  },
+  {
+   "name": "R5b",
+   "what": "the same for parts of the gull tracks, how the bits grow (two processors of another machine)",
+   "command": "cp -r code work; cp code/later_runs/runs_r5b.py work/runs.py; cd work; bash goS.sh gulls \"codes:gull_f,growthall:gull_f\" 23",
+   "minutes": 10.2
+  },
+  {
+   "name": "R5c",
+   "what": "the indexes without codes with memory for three quarters and for all of the packed gull tracks (two processors of another machine)",
+   "command": "cp -r code work; cp -r code/later_runs/* work/; cp code/later_runs/runr_r5c.py work/runr.py; cd work; bash goR.sh gulls \"full:gull_f\" 23",
+   "minutes": 0.5
   }
  ]
 }

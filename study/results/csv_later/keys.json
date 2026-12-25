@@ -1278,13 +1278,13 @@
 "status": "final"
 },
 "fetch.gbif.code_quarter": {
-"value": 1051.354,
+"value": 985.157,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.249",
 "status": "final"
 },
 "fetch.gbif.code_quarter_requests": {
-"value": 335.54,
+"value": 182.263,
 "unit": "requests",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.249",
 "status": "final"
@@ -1374,13 +1374,13 @@
 "status": "final"
 },
 "fetch.gulls.code_quarter": {
-"value": 35.402,
+"value": 14.66,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, share 0.252",
 "status": "final"
 },
 "fetch.gulls.code_quarter_requests": {
-"value": 9.965,
+"value": 2.508,
 "unit": "requests",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, share 0.252",
 "status": "final"
@@ -2784,13 +2784,13 @@
 "status": "final"
 },
 "fetch.gulls.code_half": {
-"value": 34.93,
+"value": 14.395,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, share 0.499",
 "status": "final"
 },
 "fetch.gulls.code_half_requests": {
-"value": 9.942,
+"value": 2.51,
 "unit": "requests",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, share 0.499",
 "status": "final"
@@ -3036,7 +3036,7 @@
 "status": "final"
 },
 "need.gulls.equal": {
-"value": 122.49317211351342,
+"value": 122.17772787284412,
 "unit": "bits",
 "source": "results/csv_later/need.csv: Gull tracks, equal",
 "status": "final"
@@ -3048,7 +3048,7 @@
 "status": "final"
 },
 "need.gulls.equal_ci_hi": {
-"value": 126.92848695631685,
+"value": 126.19419879216214,
 "unit": "bits",
 "source": "results/csv_later/need.csv: Gull tracks, equal",
 "status": "final"
@@ -3060,7 +3060,7 @@
 "status": "final"
 },
 "need.gulls.over_equal": {
-"value": 0.5400747893592687,
+"value": 0.5414691800129513,
 "unit": "ratio",
 "source": "results/csv_later/need_ratios.csv: Gull tracks, equal",
 "status": "final"
@@ -3090,37 +3090,37 @@
 "status": "final"
 },
 "need.gulls.slope_code": {
-"value": 8.04421872084653,
+"value": 10.25683859421147,
 "unit": "bits",
 "source": "results/csv_later/growth_slopes.csv: Gull tracks, code",
 "status": "final"
 },
 "need.gulls.slope_code_ci_lo": {
-"value": 7.10925432119425,
+"value": 9.204518266820864,
 "unit": "bits",
 "source": "results/csv_later/growth_slopes.csv: Gull tracks, code",
 "status": "final"
 },
 "need.gulls.slope_code_ci_hi": {
-"value": 8.960723387165915,
+"value": 11.26374349030549,
 "unit": "bits",
 "source": "results/csv_later/growth_slopes.csv: Gull tracks, code",
 "status": "final"
 },
 "need.gulls.slope_equal": {
-"value": 7.612338722856778,
+"value": 7.517709664882737,
 "unit": "bits",
 "source": "results/csv_later/growth_slopes.csv: Gull tracks, equal",
 "status": "final"
 },
 "need.gulls.slope_equal_ci_lo": {
-"value": 6.334700594893614,
+"value": 6.312524668370531,
 "unit": "bits",
 "source": "results/csv_later/growth_slopes.csv: Gull tracks, equal",
 "status": "final"
 },
 "need.gulls.slope_equal_ci_hi": {
-"value": 8.837874748245898,
+"value": 8.632382393329411,
 "unit": "bits",
 "source": "results/csv_later/growth_slopes.csv: Gull tracks, equal",
 "status": "final"
@@ -6624,7 +6624,7 @@
 "status": "final"
 },
 "curve.gbif.counting.code_1_12": {
-"value": 788.9949135300102,
+"value": 645.237029501526,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, counting, code, 8 bits, share 0.087",
 "status": "final"
@@ -6666,7 +6666,7 @@
 "status": "final"
 },
 "curve.gbif.counting.code_1_8": {
-"value": 705.118006103764,
+"value": 606.4872838250254,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, counting, code, 12 bits, share 0.130",
 "status": "final"
@@ -6834,7 +6834,7 @@
 "status": "final"
 },
 "curve.gbif.counting.code_3_4": {
-"value": 51.27670396744659,
+"value": 49.13428280773143,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, counting, code, 69 bits, share 0.747",
 "status": "final"
@@ -6918,7 +6918,7 @@
 "status": "final"
 },
 "curve.gbif.fetching.code_1_12": {
-"value": 1957.781,
+"value": 1135.841,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, 8 bits, share 0.087",
 "status": "final"
@@ -6948,7 +6948,7 @@
 "status": "final"
 },
 "curve.gbif.fetching.code_1_8": {
-"value": 1646.021,
+"value": 1089.255,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, 12 bits, share 0.130",
 "status": "final"
@@ -6978,7 +6978,7 @@
 "status": "final"
 },
 "curve.gbif.fetching.code_1_4": {
-"value": 1051.354,
+"value": 985.157,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, 23 bits, share 0.249",
 "status": "final"
@@ -7068,7 +7068,7 @@
 "status": "final"
 },
 "curve.gbif.fetching.code_3_4": {
-"value": 522.583,
+"value": 522.201,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, 69 bits, share 0.747",
 "status": "final"
@@ -7098,7 +7098,7 @@
 "status": "final"
 },
 "curve.gbif.fetching.code_1_1": {
-"value": 521.225,
+"value": 521.218,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, code, 92 bits, share 0.995",
 "status": "final"
@@ -7326,13 +7326,13 @@
 "status": "final"
 },
 "curve.gulls.counting.equal_1_16": {
-"value": 11.713333333333333,
+"value": 11.596666666666666,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, equal, 15 bits, share 0.063",
 "status": "final"
 },
 "curve.gulls.counting.code_1_16": {
-"value": 33.055,
+"value": 10.488333333333333,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, code, 15 bits, share 0.063",
 "status": "final"
@@ -7368,13 +7368,13 @@
 "status": "final"
 },
 "curve.gulls.counting.equal_1_8": {
-"value": 10.06,
+"value": 9.776666666666667,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, equal, 30 bits, share 0.126",
 "status": "final"
 },
 "curve.gulls.counting.code_1_8": {
-"value": 19.773333333333333,
+"value": 7.615,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, code, 30 bits, share 0.126",
 "status": "final"
@@ -7416,7 +7416,7 @@
 "status": "final"
 },
 "curve.gulls.counting.code_1_4": {
-"value": 5.54,
+"value": 3.7183333333333333,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, code, 60 bits, share 0.252",
 "status": "final"
@@ -7532,53 +7532,47 @@
 "curve.gulls.counting.ours_3_4": {
 "value": 0.008333333333333333,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, ours, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, counting, ours, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.counting.equal_3_4": {
-"value": 0.15666666666666668,
+"value": 0.125,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, equal, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, counting, equal, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.counting.code_3_4": {
-"value": 0.028333333333333332,
+"value": 0.025,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, code, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, counting, code, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.counting.tree_3_4": {
-"value": 2.4183332920074463,
+"value": 1.8466666666666667,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, tree, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, counting, tree, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.counting.zone_3_4": {
-"value": 2.81166672706604,
+"value": 2.138333333333333,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, zone, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, counting, zone, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.counting.bare_3_4": {
-"value": 2.4183332920074463,
+"value": 1.8466666666666667,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, bare, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, counting, bare, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.counting.over_bare_3_4": {
-"value": 0.003445899438623646,
+"value": 0.004512635379061372,
 "unit": "ratio",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, ours / better index without codes, 179 bits",
 "status": "final"
 },
-"curve.gulls.counting.ours_1_1": {
-"value": 0.008333333333333333,
-"unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, ours, 238 bits, share 0.998",
-"status": "final"
-},
 "curve.gulls.counting.equal_1_1": {
-"value": 0.03166666666666667,
+"value": 0.02666666666666667,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, equal, 238 bits, share 0.998",
 "status": "final"
@@ -7590,27 +7584,21 @@
 "status": "final"
 },
 "curve.gulls.counting.tree_1_1": {
-"value": 2.4183332920074463,
+"value": 0.0,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, tree, 238 bits, share 0.998",
 "status": "final"
 },
 "curve.gulls.counting.zone_1_1": {
-"value": 2.81166672706604,
+"value": 0.0,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, zone, 238 bits, share 0.998",
 "status": "final"
 },
 "curve.gulls.counting.bare_1_1": {
-"value": 2.4183332920074463,
+"value": 0.0,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, counting, bare, 238 bits, share 0.998",
-"status": "final"
-},
-"curve.gulls.counting.over_bare_1_1": {
-"value": 0.003445899438623646,
-"unit": "ratio",
-"source": "results/csv_later/memory.csv: Gull tracks, counting, ours / better index without codes, 238 bits",
 "status": "final"
 },
 "curve.gulls.fetching.ours_1_16": {
@@ -7626,7 +7614,7 @@
 "status": "final"
 },
 "curve.gulls.fetching.code_1_16": {
-"value": 44.957,
+"value": 17.435,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 15 bits, share 0.063",
 "status": "final"
@@ -7656,7 +7644,7 @@
 "status": "final"
 },
 "curve.gulls.fetching.code_1_8": {
-"value": 37.887,
+"value": 15.732,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 30 bits, share 0.126",
 "status": "final"
@@ -7686,7 +7674,7 @@
 "status": "final"
 },
 "curve.gulls.fetching.code_1_4": {
-"value": 35.402,
+"value": 14.66,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 60 bits, share 0.252",
 "status": "final"
@@ -7716,7 +7704,7 @@
 "status": "final"
 },
 "curve.gulls.fetching.code_3_8": {
-"value": 35.003,
+"value": 14.442,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 89 bits, share 0.373",
 "status": "final"
@@ -7746,7 +7734,7 @@
 "status": "final"
 },
 "curve.gulls.fetching.code_1_2": {
-"value": 34.93,
+"value": 14.395,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 119 bits, share 0.499",
 "status": "final"
@@ -7766,37 +7754,31 @@
 "curve.gulls.fetching.ours_3_4": {
 "value": 23.348,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, fetching, ours, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, fetching, ours, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.fetching.equal_3_4": {
 "value": 14.388,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, fetching, equal, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, fetching, equal, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.fetching.code_3_4": {
-"value": 34.91,
+"value": 14.388,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.fetching.bare_3_4": {
-"value": 2.7883334159851074,
+"value": 2.2016665935516357,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, fetching, bare, 179 bits, share 0.751",
+"source": "results/csv_later/memory.csv: Gull tracks, fetching, bare, 179 bits, share 0.702",
 "status": "final"
 },
 "curve.gulls.fetching.over_bare_3_4": {
-"value": 8.373460600568544,
+"value": 10.604693766250952,
 "unit": "ratio",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, ours / better index without codes, 179 bits",
-"status": "final"
-},
-"curve.gulls.fetching.ours_1_1": {
-"value": 23.348,
-"unit": "pages",
-"source": "results/csv_later/memory.csv: Gull tracks, fetching, ours, 238 bits, share 0.998",
 "status": "final"
 },
 "curve.gulls.fetching.equal_1_1": {
@@ -7806,21 +7788,15 @@
 "status": "final"
 },
 "curve.gulls.fetching.code_1_1": {
-"value": 34.91,
+"value": 14.388,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, code, 238 bits, share 0.998",
 "status": "final"
 },
 "curve.gulls.fetching.bare_1_1": {
-"value": 2.7883334159851074,
+"value": 0.0,
 "unit": "pages",
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, bare, 238 bits, share 0.998",
-"status": "final"
-},
-"curve.gulls.fetching.over_bare_1_1": {
-"value": 8.373460600568544,
-"unit": "ratio",
-"source": "results/csv_later/memory.csv: Gull tracks, fetching, ours / better index without codes, 238 bits",
 "status": "final"
 },
 "looks.gbif.price": {

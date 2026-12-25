@@ -33,7 +33,7 @@
 #ifdef _OPENMP
 #include <omp.h>
 #endif
-#ifdef WITH_KIT                                   // published methods of an independent team, their own code (folder kit)
+#ifdef WITH_KIT                                   // published methods, written again after their papers in a separate session of the AI system (folder kit)
 #include "kit/core.hpp"
 #include "kit/pagestore.hpp"
 #endif

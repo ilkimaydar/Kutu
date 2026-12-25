@@ -1,0 +1,308 @@
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) Processor @ 2.10GHz
+L2 cache:                                4 MiB (2 instances)
+L3 cache:                                260 MiB (1 instance)
+Mem:               7           0           4           0           2           7
+tmpfs           7.9G  198M  7.7G   3% folder in memory
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2281654aaa20d2a33241158f081c03f1ca961164ad48e305e2c5d73b44c5cb74  boxbits.hpp
+1115312abd4db515115e2e7f6af60c9f08c767993daae391aac9a6cfa912bf25  bbcli.cpp
+0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+e009f72a8a918477ccd1ebdda316d13c7442f73afd8951dfa2d699806568e52e  kit/columnar.hpp
+ce9bc3d22f28e576e23657d8531bbfe78abf5c7a76f0428d747e3694da0317ef  kit/core.hpp
+15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60cc189  kit/grid2l.cpp
+09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b  kit/hint.cpp
+32a68e76c0ec049b06e65d30cb54f1b44a1bec409f875d1ab596e0c44e7a70b6  kit/kernels.hpp
+21423aff8fd65c04bf677a2226f8297eb971e4a46349eded3e120711416b0b35  kit/packers.hpp
+b91cc61509d03edff9c010a5ea696ecde87fdffb00f66105d4ba41c795d72f1d  kit/pagedtree.hpp
+612bc8e1750fc49f9f1c2fe5672252c8fcabe71c1d393bfc0a92fa21472d4bdd  kit/pagestore.hpp
+fce124047c4eecaeb53f34b3bca06b2a8f806f3b37a0f6fff7853f1d6a8a983b  kit/registry.cpp
+dfdb8890121465bf6b977696622c6d79fbcd3c85145068ab8ebd9136253d4a6a  kit/scan.cpp
+a40f5d4dcec602f0967835d73dc21f4eee25a183bd41dc17f4a8304607b80c4c  kit/trees.cpp
+e3010f216f9cdea30ad26b637da3ac11ed4c08887f1ae32fd3bf20906e640188  kit/zonemap.cpp
+fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+879dfbd421f029de66d63cf485489c4c896004e4b2d74a4ff8b5c6d5217ec6b9  box_probe2.py
+9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc  prep.py
+0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3  prep_gulls.py
+37249eacfeff8766c49bc69797e9f9e1d75e2d539e07e786da29d050910689aa  runs.py
+a8a77767bfdecfa1757a84e45f8396df40e75bdf97818791f08eed8d8039dff4  tobin.py
+a83772e38187517a27cb91a77e871609da16c704e1dbaf331d6e1c82a42f0246  PLAN_R5b.md
+1e2b9c08a7f4b5172d4462b26e3ecdc053f9ff45faaed6be5582f7eaec36357c  goS.sh
+3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+b643f024e4ba9819dc5cca4041989d0383378d7fc0674a99119bb0ed4d2e41c4  old/datasets.py
+53737dd71a8692c2b94f11419e97e6963e23f3e35ce135c57325b7216f6fd065  old/hdsam_base.py
+59f7e1697a8253c0c3346c86874354ce6189c0bede3582cabfe23b73057b949e  old/workloads.py
+start 06:20:36Z
+== prep gulls 06:20:36Z
+gulls.gpkg 24133632 bytes, sha256 b80fdde29becb33f75db5def654e017adc5435fd86788cad11112ebc3ef7ce90
+boxes (89631, 6) sha256 f58b65babc08f605cd9059b1d25b4b3eade88740a29c36ad4d137768a5aadb12
+draw f seeds 151 152 train 873948d54c3ce929 test 523c225ccd07b8e8
+draw g seeds 161 162 train 3f12d2b5d8a2b8f6 test 3acea023d0c904cb
+draw h seeds 171 172 train 9dc30e69e2905ac5 test 09ccbfecad4fdcaf
+compiled without the published indexes, for this local run
+== count 06:20:37Z
+[     2 s] == codes:gull_f 1378 s left
+[     3 s]     packed leaves: order R, groups of 64 boxes, 647 pages, 236.5 bits per box, 16.191 leaf pages per logged query
+[     3 s]     packed leaves: order R, groups of 138 boxes, 649 pages, 237.3 bits per box, 16.039 leaf pages per logged query
+[     4 s]     packed leaves: order B, groups of 64 boxes, 652 pages, 238.4 bits per box, 14.551 leaf pages per logged query
+[     5 s]     packed leaves: order B, groups of 137 boxes, 652 pages, 238.4 bits per box, 14.711 leaf pages per logged query
+[     5 s] gull_f      R:packed:64            bits 238.36 bytes 30.236 disk 29.795 ans 967.58 open 0 floats 14.588 order 0.26 code 2.519  wrong 0
+[     5 s]    a_gull_f: 1 methods, 3 s
+[     5 s] gull_f: 89631 boxes, L = 238.4 bits per box, L/2 = 119, L/4 = 60
+[     6 s] gull_f      B:eqv:119:b            bits 119.64 bytes 15.623 disk 29.795 ans 967.58 open 4.002 floats 1.767 rows 1.552 req 0.992 cols 1.098 req 0.83 order 0.21 code 0.022 cols; pages per logged query: rows 1.828, columns 1.340 wrong 0
+[     6 s] gull_f      B:rot2:119:b           bits 119.68 bytes 15.604 disk 29.795 ans 967.58 open 2.805 floats 1.338 rows 1.185 req 0.775 cols 0.822 req 0.595 order 0.21 code 0.429 cols; pages per logged query: rows 1.402, columns 0.992 wrong 0
+[    23 s]     tuned Bcol296: rule 1 sm 0.02 eps 0.2 prior 0.1, held-out pages 2.981 (start 3.204), 24 choices tried
+[    24 s] gull_f      B:col2:119:b           bits 118.92 bytes 15.51 disk 29.795 ans 967.58 open 2.217 floats 1.185 rows 1.05 req 0.663 cols 0.75 req 0.548 order 0.21 code 17.477 cols; pages per logged query: rows 1.234, columns 0.895 wrong 0
+[    24 s] gull_f      B:eqv:60:b             bits 60.32 bytes 8.208 disk 29.795 ans 967.58 open 117.24 floats 11.537 rows 8.805 req 3.147 cols 6.08 req 4.257 order 0.21 code 0.015 cols; pages per logged query: rows 9.008, columns 6.688 wrong 0
+[    24 s] gull_f      B:rot2:60:b            bits 59.56 bytes 8.089 disk 29.795 ans 967.58 open 63.827 floats 8.013 rows 6.137 req 2.222 cols 3.78 req 2.505 order 0.21 code 0.4 cols; pages per logged query: rows 6.645, columns 4.395 wrong 0
+[    35 s]     tuned Bcol248: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 11.519 (start 11.113), 24 choices tried
+[    35 s] gull_f      B:col2:60:b            bits 60.35 bytes 8.188 disk 29.795 ans 967.58 open 64.528 floats 8.145 rows 6.233 req 2.41 cols 3.932 req 2.647 order 0.21 code 10.843 cols; pages per logged query: rows 6.520, columns 4.414 wrong 0
+[    35 s]    rB_gull_f: 6 methods, 31 s
+[    36 s] gull_f      H:eqv:119:b            bits 119.64 bytes 15.623 disk 25.043 ans 967.58 open 11.922 floats 7.853 rows 7.142 req 5.05 cols 5.298 req 3.98 order 0.11 code 0.037 cols; pages per logged query: rows 6.980, columns 5.395 wrong 0
+[    37 s] gull_f      H:rot2:119:b           bits 119.52 bytes 15.585 disk 25.043 ans 967.58 open 1.122 floats 0.638 rows 0.597 req 0.483 cols 0.437 req 0.385 order 0.11 code 0.453 cols; pages per logged query: rows 0.668, columns 0.438 wrong 0
+[    45 s]     tuned Hcol296: rule 1 sm 0.02 eps 0.2 prior 0.02, held-out pages 1.612 (start 1.761), 24 choices tried
+[    45 s] gull_f      H:col2:119:b           bits 119.53 bytes 15.586 disk 25.043 ans 967.58 open 1.067 floats 0.59 rows 0.548 req 0.443 cols 0.395 req 0.35 order 0.11 code 7.746 cols; pages per logged query: rows 0.633, columns 0.398 wrong 0
+[    45 s] gull_f      H:eqv:60:b             bits 60.32 bytes 8.208 disk 25.043 ans 967.58 open 346.6 floats 49.305 rows 35.727 req 11.088 cols 21.777 req 13.255 order 0.11 code 0.011 cols; pages per logged query: rows 34.641, columns 21.812 wrong 0
+[    45 s] gull_f      H:rot2:60:b            bits 59.73 bytes 8.111 disk 25.043 ans 967.58 open 29.25 floats 10.627 rows 9.428 req 6.352 cols 7.068 req 5.402 order 0.11 code 0.078 cols; pages per logged query: rows 9.305, columns 7.234 wrong 0
+[    47 s]     tuned Hcol248: rule 1 sm 0.02 eps 0.2 prior 0.02, held-out pages 14.967 (start 16.979), 24 choices tried
+[    47 s] gull_f      H:col2:60:b            bits 60.04 bytes 8.149 disk 25.043 ans 967.58 open 26.987 floats 8.432 rows 7.502 req 5.035 cols 5.54 req 4.305 order 0.11 code 1.656 cols; pages per logged query: rows 7.375, columns 5.570 wrong 0
+[    47 s]    rH_gull_f: 6 methods, 11 s
+[    47 s] gull_f      R:eqv:119:b            bits 119.64 bytes 15.623 disk 29.476 ans 967.58 open 3.378 floats 1.908 rows 1.738 req 1.18 cols 1.25 req 0.922 order 0.04 code 0.007 cols; pages per logged query: rows 1.883, columns 1.383 wrong 0
+[    47 s] gull_f      R:rot2:119:b           bits 118.98 bytes 15.516 disk 29.476 ans 967.58 open 1.668 floats 0.982 rows 0.905 req 0.607 cols 0.675 req 0.502 order 0.04 code 0.12 cols; pages per logged query: rows 1.133, columns 0.793 wrong 0
+[    61 s]     tuned Rcol296: rule 1 sm 0.02 eps 0.2 prior 0.1, held-out pages 2.568 (start 2.611), 24 choices tried
+[    61 s] gull_f      R:col2:119:b           bits 119.69 bytes 15.606 disk 29.476 ans 967.58 open 1.558 floats 0.878 rows 0.807 req 0.575 cols 0.625 req 0.487 order 0.04 code 13.751 cols; pages per logged query: rows 1.031, columns 0.773 wrong 0
+[    61 s] gull_f      R:eqv:60:b             bits 60.32 bytes 8.208 disk 29.476 ans 967.58 open 90.378 floats 14.08 rows 10.913 req 3.755 cols 6.428 req 4.407 order 0.04 code 0.029 cols; pages per logged query: rows 11.035, columns 7.215 wrong 0
+[    62 s] gull_f      R:rot2:60:b            bits 58.85 bytes 8 disk 29.476 ans 967.58 open 36.395 floats 6.728 rows 5.528 req 2.412 cols 3.718 req 2.537 order 0.04 code 0.399 cols; pages per logged query: rows 6.211, columns 4.574 wrong 0
+[    82 s]     tuned Rcol248: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 10.683 (start 10.480), 24 choices tried
+[    83 s] gull_f      R:col2:60:b            bits 59.83 bytes 8.122 disk 29.476 ans 967.58 open 31.473 floats 7.023 rows 5.802 req 2.737 cols 3.982 req 2.782 order 0.04 code 21.231 cols; pages per logged query: rows 6.215, columns 4.598 wrong 0
+[    83 s]    rR_gull_f: 6 methods, 36 s
+[    83 s] == growthall:gull_f 1297 s left
+[    83 s]     packed leaves: order R, groups of 64 boxes, 87 pages, 254.5 bits per box, 4.570 leaf pages per logged query
+[    84 s]     packed leaves: order R, groups of 128 boxes, 87 pages, 254.5 bits per box, 4.672 leaf pages per logged query
+[    84 s]     packed leaves: order B, groups of 64 boxes, 88 pages, 257.4 bits per box, 3.945 leaf pages per logged query
+[    84 s]     packed leaves: order B, groups of 127 boxes, 87 pages, 254.5 bits per box, 3.797 leaf pages per logged query
+[    84 s] gull_f_g3   R:packed:64            bits 254.47 bytes 32.663 disk 31.809 ans 120.21 open 0 floats 3.957 order 0.01 code 0.657  wrong 0
+[    84 s]    g3a_gull_f: 1 methods, 1 s
+[    84 s]     price at 32 bits in the Hilbert order: 0.0001111
+[    89 s]     tuned P0.000111109auto32: rule 0 sm 0.002 eps 0.4 prior 0.001, held-out pages 2.496 (start 3.266), 47 choices tried
+[    90 s] gull_f_g3   P:auto:32:b            bits 32.27 bytes 5.176 disk 26.69 ans 120.21 open 6.872 floats 2.717 rows 2.445 req 2.077 cols 2.637 req 2.308 order 0.01 code 5.541 rows; pages per logged query: rows 2.293, columns 2.484 wrong 0
+[    90 s]     price at 64 bits in the Hilbert order: 9.303e-06
+[   100 s]     tuned P9.30304e-06auto64: rule 0 sm 0.002 eps 0.2 prior 0.0001, held-out pages 0.368 (start 0.544), 45 choices tried
+[   100 s] gull_f_g3   P:auto:64:b            bits 64.58 bytes 9.215 disk 26.69 ans 120.21 open 0.47 floats 0.355 rows 0.343 req 0.332 cols 0.34 req 0.315 order 0.03 code 9.798 rows; pages per logged query: rows 0.332, columns 0.332 wrong 0
+[   100 s]     price at 95 bits in the Hilbert order: 1.107e-06
+[   116 s]     tuned P1.10653e-06auto95: rule 0 sm 0.002 eps 0.4 prior 0.0001, held-out pages 0.070 (start 0.102), 37 choices tried
+[   117 s] gull_f_g3   P:auto:95:b            bits 95.79 bytes 13.117 disk 26.69 ans 120.21 open 0.077 floats 0.062 rows 0.058 req 0.058 cols 0.057 req 0.047 order 0.1 code 16.38 cols; pages per logged query: rows 0.062, columns 0.055 wrong 0
+[   118 s]     price at 127 bits in the Hilbert order: 1.345e-07
+[   128 s]     tuned P1.34457e-07auto127: rule 0 sm 0.02 eps 0.2 prior 0.0001, held-out pages 0.020 (start 0.031), 31 choices tried
+[   128 s] gull_f_g3   P:auto:127:b           bits 128.01 bytes 17.145 disk 26.69 ans 120.21 open 0.03 floats 0.028 rows 0.028 req 0.028 cols 0.025 req 0.02 order 0.1 code 10.296 rows; pages per logged query: rows 0.020, columns 0.020 wrong 0
+[   128 s]     price at 191 bits in the Hilbert order: 1e-12
+[   132 s]     tuned P1e-12auto191: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 0.000 (start 0.000), 24 choices tried
+[   132 s] gull_f_g3   P:auto:191:b           bits 184.22 bytes 24.171 disk 28.884 ans 120.21 open 0 order 0.01 code 3.48 rows; pages per logged query: rows 0.000, columns 0.000 wrong 0
+[   135 s]     tuned Bcol296: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 0.673 (start 0.662), 24 choices tried
+[   136 s] gull_f_g3   B:col2:127:b           bits 127.55 bytes 17.085 disk 32.174 ans 120.21 open 0.285 floats 0.187 rows 0.185 req 0.123 cols 0.138 req 0.12 order 0.11 code 3.33 cols; pages per logged query: rows 0.215, columns 0.137 wrong 0
+[   136 s] gull_f_g3   B:col2:191:b           bits 192.04 bytes 25.146 disk 32.174 ans 120.21 open 0.023 floats 0.02 rows 0.018 req 0.015 cols 0.015 req 0.012 order 0.11 code 0.113 cols; pages per logged query: rows 0.023, columns 0.016 wrong 0
+[   138 s]     tuned Bcol248: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 2.838 (start 2.708), 24 choices tried
+[   138 s] gull_f_g3   B:col2:32:b            bits 32.13 bytes 5.157 disk 32.174 ans 120.21 open 57.932 floats 3.63 rows 2.928 req 1.113 cols 3.392 req 2.835 order 0.11 code 2.077 rows; pages per logged query: rows 2.922, columns 3.441 wrong 0
+[   138 s] gull_f_g3   B:col2:64:b            bits 63.85 bytes 9.122 disk 32.174 ans 120.21 open 10.942 floats 1.797 rows 1.498 req 0.723 cols 1.282 req 1.077 order 0.11 code 0.268 cols; pages per logged query: rows 1.535, columns 1.254 wrong 0
+[   139 s] gull_f_g3   B:col2:95:b            bits 95.52 bytes 13.081 disk 32.174 ans 120.21 open 1.847 floats 0.735 rows 0.642 req 0.387 cols 0.49 req 0.42 order 0.11 code 0.221 cols; pages per logged query: rows 0.602, columns 0.410 wrong 0
+[   139 s] gull_f_g3   B:eqv:127:b            bits 127.69 bytes 17.126 disk 32.174 ans 120.21 open 0.657 floats 0.39 rows 0.37 req 0.28 cols 0.317 req 0.288 order 0.11 code 0.032 cols; pages per logged query: rows 0.348, columns 0.270 wrong 0
+[   139 s] gull_f_g3   B:eqv:191:b            bits 192.04 bytes 25.17 disk 32.174 ans 120.21 open 0.032 floats 0.028 rows 0.027 req 0.023 cols 0.023 req 0.02 order 0.11 code 0.036 cols; pages per logged query: rows 0.027, columns 0.020 wrong 0
+[   139 s] gull_f_g3   B:eqv:32:b             bits 32.17 bytes 5.186 disk 32.174 ans 120.21 open 120.53 floats 4.97 rows 3.832 req 1.225 cols 5.122 req 4.32 order 0.11 code 0.008 rows; pages per logged query: rows 3.699, columns 5.363 wrong 0
+[   139 s] gull_f_g3   B:eqv:64:b             bits 64.35 bytes 9.208 disk 32.174 ans 120.21 open 25.972 floats 3.077 rows 2.538 req 1.142 cols 2.633 req 2.31 order 0.11 code 0.032 rows; pages per logged query: rows 2.594, columns 2.789 wrong 0
+[   139 s] gull_f_g3   B:eqv:95:b             bits 95.52 bytes 13.104 disk 32.174 ans 120.21 open 3.94 floats 1.472 rows 1.312 req 0.8 cols 1.167 req 1.058 order 0.11 code 0.032 cols; pages per logged query: rows 1.266, columns 1.121 wrong 0
+[   139 s] gull_f_g3   B:rot2:127:b           bits 127.55 bytes 17.085 disk 32.174 ans 120.21 open 0.27 floats 0.177 rows 0.178 req 0.115 cols 0.135 req 0.115 order 0.11 code 0.18 cols; pages per logged query: rows 0.219, columns 0.141 wrong 0
+[   139 s] gull_f_g3   B:rot2:191:b           bits 190.67 bytes 24.975 disk 32.174 ans 120.21 open 0.027 floats 0.022 rows 0.022 req 0.017 cols 0.018 req 0.013 order 0.11 code 0.12 cols; pages per logged query: rows 0.023, columns 0.016 wrong 0
+[   140 s] gull_f_g3   B:rot2:32:b            bits 32.13 bytes 5.157 disk 32.174 ans 120.21 open 57.572 floats 3.585 rows 2.885 req 1.11 cols 3.303 req 2.758 order 0.11 code 0.143 rows; pages per logged query: rows 2.891, columns 3.344 wrong 0
+[   140 s] gull_f_g3   B:rot2:64:b            bits 64.3 bytes 9.179 disk 32.174 ans 120.21 open 11.092 floats 1.737 rows 1.467 req 0.72 cols 1.235 req 1.037 order 0.11 code 0.212 cols; pages per logged query: rows 1.500, columns 1.203 wrong 0
+[   140 s] gull_f_g3   B:rot2:95:b            bits 95.47 bytes 13.075 disk 32.174 ans 120.21 open 1.767 floats 0.712 rows 0.615 req 0.367 cols 0.47 req 0.398 order 0.11 code 0.246 cols; pages per logged query: rows 0.582, columns 0.406 wrong 0
+[   144 s]     tuned Hcol296: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 0.532 (start 0.520), 24 choices tried
+[   144 s] gull_f_g3   H:col2:127:b           bits 126.82 bytes 16.994 disk 27.787 ans 120.21 open 0.108 floats 0.092 rows 0.09 req 0.083 cols 0.082 req 0.068 order 0.02 code 3.755 cols; pages per logged query: rows 0.109, columns 0.094 wrong 0
+[   145 s] gull_f_g3   H:col2:191:b           bits 192.22 bytes 25.169 disk 27.787 ans 120.21 open 0.008 floats 0.008 rows 0.008 req 0.008 cols 0.008 req 0.008 order 0.02 code 0.396 rows; pages per logged query: rows 0.000, columns 0.000 wrong 0
+[   146 s]     tuned Hcol248: rule 2 sm 0.02 eps 0.2 prior 0.001, held-out pages 4.345 (start 5.211), 24 choices tried
+[   147 s] gull_f_g3   H:col2:32:b            bits 32.17 bytes 5.163 disk 27.787 ans 120.21 open 43.517 floats 9.05 rows 7.438 req 3.585 cols 6.073 req 4.263 order 0.02 code 1.706 cols; pages per logged query: rows 6.914, columns 5.816 wrong 0
+[   147 s] gull_f_g3   H:col2:64:b            bits 64.3 bytes 9.179 disk 27.787 ans 120.21 open 5.983 floats 2.275 rows 2.055 req 1.452 cols 1.518 req 1.225 order 0.02 code 0.054 cols; pages per logged query: rows 2.027, columns 1.461 wrong 0
+[   147 s] gull_f_g3   H:col2:95:b            bits 95.2 bytes 13.041 disk 27.787 ans 120.21 open 0.692 floats 0.545 rows 0.523 req 0.473 cols 0.452 req 0.4 order 0.02 code 0.237 cols; pages per logged query: rows 0.508, columns 0.402 wrong 0
+[   147 s] gull_f_g3   H:eqv:127:b            bits 127.69 bytes 17.126 disk 27.787 ans 120.21 open 1.495 floats 1.21 rows 1.177 req 0.985 cols 0.948 req 0.768 order 0.02 code 0.044 cols; pages per logged query: rows 1.168, columns 0.969 wrong 0
+[   147 s] gull_f_g3   H:eqv:191:b            bits 180.71 bytes 23.753 disk 27.787 ans 120.21 open 0.053 floats 0.053 rows 0.053 req 0.052 cols 0.05 req 0.047 order 0.02 code 0.03 cols; pages per logged query: rows 0.047, columns 0.039 wrong 0
+[   147 s] gull_f_g3   H:eqv:32:b             bits 32.17 bytes 5.186 disk 27.787 ans 120.21 open 346.82 floats 18.298 rows 13.377 req 3.513 cols 11.008 req 7.123 order 0.02 code 0.024 cols; pages per logged query: rows 12.801, columns 11.223 wrong 0
+[   147 s] gull_f_g3   H:eqv:64:b             bits 64.35 bytes 9.208 disk 27.787 ans 120.21 open 64.252 floats 11.61 rows 9.043 req 3.467 cols 5.943 req 3.968 order 0.02 code 0.013 cols; pages per logged query: rows 8.992, columns 6.043 wrong 0
+[   147 s] gull_f_g3   H:eqv:95:b             bits 95.52 bytes 13.104 disk 27.787 ans 120.21 open 11.833 floats 5.467 rows 4.847 req 2.795 cols 3.145 req 2.177 order 0.02 code 0.037 cols; pages per logged query: rows 4.715, columns 3.180 wrong 0
+[   148 s] gull_f_g3   H:rot2:127:b           bits 127.6 bytes 17.091 disk 27.787 ans 120.21 open 0.117 floats 0.097 rows 0.095 req 0.083 cols 0.083 req 0.068 order 0.02 code 0.157 cols; pages per logged query: rows 0.117, columns 0.102 wrong 0
+[   148 s] gull_f_g3   H:rot2:191:b           bits 192.22 bytes 25.169 disk 27.787 ans 120.21 open 0.008 floats 0.008 rows 0.008 req 0.008 cols 0.008 req 0.008 order 0.02 code 0.143 rows; pages per logged query: rows 0.000, columns 0.000 wrong 0
+[   148 s] gull_f_g3   H:rot2:32:b            bits 31.49 bytes 5.077 disk 27.787 ans 120.21 open 46.038 floats 9.987 rows 8.015 req 3.708 cols 6.418 req 4.363 order 0.02 code 0.165 cols; pages per logged query: rows 7.664, columns 6.375 wrong 0
+[   148 s] gull_f_g3   H:rot2:64:b            bits 63.98 bytes 9.139 disk 27.787 ans 120.21 open 6.892 floats 2.97 rows 2.672 req 1.868 cols 1.998 req 1.53 order 0.02 code 0.115 cols; pages per logged query: rows 2.578, columns 1.938 wrong 0
+[   149 s] gull_f_g3   H:rot2:95:b            bits 94.74 bytes 12.984 disk 27.787 ans 120.21 open 0.882 floats 0.593 rows 0.568 req 0.485 cols 0.46 req 0.403 order 0.02 code 0.153 cols; pages per logged query: rows 0.598, columns 0.438 wrong 0
+[   152 s]     tuned Rcol296: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 0.603 (start 0.587), 24 choices tried
+[   153 s] gull_f_g3   R:col2:127:b           bits 127.6 bytes 17.091 disk 31.809 ans 120.21 open 0.215 floats 0.153 rows 0.137 req 0.108 cols 0.125 req 0.1 order 0.02 code 3.768 cols; pages per logged query: rows 0.164, columns 0.125 wrong 0
+[   153 s] gull_f_g3   R:col2:191:b           bits 192.04 bytes 25.146 disk 31.809 ans 120.21 open 0.022 floats 0.018 rows 0.017 req 0.017 cols 0.015 req 0.01 order 0.02 code 0.223 cols; pages per logged query: rows 0.016, columns 0.012 wrong 0
+[   154 s]     tuned Rcol248: rule 0 sm 0.02 eps 0.2 prior 0.02, held-out pages 2.777 (start 2.691), 24 choices tried
+[   154 s] gull_f_g3   R:col2:32:b            bits 32.17 bytes 5.163 disk 31.809 ans 120.21 open 47.762 floats 3.83 rows 3.088 req 1.337 cols 3.287 req 2.738 order 0.02 code 1.489 rows; pages per logged query: rows 3.191, columns 3.414 wrong 0
+[   155 s] gull_f_g3   R:col2:64:b            bits 63.66 bytes 9.099 disk 31.809 ans 120.21 open 9.822 floats 1.648 rows 1.41 req 0.823 cols 1.22 req 1.04 order 0.02 code 0.096 cols; pages per logged query: rows 1.539, columns 1.289 wrong 0
+[   155 s] gull_f_g3   R:col2:95:b            bits 95.52 bytes 13.081 disk 31.809 ans 120.21 open 1.323 floats 0.56 rows 0.522 req 0.373 cols 0.443 req 0.387 order 0.02 code 0.146 cols; pages per logged query: rows 0.590, columns 0.441 wrong 0
+[   155 s] gull_f_g3   R:eqv:127:b            bits 127.69 bytes 17.126 disk 31.809 ans 120.21 open 0.582 floats 0.4 rows 0.372 req 0.298 cols 0.347 req 0.3 order 0.02 code 0.001 cols; pages per logged query: rows 0.367, columns 0.309 wrong 0
+[   155 s] gull_f_g3   R:eqv:191:b            bits 192.04 bytes 25.17 disk 31.809 ans 120.21 open 0.03 floats 0.027 rows 0.025 req 0.025 cols 0.023 req 0.018 order 0.02 code 0.036 cols; pages per logged query: rows 0.020, columns 0.016 wrong 0
+[   155 s] gull_f_g3   R:eqv:32:b             bits 32.17 bytes 5.186 disk 31.809 ans 120.21 open 123.28 floats 5.692 rows 4.263 req 1.405 cols 5.155 req 4.285 order 0.02 code 0.001 rows; pages per logged query: rows 4.078, columns 5.496 wrong 0
+[   155 s] gull_f_g3   R:eqv:64:b             bits 64.35 bytes 9.208 disk 31.809 ans 120.21 open 24.71 floats 3.748 rows 2.987 req 1.238 cols 2.65 req 2.262 order 0.02 code 0.036 cols; pages per logged query: rows 3.059, columns 2.875 wrong 0
+[   155 s] gull_f_g3   R:eqv:95:b             bits 95.52 bytes 13.104 disk 31.809 ans 120.21 open 3.728 floats 1.703 rows 1.532 req 0.938 cols 1.288 req 1.135 order 0.02 code 0.001 cols; pages per logged query: rows 1.566, columns 1.363 wrong 0
+[   155 s] gull_f_g3   R:rot2:127:b           bits 127.65 bytes 17.097 disk 31.809 ans 120.21 open 0.212 floats 0.155 rows 0.14 req 0.11 cols 0.127 req 0.1 order 0.02 code 0.16 cols; pages per logged query: rows 0.168, columns 0.125 wrong 0
+[   155 s] gull_f_g3   R:rot2:191:b           bits 190.81 bytes 24.992 disk 31.809 ans 120.21 open 0.025 floats 0.022 rows 0.018 req 0.018 cols 0.017 req 0.012 order 0.02 code 0.189 cols; pages per logged query: rows 0.016, columns 0.012 wrong 0
+[   156 s] gull_f_g3   R:rot2:32:b            bits 32.17 bytes 5.163 disk 31.809 ans 120.21 open 47.762 floats 3.83 rows 3.088 req 1.337 cols 3.287 req 2.738 order 0.02 code 0.139 rows; pages per logged query: rows 3.191, columns 3.414 wrong 0
+[   156 s] gull_f_g3   R:rot2:64:b            bits 63.66 bytes 9.099 disk 31.809 ans 120.21 open 9.822 floats 1.648 rows 1.41 req 0.823 cols 1.22 req 1.04 order 0.02 code 0.14 cols; pages per logged query: rows 1.539, columns 1.289 wrong 0
+[   156 s] gull_f_g3   R:rot2:95:b            bits 95.47 bytes 13.075 disk 31.809 ans 120.21 open 1.23 floats 0.51 rows 0.467 req 0.328 cols 0.397 req 0.343 order 0.02 code 0.234 cols; pages per logged query: rows 0.582, columns 0.445 wrong 0
+[   156 s]    g3_gull_f: 50 methods, 72 s
+[   157 s]     packed leaves: order R, groups of 64 boxes, 170 pages, 248.6 bits per box, 6.672 leaf pages per logged query
+[   157 s]     packed leaves: order R, groups of 131 boxes, 170 pages, 248.6 bits per box, 6.805 leaf pages per logged query
+[   157 s]     packed leaves: order B, groups of 64 boxes, 172 pages, 251.5 bits per box, 5.926 leaf pages per logged query
+[   158 s]     packed leaves: order B, groups of 130 boxes, 172 pages, 251.5 bits per box, 5.902 leaf pages per logged query
+[   158 s] gull_f_g2   R:packed:64            bits 251.53 bytes 32.021 disk 31.442 ans 241.12 open 0 floats 6.062 order 0.16 code 1.347  wrong 0
+[   158 s]    g2a_gull_f: 1 methods, 2 s
+[   158 s]     price at 31 bits in the Hilbert order: 9.167e-05
+[   173 s]     tuned P9.16738e-05auto31: rule 0 sm 0.002 eps 0.8 prior 0.0001, held-out pages 3.517 (start 4.825), 46 choices tried
+[   174 s] gull_f_g2   P:auto:31:b            bits 31.33 bytes 4.775 disk 26.506 ans 241.12 open 9.202 floats 3.748 rows 3.403 req 2.78 cols 3.56 req 2.962 order 0.05 code 15.192 rows; pages per logged query: rows 3.348, columns 3.637 wrong 0
+[   174 s]     price at 63 bits in the Hilbert order: 7.081e-06
+[   196 s]     tuned P7.08054e-06auto63: rule 0 sm 0.02 eps 1 prior 0.0001, held-out pages 0.505 (start 0.806), 24 choices tried
+[   197 s] gull_f_g2   P:auto:63:b            bits 63.61 bytes 8.811 disk 26.14 ans 241.12 open 0.88 floats 0.547 rows 0.538 req 0.51 cols 0.55 req 0.49 order 0.3 code 21.785 rows; pages per logged query: rows 0.465, columns 0.473 wrong 0
+[   197 s]     price at 94 bits in the Hilbert order: 7.778e-07
+[   220 s]     tuned P7.77848e-07auto94: rule 0 sm 0.002 eps 0.02 prior 1e-05, held-out pages 0.113 (start 0.180), 56 choices tried
+[   220 s] gull_f_g2   P:auto:94:b            bits 94.8 bytes 12.71 disk 25.958 ans 241.12 open 0.153 floats 0.103 rows 0.102 req 0.098 cols 0.093 req 0.087 order 0.04 code 22.425 cols; pages per logged query: rows 0.109, columns 0.098 wrong 0
+[   220 s]     price at 126 bits in the Hilbert order: 8.656e-08
+[   236 s]     tuned P8.65646e-08auto126: rule 1 sm 0.002 eps 0.02 prior 1e-05, held-out pages 0.023 (start 0.055), 40 choices tried
+[   237 s] gull_f_g2   P:auto:126:b           bits 126.95 bytes 16.729 disk 25.958 ans 241.12 open 0.063 floats 0.052 rows 0.052 req 0.052 cols 0.047 req 0.042 order 0.09 code 15.791 rows; pages per logged query: rows 0.027, columns 0.027 wrong 0
+[   237 s]     price at 189 bits in the Hilbert order: 1e-12
+[   244 s]     tuned P1e-12auto189: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 0.004 (start 0.004), 24 choices tried
+[   244 s] gull_f_g2   P:auto:189:b           bits 177.86 bytes 23.092 disk 27.603 ans 241.12 open 0.007 floats 0.007 rows 0.007 req 0.007 cols 0.007 req 0.007 order 0.04 code 6.786 rows; pages per logged query: rows 0.004, columns 0.004 wrong 0
+[   251 s]     tuned Bcol296: rule 1 sm 0.02 eps 0.2 prior 0.1, held-out pages 1.112 (start 1.120), 24 choices tried
+[   252 s] gull_f_g2   B:col2:126:b           bits 126.66 bytes 16.689 disk 31.442 ans 241.12 open 0.553 floats 0.343 rows 0.295 req 0.223 cols 0.25 req 0.21 order 0.04 code 7.507 cols; pages per logged query: rows 0.316, columns 0.223 wrong 0
+[   252 s] gull_f_g2   B:col2:189:b           bits 189.22 bytes 24.51 disk 31.442 ans 241.12 open 0.057 floats 0.042 rows 0.04 req 0.023 cols 0.027 req 0.018 order 0.04 code 0.481 cols; pages per logged query: rows 0.047, columns 0.039 wrong 0
+[   258 s]     tuned Bcol248: rule 0 sm 0.02 eps 0.2 prior 0.05, held-out pages 4.456 (start 4.275), 24 choices tried
+[   258 s] gull_f_g2   B:col2:31:b            bits 31.14 bytes 4.75 disk 31.442 ans 241.12 open 106.1 floats 5.515 rows 4.267 req 1.435 cols 4.395 req 3.46 order 0.04 code 5.723 rows; pages per logged query: rows 4.340, columns 4.395 wrong 0
+[   259 s] gull_f_g2   B:col2:63:b            bits 63.32 bytes 8.772 disk 31.442 ans 241.12 open 20.633 floats 2.798 rows 2.258 req 0.955 cols 1.745 req 1.375 order 0.04 code 0.248 cols; pages per logged query: rows 2.406, columns 1.730 wrong 0
+[   259 s] gull_f_g2   B:col2:94:b            bits 92.86 bytes 12.465 disk 31.442 ans 241.12 open 3.33 floats 1.237 rows 1.075 req 0.615 cols 0.835 req 0.675 order 0.04 code 0.184 cols; pages per logged query: rows 1.066, columns 0.750 wrong 0
+[   259 s] gull_f_g2   B:eqv:126:b            bits 126.68 bytes 16.716 disk 31.442 ans 241.12 open 1.157 floats 0.633 rows 0.563 req 0.413 cols 0.483 req 0.418 order 0.04 code 0.033 cols; pages per logged query: rows 0.523, columns 0.371 wrong 0
+[   259 s] gull_f_g2   B:eqv:189:b            bits 190.02 bytes 24.633 disk 31.442 ans 241.12 open 0.072 floats 0.05 rows 0.048 req 0.028 cols 0.033 req 0.025 order 0.04 code 0.018 cols; pages per logged query: rows 0.070, columns 0.051 wrong 0
+[   259 s] gull_f_g2   B:eqv:31:b             bits 31.17 bytes 4.777 disk 31.442 ans 241.12 open 208.51 floats 7.378 rows 5.5 req 1.507 cols 6.243 req 4.987 order 0.04 code 0.017 rows; pages per logged query: rows 5.418, columns 6.469 wrong 0
+[   259 s] gull_f_g2   B:eqv:63:b             bits 63.34 bytes 8.798 disk 31.442 ans 241.12 open 43.528 floats 4.438 rows 3.592 req 1.47 cols 3.275 req 2.69 order 0.04 code 0.053 cols; pages per logged query: rows 3.785, columns 3.422 wrong 0
+[   259 s] gull_f_g2   B:eqv:94:b             bits 94.51 bytes 12.694 disk 31.442 ans 241.12 open 5.678 floats 1.958 rows 1.677 req 0.972 cols 1.405 req 1.188 order 0.04 code 0.046 cols; pages per logged query: rows 1.707, columns 1.391 wrong 0
+[   260 s] gull_f_g2   B:rot2:126:b           bits 126.66 bytes 16.689 disk 31.442 ans 241.12 open 0.663 floats 0.395 rows 0.34 req 0.242 cols 0.275 req 0.228 order 0.04 code 0.737 cols; pages per logged query: rows 0.359, columns 0.230 wrong 0
+[   261 s] gull_f_g2   B:rot2:189:b           bits 188.38 bytes 24.404 disk 31.442 ans 241.12 open 0.073 floats 0.05 rows 0.047 req 0.027 cols 0.03 req 0.022 order 0.04 code 0.598 cols; pages per logged query: rows 0.066, columns 0.039 wrong 0
+[   262 s] gull_f_g2   B:rot2:31:b            bits 29.23 bytes 4.51 disk 31.442 ans 241.12 open 122.68 floats 5.628 rows 4.337 req 1.433 cols 4.485 req 3.535 order 0.04 code 0.852 rows; pages per logged query: rows 4.445, columns 4.516 wrong 0
+[   263 s] gull_f_g2   B:rot2:63:b            bits 62.01 bytes 8.609 disk 31.442 ans 241.12 open 20.998 floats 2.843 rows 2.282 req 0.922 cols 1.758 req 1.372 order 0.04 code 0.785 cols; pages per logged query: rows 2.461, columns 1.766 wrong 0
+[   264 s] gull_f_g2   B:rot2:94:b            bits 93.89 bytes 12.594 disk 31.442 ans 241.12 open 2.93 floats 1.09 rows 0.935 req 0.495 cols 0.69 req 0.533 order 0.04 code 0.848 cols; pages per logged query: rows 1.039, columns 0.691 wrong 0
+[   291 s]     tuned Hcol296: rule 1 sm 0.02 eps 0.2 prior 0.1, held-out pages 0.657 (start 0.700), 24 choices tried
+[   292 s] gull_f_g2   H:col2:126:b           bits 126.45 bytes 16.664 disk 26.872 ans 241.12 open 0.225 floats 0.178 rows 0.173 req 0.137 cols 0.133 req 0.11 order 0.06 code 27.492 cols; pages per logged query: rows 0.164, columns 0.129 wrong 0
+[   292 s] gull_f_g2   H:col2:189:b           bits 185.98 bytes 24.104 disk 26.872 ans 241.12 open 0.01 floats 0.01 rows 0.01 req 0.01 cols 0.01 req 0.01 order 0.06 code 0.105 rows; pages per logged query: rows 0.016, columns 0.016 wrong 0
+[   296 s]     tuned Hcol248: rule 2 sm 0.02 eps 0.2 prior 0.02, held-out pages 6.888 (start 7.243), 24 choices tried
+[   296 s] gull_f_g2   H:col2:31:b            bits 31.01 bytes 4.733 disk 26.872 ans 241.12 open 73.44 floats 14.105 rows 11.378 req 5.4 cols 9.267 req 5.963 order 0.06 code 3.917 cols; pages per logged query: rows 11.000, columns 9.199 wrong 0
+[   296 s] gull_f_g2   H:col2:63:b            bits 63.09 bytes 8.743 disk 26.872 ans 241.12 open 7.957 floats 3.343 rows 3.038 req 2.172 cols 2.378 req 1.798 order 0.06 code 0.148 cols; pages per logged query: rows 3.023, columns 2.234 wrong 0
+[   297 s] gull_f_g2   H:col2:94:b            bits 94.53 bytes 12.674 disk 26.872 ans 241.12 open 1.198 floats 0.813 rows 0.787 req 0.655 cols 0.667 req 0.548 order 0.06 code 0.434 cols; pages per logged query: rows 0.770, columns 0.582 wrong 0
+[   297 s] gull_f_g2   H:eqv:126:b            bits 126.68 bytes 16.716 disk 26.872 ans 241.12 open 3.442 floats 2.472 rows 2.328 req 1.832 cols 1.815 req 1.382 order 0.06 code 0.028 cols; pages per logged query: rows 2.195, columns 1.754 wrong 0
+[   297 s] gull_f_g2   H:eqv:189:b            bits 177.43 bytes 23.06 disk 26.872 ans 241.12 open 0.123 floats 0.11 rows 0.108 req 0.098 cols 0.09 req 0.077 order 0.06 code 0.023 cols; pages per logged query: rows 0.098, columns 0.094 wrong 0
+[   298 s] gull_f_g2   H:eqv:31:b             bits 31.17 bytes 4.777 disk 26.872 ans 241.12 open 584.1 floats 29.272 rows 20.502 req 5.735 cols 16.88 req 9.598 order 0.06 code 0.022 cols; pages per logged query: rows 19.562, columns 17.285 wrong 0
+[   298 s] gull_f_g2   H:eqv:63:b             bits 63.34 bytes 8.798 disk 26.872 ans 241.12 open 105.44 floats 17.787 rows 13.683 req 5.33 cols 9.445 req 5.48 order 0.06 code 0.021 cols; pages per logged query: rows 13.617, columns 9.672 wrong 0
+[   298 s] gull_f_g2   H:eqv:94:b             bits 94.51 bytes 12.694 disk 26.872 ans 241.12 open 18.175 floats 7.908 rows 6.872 req 3.915 cols 4.68 req 3.077 order 0.06 code 0.024 cols; pages per logged query: rows 6.863, columns 4.695 wrong 0
+[   299 s] gull_f_g2   H:rot2:126:b           bits 126.79 bytes 16.707 disk 26.872 ans 241.12 open 0.25 floats 0.188 rows 0.182 req 0.147 cols 0.138 req 0.115 order 0.06 code 0.535 cols; pages per logged query: rows 0.188, columns 0.137 wrong 0
+[   299 s] gull_f_g2   H:rot2:189:b           bits 185.95 bytes 24.101 disk 26.872 ans 241.12 open 0.01 floats 0.01 rows 0.01 req 0.01 cols 0.01 req 0.01 order 0.06 code 0.559 rows; pages per logged query: rows 0.016, columns 0.016 wrong 0
+[   300 s] gull_f_g2   H:rot2:31:b            bits 31.17 bytes 4.753 disk 26.872 ans 241.12 open 67.947 floats 15.052 rows 11.877 req 5.492 cols 9.515 req 5.955 order 0.06 code 0.424 cols; pages per logged query: rows 11.641, columns 9.574 wrong 0
+[   301 s] gull_f_g2   H:rot2:63:b            bits 63.13 bytes 8.749 disk 26.872 ans 241.12 open 8.437 floats 4.255 rows 3.843 req 2.763 cols 3.103 req 2.295 order 0.06 code 0.592 cols; pages per logged query: rows 3.887, columns 2.992 wrong 0
+[   301 s] gull_f_g2   H:rot2:94:b            bits 94.51 bytes 12.671 disk 26.872 ans 241.12 open 1.02 floats 0.695 rows 0.672 req 0.55 cols 0.56 req 0.462 order 0.06 code 0.461 cols; pages per logged query: rows 0.695, columns 0.520 wrong 0
+[   311 s]     tuned Rcol296: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 0.998 (start 0.979), 24 choices tried
+[   311 s] gull_f_g2   R:col2:126:b           bits 124.78 bytes 16.455 disk 31.076 ans 241.12 open 0.482 floats 0.315 rows 0.297 req 0.212 cols 0.253 req 0.22 order 0.16 code 9.839 cols; pages per logged query: rows 0.309, columns 0.223 wrong 0
+[   312 s] gull_f_g2   R:col2:189:b           bits 189.77 bytes 24.578 disk 31.076 ans 241.12 open 0.058 floats 0.05 rows 0.045 req 0.028 cols 0.025 req 0.017 order 0.16 code 0.307 cols; pages per logged query: rows 0.051, columns 0.035 wrong 0
+[   315 s]     tuned Rcol248: rule 0 sm 0.02 eps 0.2 prior 0.005, held-out pages 4.276 (start 4.276), 24 choices tried
+[   315 s] gull_f_g2   R:col2:31:b            bits 31.17 bytes 4.753 disk 31.076 ans 241.12 open 90.822 floats 6.04 rows 4.858 req 1.897 cols 4.56 req 3.577 order 0.16 code 3.093 cols; pages per logged query: rows 4.941, columns 4.770 wrong 0
+[   316 s] gull_f_g2   R:col2:63:b            bits 61.58 bytes 8.555 disk 31.076 ans 241.12 open 16.228 floats 2.668 rows 2.262 req 1.2 cols 1.813 req 1.413 order 0.16 code 0.437 cols; pages per logged query: rows 2.336, columns 1.879 wrong 0
+[   316 s] gull_f_g2   R:col2:94:b            bits 94.12 bytes 12.622 disk 31.076 ans 241.12 open 2.522 floats 0.952 rows 0.852 req 0.55 cols 0.7 req 0.562 order 0.16 code 0.442 cols; pages per logged query: rows 0.902, columns 0.691 wrong 0
+[   316 s] gull_f_g2   R:eqv:126:b            bits 126.68 bytes 16.716 disk 31.076 ans 241.12 open 1.248 floats 0.798 rows 0.737 req 0.558 cols 0.6 req 0.507 order 0.16 code 0.019 cols; pages per logged query: rows 0.660, columns 0.496 wrong 0
+[   316 s] gull_f_g2   R:eqv:189:b            bits 189.36 bytes 24.551 disk 31.076 ans 241.12 open 0.083 floats 0.073 rows 0.067 req 0.047 cols 0.043 req 0.033 order 0.16 code 0.002 cols; pages per logged query: rows 0.082, columns 0.055 wrong 0
+[   316 s] gull_f_g2   R:eqv:31:b             bits 31.17 bytes 4.777 disk 31.076 ans 241.12 open 208.81 floats 8.783 rows 6.62 req 1.797 cols 6.373 req 5.023 order 0.16 code 0.001 rows; pages per logged query: rows 6.344, columns 6.609 wrong 0
+[   316 s] gull_f_g2   R:eqv:63:b             bits 63.34 bytes 8.798 disk 31.076 ans 241.12 open 41.13 floats 5.732 rows 4.628 req 1.803 cols 3.45 req 2.732 order 0.16 code 0.036 cols; pages per logged query: rows 4.750, columns 3.629 wrong 0
+[   316 s] gull_f_g2   R:eqv:94:b             bits 94.51 bytes 12.694 disk 31.076 ans 241.12 open 5.813 floats 2.58 rows 2.322 req 1.433 cols 1.757 req 1.417 order 0.16 code 0.01 cols; pages per logged query: rows 2.375, columns 1.793 wrong 0
+[   317 s] gull_f_g2   R:rot2:126:b           bits 125.95 bytes 16.601 disk 31.076 ans 241.12 open 0.585 floats 0.36 rows 0.328 req 0.233 cols 0.265 req 0.225 order 0.16 code 0.581 cols; pages per logged query: rows 0.348, columns 0.250 wrong 0
+[   317 s] gull_f_g2   R:rot2:189:b           bits 189.81 bytes 24.584 disk 31.076 ans 241.12 open 0.062 floats 0.052 rows 0.048 req 0.03 cols 0.028 req 0.018 order 0.16 code 0.262 cols; pages per logged query: rows 0.051, columns 0.035 wrong 0
+[   318 s] gull_f_g2   R:rot2:31:b            bits 31.17 bytes 4.753 disk 31.076 ans 241.12 open 90.822 floats 6.04 rows 4.858 req 1.897 cols 4.56 req 3.577 order 0.16 code 0.172 cols; pages per logged query: rows 4.941, columns 4.770 wrong 0
+[   318 s] gull_f_g2   R:rot2:63:b            bits 61.58 bytes 8.555 disk 31.076 ans 241.12 open 16.228 floats 2.668 rows 2.262 req 1.2 cols 1.813 req 1.413 order 0.16 code 0.152 cols; pages per logged query: rows 2.336, columns 1.879 wrong 0
+[   318 s] gull_f_g2   R:rot2:94:b            bits 93.25 bytes 12.514 disk 31.076 ans 241.12 open 2.397 floats 0.94 rows 0.84 req 0.535 cols 0.682 req 0.537 order 0.16 code 0.17 cols; pages per logged query: rows 0.945, columns 0.723 wrong 0
+[   318 s]    g2_gull_f: 50 methods, 161 s
+[   319 s]     packed leaves: order R, groups of 64 boxes, 333 pages, 243.5 bits per box, 10.328 leaf pages per logged query
+[   320 s]     packed leaves: order R, groups of 134 boxes, 333 pages, 243.5 bits per box, 9.867 leaf pages per logged query
+[   320 s]     packed leaves: order B, groups of 64 boxes, 337 pages, 246.4 bits per box, 9.195 leaf pages per logged query
+[   321 s]     packed leaves: order B, groups of 132 boxes, 336 pages, 245.7 bits per box, 9.203 leaf pages per logged query
+[   321 s] gull_f_g1   R:packed:64            bits 246.41 bytes 31.311 disk 30.801 ans 482.39 open 0 floats 9.398 order 0.33 code 2.624  wrong 0
+[   321 s]    g1a_gull_f: 1 methods, 3 s
+[   321 s]     price at 31 bits in the Hilbert order: 7.048e-05
+[   337 s]     tuned P7.04792e-05auto31: rule 0 sm 0.002 eps 0.4 prior 0.001, held-out pages 5.330 (start 7.765), 37 choices tried
+[   338 s] gull_f_g1   P:auto:31:b            bits 31.35 bytes 4.636 disk 26.048 ans 482.39 open 13.412 floats 5.45 rows 5.077 req 4.34 cols 5.083 req 4.235 order 0.09 code 15.291 rows; pages per logged query: rows 4.863, columns 5.180 wrong 0
+[   338 s]     price at 62 bits in the Hilbert order: 5.633e-06
+[   392 s]     tuned P5.63276e-06auto62: rule 0 sm 0.002 eps 0.4 prior 1e-05, held-out pages 0.908 (start 1.444), 46 choices tried
+[   394 s] gull_f_g1   P:auto:62:b            bits 62.61 bytes 8.543 disk 25.774 ans 482.39 open 1.485 floats 0.843 rows 0.788 req 0.72 cols 0.795 req 0.708 order 0.22 code 54.988 rows; pages per logged query: rows 0.777, columns 0.797 wrong 0
+[   395 s]     price at 92 bits in the Hilbert order: 6.518e-07
+[   435 s]     tuned P6.51775e-07auto92: rule 0 sm 0.05 eps 0.4 prior 0.0001, held-out pages 0.219 (start 0.309), 37 choices tried
+[   436 s] gull_f_g1   P:auto:92:b            bits 92.81 bytes 12.319 disk 25.591 ans 482.39 open 0.382 floats 0.223 rows 0.215 req 0.203 cols 0.212 req 0.187 order 0.32 code 40.055 rows; pages per logged query: rows 0.219, columns 0.223 wrong 0
+[   437 s]     price at 123 bits in the Hilbert order: 7.633e-08
+[   487 s]     tuned P7.63296e-08auto123: rule 1 sm 0.05 eps 0.4 prior 0.0001, held-out pages 0.055 (start 0.086), 43 choices tried
+[   489 s] gull_f_g1   P:auto:123:b           bits 123.92 bytes 16.208 disk 25.409 ans 482.39 open 0.105 floats 0.077 rows 0.077 req 0.07 cols 0.067 req 0.053 order 0.31 code 50.08 rows; pages per logged query: rows 0.051, columns 0.051 wrong 0
+[   489 s]     price at 185 bits in the Hilbert order: 1e-12
+[   521 s]     tuned P1e-12auto185: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 0.000 (start 0.000), 24 choices tried
+[   522 s] gull_f_g1   P:auto:185:b           bits 170.67 bytes 22.052 disk 26.505 ans 482.39 open 0.002 floats 0.002 rows 0.002 req 0.002 cols 0.002 req 0.002 order 0.21 code 31.555 rows; pages per logged query: rows 0.000, columns 0.000 wrong 0
+[   538 s]     tuned Bcol296: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 1.806 (start 1.841), 24 choices tried
+[   540 s] gull_f_g1   B:col2:123:b           bits 123.18 bytes 16.113 disk 30.801 ans 482.39 open 1.043 floats 0.628 rows 0.575 req 0.403 cols 0.428 req 0.355 order 0.33 code 16.512 cols; pages per logged query: rows 0.621, columns 0.473 wrong 0
+[   540 s] gull_f_g1   B:col2:185:b           bits 184.5 bytes 23.778 disk 30.801 ans 482.39 open 0.153 floats 0.112 rows 0.102 req 0.058 cols 0.053 req 0.04 order 0.33 code 0.288 cols; pages per logged query: rows 0.129, columns 0.082 wrong 0
+[   552 s]     tuned Bcol248: rule 0 sm 0.02 eps 0.2 prior 0.05, held-out pages 7.159 (start 6.920), 24 choices tried
+[   553 s] gull_f_g1   B:col2:31:b            bits 31.14 bytes 4.608 disk 30.801 ans 482.39 open 197.48 floats 9.6 rows 7.073 req 2.018 cols 5.793 req 4.117 order 0.33 code 12.968 cols; pages per logged query: rows 7.086, columns 5.824 wrong 0
+[   554 s] gull_f_g1   B:col2:62:b            bits 62.1 bytes 8.478 disk 30.801 ans 482.39 open 36.622 floats 4.772 rows 3.78 req 1.542 cols 2.575 req 1.917 order 0.33 code 0.582 cols; pages per logged query: rows 3.875, columns 2.660 wrong 0
+[   554 s] gull_f_g1   B:col2:92:b            bits 91.54 bytes 12.157 disk 30.801 ans 482.39 open 5.938 floats 2.002 rows 1.698 req 0.97 cols 1.137 req 0.853 order 0.33 code 0.268 cols; pages per logged query: rows 1.773, columns 1.242 wrong 0
+[   554 s] gull_f_g1   B:eqv:123:b            bits 123.66 bytes 16.197 disk 30.801 ans 482.39 open 2.063 floats 1 rows 0.887 req 0.628 cols 0.675 req 0.563 order 0.33 code 0.017 cols; pages per logged query: rows 0.965, columns 0.730 wrong 0
+[   554 s] gull_f_g1   B:eqv:185:b            bits 185.14 bytes 23.881 disk 30.801 ans 482.39 open 0.173 floats 0.133 rows 0.123 req 0.08 cols 0.082 req 0.068 order 0.33 code 0.032 cols; pages per logged query: rows 0.145, columns 0.113 wrong 0
+[   554 s] gull_f_g1   B:eqv:31:b             bits 31.17 bytes 4.635 disk 30.801 ans 482.39 open 331.35 floats 12.073 rows 8.682 req 2.102 cols 7.837 req 5.578 order 0.33 code 0.026 cols; pages per logged query: rows 8.691, columns 7.910 wrong 0
+[   555 s] gull_f_g1   B:eqv:62:b             bits 62.33 bytes 8.531 disk 30.801 ans 482.39 open 74.135 floats 7.127 rows 5.607 req 2.15 cols 4.393 req 3.35 order 0.33 code 0.018 cols; pages per logged query: rows 5.836, columns 4.445 wrong 0
+[   555 s] gull_f_g1   B:eqv:92:b             bits 92.49 bytes 12.301 disk 30.801 ans 482.39 open 10.722 floats 3.047 rows 2.592 req 1.457 cols 1.83 req 1.43 order 0.33 code 0.035 cols; pages per logged query: rows 2.469, columns 1.832 wrong 0
+[   555 s] gull_f_g1   B:rot2:123:b           bits 123.65 bytes 16.172 disk 30.801 ans 482.39 open 1.247 floats 0.697 rows 0.62 req 0.44 cols 0.445 req 0.353 order 0.33 code 0.496 cols; pages per logged query: rows 0.680, columns 0.480 wrong 0
+[   556 s] gull_f_g1   B:rot2:185:b           bits 185.57 bytes 23.912 disk 30.801 ans 482.39 open 0.152 floats 0.11 rows 0.1 req 0.057 cols 0.052 req 0.038 order 0.33 code 0.468 cols; pages per logged query: rows 0.121, columns 0.066 wrong 0
+[   556 s] gull_f_g1   B:rot2:31:b            bits 29.83 bytes 4.444 disk 30.801 ans 482.39 open 217.08 floats 9.588 rows 7.058 req 2.002 cols 5.782 req 4.097 order 0.33 code 0.401 cols; pages per logged query: rows 7.066, columns 5.781 wrong 0
+[   557 s] gull_f_g1   B:rot2:62:b            bits 62.13 bytes 8.481 disk 30.801 ans 482.39 open 37.648 floats 4.812 rows 3.77 req 1.453 cols 2.528 req 1.855 order 0.33 code 0.34 cols; pages per logged query: rows 4.039, columns 2.691 wrong 0
+[   557 s] gull_f_g1   B:rot2:92:b            bits 91.58 bytes 12.163 disk 30.801 ans 482.39 open 5.335 floats 1.887 rows 1.627 req 0.953 cols 1.088 req 0.812 order 0.33 code 0.237 cols; pages per logged query: rows 1.793, columns 1.250 wrong 0
+[   568 s]     tuned Hcol296: rule 1 sm 0.02 eps 0.2 prior 0.1, held-out pages 1.021 (start 1.068), 24 choices tried
+[   569 s] gull_f_g1   H:col2:123:b           bits 123.19 bytes 16.114 disk 25.957 ans 482.39 open 0.392 floats 0.282 rows 0.273 req 0.225 cols 0.215 req 0.178 order 0.1 code 11.582 cols; pages per logged query: rows 0.281, columns 0.234 wrong 0
+[   570 s] gull_f_g1   H:col2:185:b           bits 183.41 bytes 23.642 disk 25.957 ans 482.39 open 0.013 floats 0.013 rows 0.013 req 0.013 cols 0.013 req 0.013 order 0.1 code 0.283 rows; pages per logged query: rows 0.012, columns 0.012 wrong 0
+[   580 s]     tuned Hcol248: rule 2 sm 0.02 eps 0.2 prior 0.02, held-out pages 10.203 (start 11.009), 24 choices tried
+[   580 s] gull_f_g1   H:col2:31:b            bits 31.12 bytes 4.605 disk 25.957 ans 482.39 open 116.54 floats 21.665 rows 17.115 req 7.783 cols 13.398 req 8.697 order 0.1 code 10.488 cols; pages per logged query: rows 16.758, columns 13.480 wrong 0
+[   581 s] gull_f_g1   H:col2:62:b            bits 62.24 bytes 8.496 disk 25.957 ans 482.39 open 14.038 floats 5.072 rows 4.55 req 3.22 cols 3.58 req 2.777 order 0.1 code 0.208 cols; pages per logged query: rows 4.434, columns 3.500 wrong 0
+[   582 s] gull_f_g1   H:col2:92:b            bits 92.06 bytes 12.223 disk 25.957 ans 482.39 open 2.072 floats 1.365 rows 1.288 req 1.098 cols 1.105 req 0.927 order 0.1 code 0.624 cols; pages per logged query: rows 1.262, columns 1.008 wrong 0
+[   582 s] gull_f_g1   H:eqv:123:b            bits 123.66 bytes 16.197 disk 25.957 ans 482.39 open 5.868 floats 4.07 rows 3.755 req 2.875 cols 2.887 req 2.072 order 0.1 code 0.062 cols; pages per logged query: rows 3.660, columns 2.816 wrong 0
+[   582 s] gull_f_g1   H:eqv:185:b            bits 174.28 bytes 22.524 disk 25.957 ans 482.39 open 0.295 floats 0.247 rows 0.242 req 0.215 cols 0.197 req 0.17 order 0.1 code 0.035 cols; pages per logged query: rows 0.203, columns 0.188 wrong 0
+[   582 s] gull_f_g1   H:eqv:31:b             bits 31.17 bytes 4.635 disk 25.957 ans 482.39 open 929.48 floats 46.078 rows 31.457 req 7.467 cols 24.148 req 13.592 order 0.1 code 0.002 cols; pages per logged query: rows 29.730, columns 24.438 wrong 0
+[   583 s] gull_f_g1   H:eqv:62:b             bits 62.33 bytes 8.531 disk 25.957 ans 482.39 open 175.12 floats 28.343 rows 21.33 req 7.495 cols 14.395 req 8.402 order 0.1 code 0.038 cols; pages per logged query: rows 21.090, columns 14.789 wrong 0
+[   583 s] gull_f_g1   H:eqv:92:b             bits 92.49 bytes 12.301 disk 25.957 ans 482.39 open 32.242 floats 13.19 rows 11.202 req 6.035 cols 7.615 req 4.895 order 0.1 code 0.044 cols; pages per logged query: rows 10.512, columns 7.645 wrong 0
+[   583 s] gull_f_g1   H:rot2:123:b           bits 123.48 bytes 16.15 disk 25.957 ans 482.39 open 0.43 floats 0.268 rows 0.255 req 0.21 cols 0.2 req 0.172 order 0.1 code 0.448 cols; pages per logged query: rows 0.301, columns 0.238 wrong 0
+[   584 s] gull_f_g1   H:rot2:185:b           bits 183.41 bytes 23.642 disk 25.957 ans 482.39 open 0.013 floats 0.013 rows 0.013 req 0.013 cols 0.013 req 0.013 order 0.1 code 0.246 rows; pages per logged query: rows 0.012, columns 0.012 wrong 0
+[   584 s] gull_f_g1   H:rot2:31:b            bits 31.13 bytes 4.607 disk 25.957 ans 482.39 open 110.14 floats 23.595 rows 18.345 req 7.842 cols 14.008 req 8.71 order 0.1 code 0.143 cols; pages per logged query: rows 18.254, columns 14.270 wrong 0
+[   584 s] gull_f_g1   H:rot2:62:b            bits 61.37 bytes 8.387 disk 25.957 ans 482.39 open 17.823 floats 6.747 rows 5.978 req 4.185 cols 4.68 req 3.498 order 0.1 code 0.261 cols; pages per logged query: rows 5.746, columns 4.539 wrong 0
+[   585 s] gull_f_g1   H:rot2:92:b            bits 91.7 bytes 12.177 disk 25.957 ans 482.39 open 2.055 floats 1.353 rows 1.282 req 1.09 cols 1.08 req 0.907 order 0.1 code 0.247 cols; pages per logged query: rows 1.277, columns 1.027 wrong 0
+[   599 s]     tuned Rcol296: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 1.563 (start 1.559), 24 choices tried
+[   600 s] gull_f_g1   R:col2:123:b           bits 122.86 bytes 16.073 disk 30.344 ans 482.39 open 0.995 floats 0.57 rows 0.52 req 0.345 cols 0.385 req 0.332 order 0.17 code 14.837 cols; pages per logged query: rows 0.590, columns 0.387 wrong 0
+[   601 s] gull_f_g1   R:col2:185:b           bits 185.98 bytes 23.963 disk 30.344 ans 482.39 open 0.122 floats 0.093 rows 0.078 req 0.05 cols 0.042 req 0.033 order 0.17 code 0.395 cols; pages per logged query: rows 0.102, columns 0.059 wrong 0
+[   610 s]     tuned Rcol248: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 7.024 (start 6.722), 24 choices tried
+[   611 s] gull_f_g1   R:col2:31:b            bits 31.14 bytes 4.608 disk 30.344 ans 482.39 open 132.49 floats 9.558 rows 7.403 req 2.707 cols 5.833 req 4.362 order 0.17 code 9.672 cols; pages per logged query: rows 7.652, columns 6.328 wrong 0
+[   611 s] gull_f_g1   R:col2:62:b            bits 61.89 bytes 8.451 disk 30.344 ans 482.39 open 23.432 floats 4.453 rows 3.703 req 1.895 cols 2.733 req 2.055 order 0.17 code 0.442 cols; pages per logged query: rows 3.887, columns 3.090 wrong 0
+[   612 s] gull_f_g1   R:col2:92:b            bits 91.08 bytes 12.1 disk 30.344 ans 482.39 open 4.618 floats 1.618 rows 1.407 req 0.883 cols 1.052 req 0.843 order 0.17 code 0.41 cols; pages per logged query: rows 1.551, columns 1.191 wrong 0
+[   612 s] gull_f_g1   R:eqv:123:b            bits 123.66 bytes 16.197 disk 30.344 ans 482.39 open 2.258 floats 1.302 rows 1.167 req 0.82 cols 0.86 req 0.7 order 0.17 code 0.025 cols; pages per logged query: rows 1.078, columns 0.812 wrong 0
+[   612 s] gull_f_g1   R:eqv:185:b            bits 184.85 bytes 23.845 disk 30.344 ans 482.39 open 0.173 floats 0.13 rows 0.112 req 0.075 cols 0.072 req 0.053 order 0.17 code 0.032 cols; pages per logged query: rows 0.156, columns 0.082 wrong 0
+[   612 s] gull_f_g1   R:eqv:31:b             bits 31.17 bytes 4.635 disk 30.344 ans 482.39 open 322.64 floats 13.645 rows 9.975 req 2.537 cols 7.702 req 5.722 order 0.17 code 0.027 cols; pages per logged query: rows 9.723, columns 8.238 wrong 0
+[   612 s] gull_f_g1   R:eqv:62:b             bits 62.33 bytes 8.531 disk 30.344 ans 482.39 open 62.158 floats 8.897 rows 7.075 req 2.618 cols 4.693 req 3.488 order 0.17 code 0.028 cols; pages per logged query: rows 7.109, columns 5.168 wrong 0
+[   612 s] gull_f_g1   R:eqv:92:b             bits 92.49 bytes 12.301 disk 30.344 ans 482.39 open 10.597 floats 4.14 rows 3.552 req 2.063 cols 2.478 req 1.887 order 0.17 code 0.025 cols; pages per logged query: rows 3.562, columns 2.613 wrong 0
+[   613 s] gull_f_g1   R:rot2:123:b           bits 123.65 bytes 16.172 disk 30.344 ans 482.39 open 1.17 floats 0.618 rows 0.568 req 0.362 cols 0.395 req 0.33 order 0.17 code 0.372 cols; pages per logged query: rows 0.641, columns 0.410 wrong 0
+[   613 s] gull_f_g1   R:rot2:185:b           bits 185.06 bytes 23.848 disk 30.344 ans 482.39 open 0.152 floats 0.112 rows 0.095 req 0.062 cols 0.05 req 0.037 order 0.17 code 0.331 cols; pages per logged query: rows 0.137, columns 0.062 wrong 0
+[   613 s] gull_f_g1   R:rot2:31:b            bits 31.05 bytes 4.597 disk 30.344 ans 482.39 open 139.37 floats 9.383 rows 7.278 req 2.712 cols 5.783 req 4.318 order 0.17 code 0.145 cols; pages per logged query: rows 7.621, columns 6.277 wrong 0
+[   614 s] gull_f_g1   R:rot2:62:b            bits 61.79 bytes 8.438 disk 30.344 ans 482.39 open 23.587 floats 4.087 rows 3.367 req 1.655 cols 2.47 req 1.848 order 0.17 code 0.345 cols; pages per logged query: rows 3.664, columns 2.832 wrong 0
+[   614 s] gull_f_g1   R:rot2:92:b            bits 92.48 bytes 12.276 disk 30.344 ans 482.39 open 4.438 floats 1.593 rows 1.388 req 0.865 cols 1.04 req 0.817 order 0.17 code 0.362 cols; pages per logged query: rows 1.641, columns 1.199 wrong 0
+[   614 s]    g1_gull_f: 50 methods, 293 s
+[   614 s] wrong answers per set, all methods and queries: {'gull_f': 0}
+[   614 s] stages: [['codes:gull_f', 81, 83], ['growthall:gull_f', 531, 614]]
+[   614 s] stopped by the limit: [] failed: []
+[   614 s] done
+end 06:30:50Z
+
+real	10m13.420s
+user	6m39.904s
+sys	0m0.736s

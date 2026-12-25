@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use Kutu, please cite the software. A manuscript that describes the method is in preparation."
-title: "Kutu: finds all boxes that meet a query box, with few bits per box"
+title: "Kutu: exact index for millions of boxes that keeps a few bits per bound and spends them where past queries cut"
 type: software
 version: "0.1.0"
 license: MIT

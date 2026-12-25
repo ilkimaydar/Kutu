@@ -1,6 +1,6 @@
 # The experiments behind Kutu: programs, data sources, results
 
-Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
+Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
 
 This archive holds everything behind the numbers of our experiments: the C++ index, all rival methods, the programs that load the public data, the runs, the raw result of every run, and one notebook that checks the main numbers.
 
@@ -10,7 +10,7 @@ The notebook `Kutu_Benchmarks.ipynb` at the top of the repository repeats the ma
 ## Folders
 | folder | content |
 |---|---|
-| `code/` | `boxbits.hpp` the index (one header, C++17); `bbcli.cpp` command line tool with all rules, orders, page forms, caches, cold runs; `bbtest.cpp` tests against brute force; `kit/` the published methods (Qd-tree, CR-tree, zone maps, byte scan) from a second program of this project, which was written without use of the first one, see the head of every file for its deviations from the manuscript it follows; `loaders.py`, `prep*.py` data and queries; `runs.py`, `run_s2.py` the runs; `eval_short.py` tables, intervals, verdicts (fixed before the results were read); `rules_short.py`, `keys_short.py`, `extra_short.py` further tables and the number keys of the manuscript; `goS.sh`, `goS2.sh` one command per run; `PLAN_SHORT.md` hypotheses and limits, fixed before the runs |
+| `code/` | `boxbits.hpp` the index (one header, C++17); `bbcli.cpp` command line tool with all rules, orders, page forms, caches, cold runs; `bbtest.cpp` tests against brute force; `kit/` the published methods (Qd-tree, CR-tree, zone maps, byte scan) written after their papers in a separate session of the same AI system, without use of the index, see the head of every file for its deviations from the manuscript it follows; `loaders.py`, `prep*.py` data and queries; `runs.py`, `run_s2.py` the runs; `eval_short.py` tables, intervals, verdicts (fixed before the results were read); `rules_short.py`, `keys_short.py`, `extra_short.py` further tables and the number keys of the manuscript; `goS.sh`, `goS2.sh` one command per run; `PLAN_SHORT.md` hypotheses and limits, fixed before the runs |
 | `results/` | one folder per run with `result.json` (all rows) and `per_query.npz` (pages per query and method); `csv/` the numbers of the tables and figures, `csv/keys.json` every number of the text with its source; `RUNS.md` commands, minutes, and what each run holds |
 | `theory/` | programs that test every statement of our experiments on small instances, with their logs |
 | `earlier_version/` | the first version of the index (blocks of an R-tree, whole boxes in a page), which gave the times for 100 million boxes |

@@ -26,13 +26,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FLAGS = ["-O3", "-march=native", "-std=c++17", "-fopenmp", "-pthread", "-w"]
 KIT = ("registry", "trees", "zonemap", "scan", "grid2l", "hint")
 RELATIONS = {"intersects": 0, "inside": 1, "contains": 2, "equals": 3}
-RULES = {"ours": ("P", "auto"), "ours, blocks along a curve": ("H", "auto"), "equal bits": ("H", "eqv"), "one weight per dimension": ("H", "col2"), "weights as published": ("H", "rot2")}
-METHODS = {"ours": "P:auto:{S}:b", "ours, blocks along a curve": "H:auto:{S}:b", "equal bits": "H:eqv:{S}:b", "weights as published": "H:rot2:{S}:b", "one weight per dimension": "H:col2:{S}:b", "packed R-tree": "R:packed:64:{C}", "block index": "Z:zone:{M}",
+RULES = {"bits by cuts": ("P", "auto"), "bits by cuts, blocks along a curve": ("H", "auto"), "equal bits": ("H", "eqv"), "one weight per dimension": ("H", "col2"), "weights as published": ("H", "rot2")}
+ALIAS = {"ours": "bits by cuts", "ours, blocks along a curve": "bits by cuts, blocks along a curve"}      # names of earlier versions
+METHODS = {"bits by cuts": "P:auto:{S}:b", "bits by cuts, blocks along a curve": "H:auto:{S}:b", "equal bits": "H:eqv:{S}:b", "weights as published": "H:rot2:{S}:b", "one weight per dimension": "H:col2:{S}:b", "packed R-tree": "R:packed:64:{C}", "block index": "Z:zone:{M}",
            "query-driven blocks": "K:qdtree:{M}", "CR-tree": "K:crtree:{M}", "zone maps": "K:zonemap:{M}", "one byte per side": "K:colscan8:{B}"}
-"""ours: bits by the cuts of the logged queries, on blocks of boxes that the same queries ask for together; along a curve: the same bits on blocks along a Hilbert curve, which do not follow
+"""bits by cuts: the rule of this package. A side gets bits by the ends of the logged queries that fall into its range, on blocks of boxes that the same queries ask for together; along a curve: the same bits on blocks along a Hilbert curve, which do not follow
 the places of the log. The next three share the bits in another way on the same kind of index: equally, by the published rule of Rotem, Stockinger and Wu
 (2006), by the best weight per dimension. The others keep no bits of the bounds and use the same memory for a directory and a page cache that the log has filled, or are published
-methods with their own code: query-driven blocks (Qd-tree, 2020), CR-tree (2001), zone maps, a scan of one byte per side."""
+methods in programs of our own (folder engine/kit, written after the papers): query-driven blocks (Qd-tree, 2020), CR-tree (2001), zone maps, a scan of one byte per side."""
 
 
 def _built(name: str, sources: Sequence[str], make) -> str:
@@ -64,6 +65,7 @@ def library() -> ctypes.CDLL:
     """the index as a shared library"""
     global _LIB
     if _LIB is None:
+        os.environ.setdefault("OMP_WAIT_POLICY", "passive")               # threads that wait do not keep the processors busy
         p = _built("libkutu.so", ("api.cpp", "bbcli.cpp", "boxbits.hpp"), lambda cxx, src, out, d: [[cxx, *FLAGS, "-shared", "-fPIC", "-o", out, os.path.join(src, "api.cpp")]])
         L = ctypes.CDLL(p)
         L.kutu_error.restype = ctypes.c_char_p
@@ -116,15 +118,22 @@ def _toward(x: float, up: bool) -> np.float32:
 
 
 def _queries(Q: Sequence[Mapping], relation: str, d: int, names: Sequence[str]):
+    if relation not in RELATIONS:
+        raise ValueError(f"unknown relation {relation!r}; choose one of: {', '.join(RELATIONS)}")
     pred, has = np.full(len(Q), RELATIONS[relation], np.uint8), np.zeros((len(Q), d), np.uint8)
     a, b = np.zeros((len(Q), d), np.float32), np.zeros((len(Q), d), np.float32)
     at = {n: j for j, n in enumerate(names)}
     outward = relation == "contains"                                     # low side <= a and high side >= b: a may go down, b up; otherwise the other way round
     for i, q in enumerate(Q):
-        for k, (lo, hi) in q.items():
-            j = at[k] if k in at else int(k)
+        if not isinstance(q, Mapping):
+            raise TypeError(f"query {i} is no dictionary; a query looks like {{'x': (0.30, 0.32), 'time': (0.5, None)}}")
+        for k, ends in q.items():
+            j = at[k] if k in at else k if isinstance(k, (int, np.integer)) else -1
             if not 0 <= j < d:
-                raise ValueError(f"no dimension {k!r}")
+                raise ValueError(f"query {i}: no dimension {k!r}; there are {', '.join(map(repr, names)) or f'the numbers 0 to {d - 1}'}")
+            if not isinstance(ends, (tuple, list, np.ndarray)) or len(ends) != 2 or any(x is not None and x != x for x in ends):
+                raise ValueError(f"query {i}, dimension {k!r}: give a pair (low, high), None for an open end")
+            lo, hi = ends
             if lo is not None and hi is not None and hi < lo:
                 raise ValueError(f"query {i}, dimension {k!r}: the upper end lies below the lower one")
             if relation == "equals" and any(x is not None and float(np.float32(x)) != float(x) for x in (lo, hi)):
@@ -149,17 +158,18 @@ class Answers:
 class Index:
     """Index(low, high, log, bits=32): low and high hold one row per box; log is a list of queries that were asked before; bits is the memory for all bounds of a box together.
 
-    Without a log every side gets the same number of bits. names: names of the dimensions, usable in queries in place of their numbers. rule: "ours", "ours, blocks along a curve" or one of the rivals on the
-    same index: "equal bits", "one weight per dimension", "weights as published"."""
+    Without a log every side gets the same number of bits. names: names of the dimensions, usable in queries in place of their numbers. rule: "bits by cuts", "bits by cuts, blocks along a curve" or one of the
+    rivals on the same index: "equal bits", "one weight per dimension", "weights as published"."""
 
-    def __init__(self, low, high, log: Sequence[Mapping] = (), *, bits: float = 32, relation: str = "intersects", names: Sequence[str] = (), rule: str = "ours", rounded: bool = False):
+    def __init__(self, low, high, log: Sequence[Mapping] = (), *, bits: float = 32, relation: str = "intersects", names: Sequence[str] = (), rule: str = "bits by cuts", rounded: bool = False):
         rows = _boxes(low, high, rounded)
         self.n, self.d = len(rows), rows.shape[1] // 2
         self.names = list(names)
         if self.names and len(self.names) != self.d:
             raise ValueError("one name per dimension, please")
+        rule = ALIAS.get(rule, rule)
         if rule not in RULES:
-            raise ValueError(f"rule must be one of {', '.join(RULES)}")
+            raise ValueError(f"unknown rule {rule!r}; choose one of: {', '.join(map(repr, RULES))}")
         if not bits > 0:
             raise ValueError("bits must be positive")
         q, L = _queries(list(log), relation, self.d, self.names), library()
@@ -207,9 +217,9 @@ def compare(low, high, log, later, *, bits: float = 32, methods: Sequence[str] =
     """The comparison of the manuscript on your own boxes: every method learns from the log and answers the later queries. One row per method: pages of 4,096 bytes read per query, memory in
     bytes per box, and the number of wrong answers against a loop over all boxes (always 0). Every rival gets the memory that our index uses."""
     rows = _boxes(low, high, rounded)
-    d, wanted = rows.shape[1] // 2, list(methods or METHODS)
+    d, wanted = rows.shape[1] // 2, [ALIAS.get(m, m) for m in methods or METHODS]
     if set(wanted) - set(METHODS):
-        raise ValueError(f"methods must be among {', '.join(METHODS)}")
+        raise ValueError(f"unknown methods {sorted(set(wanted) - set(METHODS))}; choose among: {', '.join(map(repr, METHODS))}")
     if not len(log) or not len(later):
         raise ValueError("a log and later queries are needed")
     exe = tool()
@@ -226,17 +236,17 @@ def compare(low, high, log, later, *, bits: float = 32, methods: Sequence[str] =
                 z.tofile(f)
 
         def run(codes):
-            env = dict(os.environ, **({"OMP_NUM_THREADS": str(threads)} if threads else {}))
+            env = {"OMP_WAIT_POLICY": "passive", **os.environ, **({"OMP_NUM_THREADS": str(threads)} if threads else {})}
             r = subprocess.run([exe, f"{t}/x.box", f"{t}/x.tr", f"{t}/x.te", ",".join(codes), "reps=0", "prof=1", "brute=1", "maxtrain=2048", f"dir={t}"], capture_output=True, text=True, env=env)
             if r.returncode:
                 raise RuntimeError(r.stderr[-2000:])
             return [json.loads(x) for x in r.stdout.splitlines() if x.startswith("{")]
         S = f"{bits:g}"
-        ours, tree = run([METHODS["ours"].format(S=S), "R:packed:64"])
+        ours, tree = run([METHODS["bits by cuts"].format(S=S), "R:packed:64"])
         M = ours["mem_bytes_per_box"]
         fill = {"S": S, "M": f"{M:.3f}", "C": f"{max(.01, M - tree['dir_bytes_per_box']):.3f}", "B": f"{2 * d + M:.3f}"}
-        got = dict(zip(wanted, [ours if m == "ours" else None for m in wanted]))
-        for part in ([m for m in wanted if m != "ours" and METHODS[m][0] != "K"], *[[m] for m in wanted if METHODS[m][0] == "K"]):
+        got = dict(zip(wanted, [ours if m == "bits by cuts" else None for m in wanted]))
+        for part in ([m for m in wanted if m != "bits by cuts" and METHODS[m][0] != "K"], *[[m] for m in wanted if METHODS[m][0] == "K"]):
             if part:
                 got.update(zip(part, run([METHODS[m].format(**fill) for m in part])))
     out = []

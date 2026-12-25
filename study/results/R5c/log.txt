@@ -1,0 +1,71 @@
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) Processor @ 2.10GHz
+L2 cache:                                4 MiB (2 instances)
+L3 cache:                                260 MiB (1 instance)
+Mem:               7           2           1           0           4           5
+tmpfs           7.9G  933M  7.0G  12% folder in memory
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2281654aaa20d2a33241158f081c03f1ca961164ad48e305e2c5d73b44c5cb74  boxbits.hpp
+bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696  bbcli.cpp
+0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+7d0900ccca482c815438cbfe5c08991a43d4a6a9fa5edff16a59313aa8106ab9  kit/columnar.hpp
+ce9bc3d22f28e576e23657d8531bbfe78abf5c7a76f0428d747e3694da0317ef  kit/core.hpp
+15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60cc189  kit/grid2l.cpp
+09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b  kit/hint.cpp
+32a68e76c0ec049b06e65d30cb54f1b44a1bec409f875d1ab596e0c44e7a70b6  kit/kernels.hpp
+21423aff8fd65c04bf677a2226f8297eb971e4a46349eded3e120711416b0b35  kit/packers.hpp
+534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4  kit/pagedtree.hpp
+aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3  kit/pagestore.hpp
+fce124047c4eecaeb53f34b3bca06b2a8f806f3b37a0f6fff7853f1d6a8a983b  kit/registry.cpp
+9ad331058235c5af44f704bc2ed69d6ebf785d168a01ab15d2af5dea23243894  kit/scan.cpp
+1ac086178880c9d47cd10a57a484ff56469e0c895f9bb2207dbd6870e4650161  kit/trees.cpp
+73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52  kit/zonemap.cpp
+fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+879dfbd421f029de66d63cf485489c4c896004e4b2d74a4ff8b5c6d5217ec6b9  box_probe2.py
+9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc  prep.py
+0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3  prep_gulls.py
+383bf998aedc46ddb487f804b39faec0430cd4212cc6c277b3412d2cac3ea29d  runr.py
+fc1eb4be0dca5191a269e957c8de87c9c28d6748a472802bca5548156d1df16b  runs.py
+a8a77767bfdecfa1757a84e45f8396df40e75bdf97818791f08eed8d8039dff4  tobin.py
+adfc2dafc9ec08881f4b358000bdc38e9b19a465d3d5bd8bb21c610fb3fe133e  PLAN_R5c.md
+ea0ddbe4dc1159801dfc35409d9dc75926aff4ecfc011e0f35d80f6aeeb56d28  goR.sh
+1e2b9c08a7f4b5172d4462b26e3ecdc053f9ff45faaed6be5582f7eaec36357c  goS.sh
+3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+b643f024e4ba9819dc5cca4041989d0383378d7fc0674a99119bb0ed4d2e41c4  old/datasets.py
+53737dd71a8692c2b94f11419e97e6963e23f3e35ce135c57325b7216f6fd065  old/hdsam_base.py
+59f7e1697a8253c0c3346c86874354ce6189c0bede3582cabfe23b73057b949e  old/workloads.py
+start 06:36:54Z
+== prep gulls 06:36:55Z
+gulls.gpkg 24133632 bytes, sha256 b80fdde29becb33f75db5def654e017adc5435fd86788cad11112ebc3ef7ce90
+boxes (89631, 6) sha256 f58b65babc08f605cd9059b1d25b4b3eade88740a29c36ad4d137768a5aadb12
+draw f seeds 151 152 train 873948d54c3ce929 test 523c225ccd07b8e8
+draw g seeds 161 162 train 3f12d2b5d8a2b8f6 test 3acea023d0c904cb
+draw h seeds 171 172 train 9dc30e69e2905ac5 test 09ccbfecad4fdcaf
+compiled without the published indexes, for this local run
+== count 06:36:57Z
+[     3 s] == full:gull_f 1377 s left
+[     3 s] gull_f same boxes and queries as before: {'boxes': True, 'queries': True, 'n': True}
+[     6 s]     packed leaves: order R, groups of 64 boxes, 647 pages, 236.5 bits per box, 16.191 leaf pages per logged query
+[     8 s]     packed leaves: order R, groups of 138 boxes, 649 pages, 237.3 bits per box, 16.039 leaf pages per logged query
+[    10 s]     packed leaves: order B, groups of 64 boxes, 652 pages, 238.4 bits per box, 14.551 leaf pages per logged query
+[    12 s]     packed leaves: order B, groups of 137 boxes, 652 pages, 238.4 bits per box, 14.711 leaf pages per logged query
+[    12 s] gull_f      R:packed:64                    bytes 30.236 disk 29.795 pages 14.588 near 0.998 fetch 17.638 s 7.542  wrong 0
+[    12 s]    a_gull_f: 1 methods, 9 s
+[    14 s]     packed leaves: order B, groups of 64 boxes, 652 pages, 238.4 bits per box, 0.000 leaf pages per logged query
+[    14 s] gull_f      R:packed:64:21.131             bytes 21.553 disk 29.795 pages 2.418 near 0.647 before 2.418 near 0.647 fetch 2.788 s 1.597 cache places 462; used after the log 462; after the test 462; pages of the file 652 wrong 0
+[    14 s] gull_f      R:packed:64:22.581             bytes 23.015 disk 29.795 pages 1.847 near 0.543 before 1.847 near 0.543 fetch 2.202 cache places 494; used after the log 494; after the test 494; pages of the file 652 wrong 0
+[    14 s] gull_f      R:packed:64:29.956             bytes 30.236 disk 29.795 before 0.043 near 0.033 cache places 652; used after the log 626; after the test 652; pages of the file 652 wrong 0
+[    14 s]    ff_gull_f: 3 methods, 2 s
+[    31 s] gull_f      Z:zone:21.571                  bytes 21.55 disk 29.795 pages 2.812 near 0.672 before 2.812 near 0.672 s 16.41 rows:64:B; cache places 437; used after the log 437; after the test 437; pages of the file 652 wrong 0
+[    31 s] gull_f      Z:zone:23.021                  bytes 23.014 disk 29.795 pages 2.138 near 0.592 before 2.138 near 0.592 rows:128:B; cache places 486; used after the log 486; after the test 486; pages of the file 652 wrong 0
+[    31 s] gull_f      Z:zone:30.396                  bytes 30.28 disk 29.476 before 0.028 near 0.022 rows:128:R; cache places 645; used after the log 628; after the test 645; pages of the file 645 wrong 0
+[    31 s]    fz_gull_f: 3 methods, 16 s
+[    31 s] wrong answers: {'gull_f': 0} answer counts that differ from the loader: {} stopped: [] failed: []
+[    31 s] stages: [['full:gull_f', 27, 31]]
+[    31 s] done
+end 06:37:24Z
+
+real	0m29.800s
+user	0m10.172s
+sys	0m0.136s

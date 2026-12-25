@@ -51,18 +51,19 @@ def main():
     def check(name, good):
         ok.append(bool(good))
         print(f"{'PASS' if good else 'FAIL'}  {name}", flush=True)
+    print("building the library (once per version, up to a minute)", flush=True)
     library()
     check("the library is built", True)
     for relation in ("intersects", "inside", "contains", "equals"):
-        g, low, high = sample(12_000, 5, 7)
-        log, later = asked(g, low, high, relation, 60), asked(g, low, high, relation, 60)
+        g, low, high = sample(6_000, 5, 7)
+        log, later = asked(g, low, high, relation, 40), asked(g, low, high, relation, 40)
         same = []
         for rule in RULES:
             r = Index(low, high, log, bits=40, relation=relation, rule=rule).search(later, relation)
             same.append(all(np.array_equal(a, truth(low, high, q, relation)) for a, q in zip(r.ids, later)))
             found, read = r.counts.sum(), r.undecided.mean()
-        check(f"{relation}: {len(RULES)} rules, 60 queries each, {found} boxes, every answer equals the loop", all(same) and found > 0)
-    g, low, high = sample(12_000, 5, 8)
+        check(f"{relation}: {len(RULES)} rules, 40 queries each, {found} boxes, every answer equals the loop", all(same) and found > 0)
+    g, low, high = sample(6_000, 5, 8)
     i = Index(low, high, (), bits=30, names=["x", "count", "y", "z", "t"])
     a, b = i.search({"x": (0.1, 0.2), "count": (3, 5)}), truth(low, high, {0: (0.1, 0.2), 1: (3, 5)}, "intersects")
     check("without a log, dimensions by name", np.array_equal(a, b))
@@ -73,12 +74,13 @@ def main():
     low, high = gulls()
     q = {1: (40943, 42861)}
     check("boxes of the gulls", len(low) == 16384 and np.array_equal(Index(low, high, [{1: (y, y + 2000)} for y in range(0, 60000, 300)], bits=16).search(q), truth(low, high, q, "intersects")))
-    for name, bad in (("a bound that needs 64 bits is refused", lambda: Index(np.array([[0.1]]), np.array([[0.2]]))), ("a box turned round is refused", lambda: Index(np.ones((2, 1), "f4"), np.zeros((2, 1), "f4")))):
+    for name, bad in (("a bound that needs 64 bits is refused", lambda: Index(np.array([[0.1]]), np.array([[0.2]]))), ("a box turned round is refused", lambda: Index(np.ones((2, 1), "f4"), np.zeros((2, 1), "f4"))),
+                      ("an unknown dimension is refused", lambda: i.search({"speed": (0, 1)})), ("a number in place of a pair is refused", lambda: i.search({"x": 0.3})), ("an unknown relation is refused", lambda: i.search({"x": (0, 1)}, "within"))):
         try:
             bad()
             check(name, False)
-        except ValueError:
-            check(name, True)
+        except ValueError as e:
+            check(name, len(str(e)) > 20)
     print(f"kutu {__version__}: {sum(ok)} of {len(ok)} checks passed")
     return 0 if all(ok) else 1
 

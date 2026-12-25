@@ -18,12 +18,12 @@
    },
    {
     "field": "dims",
-    "head": "Dims.",
+    "head": "Dimensions",
     "format": "d"
    },
    {
     "field": "asked",
-    "head": "Limited",
+    "head": "Ever limited",
     "format": "d"
    },
    {
@@ -33,7 +33,7 @@
    },
    {
     "field": "limited_per_query",
-    "head": "Per query",
+    "head": "Limited per query",
     "format": ".1f"
    },
    {
@@ -43,7 +43,8 @@
   ],
   "where": {
    "place": "article"
-  }
+  },
+  "title": "the data sets and their queries"
  },
  {
   "name": "table main",
@@ -61,46 +62,46 @@
    {
     "field": "equal",
     "head": "Equal",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "code",
     "head": "One weight",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "crtree",
     "head": "CR-tree",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "blocks",
     "head": "Query blocks",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "zonemaps",
     "head": "Zone maps",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "bare",
     "head": "No codes",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "ours",
     "head": "Price",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "hilbert",
     "head": "Curve",
-    "format": "sig3"
+    "format": ",sig3"
    },
    {
     "field": "over_code",
-    "head": "best other code",
+    "head": "Best other code",
     "format": ".2f",
     "interval": [
      "over_code_low",
@@ -109,7 +110,7 @@
    },
    {
     "field": "over_bare",
-    "head": "no codes",
+    "head": "No codes",
     "format": ".2f",
     "interval": [
      "over_bare_low",
@@ -150,7 +151,8 @@
      "over_bare"
     ]
    }
-  ]
+  ],
+  "title": "pages per counting query: our index beside other codes, published indexes and an index without codes"
  },
  {
   "name": "cost",
@@ -170,7 +172,8 @@
     "head": "GBIF, 50 million",
     "format": "sig2"
    }
-  ]
+  ],
+  "title": "building the index: seconds and sizes"
  },
  {
   "name": "bench",
@@ -222,7 +225,8 @@
   ],
   "rules_after": {
    "field": "dims"
-  }
+  },
+  "title": "synthetic settings by the number of limited dimensions: which index reads the fewest pages"
  },
  {
   "name": "S fixed",
@@ -230,7 +234,12 @@
   "columns": [
    {
     "field": "comparison",
-    "head": "Comparison"
+    "head": "Comparison",
+    "merge": true
+   },
+   {
+    "field": "memory",
+    "head": "Mem."
    },
    {
     "field": "criterion",
@@ -276,7 +285,11 @@
     "field": "outcome",
     "head": "Outcome"
    }
-  ]
+  ],
+  "rules_after": {
+   "field": "comparison"
+  },
+  "title": "comparisons with a criterion fixed in advance, and what came"
  },
  {
   "name": "S rules",
@@ -289,44 +302,53 @@
    {
     "field": "gbif_4",
     "head": "GBIF, 1/4",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "gbif_2",
     "head": "GBIF, 1/2",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "ships_4",
     "head": "Ship tracks, 1/4",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "ships_2",
     "head": "Ship tracks, 1/2",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "windows_4",
     "head": "Windows, 1/4",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "windows_2",
     "head": "Windows, 1/2",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "gulls_4",
     "head": "Gulls, 1/4",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    },
    {
     "field": "gulls_2",
     "head": "Gulls, 1/2",
-    "format": "sig3"
+    "format": ",sig3",
+    "best": "min"
    }
-  ]
+  ],
+  "title": "pages per counting query of every rule that divides the bits"
  },
  {
   "name": "S same",
@@ -391,7 +413,8 @@
   ],
   "rules_after": {
    "field": "set"
-  }
+  },
+  "title": "all codes on the same blocks: pages per counting query"
  },
  {
   "name": "S requests",
@@ -467,7 +490,8 @@
   ],
   "rules_after": {
    "field": "set"
-  }
+  },
+  "title": "read requests per counting query when small gaps are read along"
  },
  {
   "name": "S limited",
@@ -518,7 +542,8 @@
      "bare_2_high"
     ]
    }
-  ]
+  ],
+  "title": "GBIF requests by the number of limited dimensions: our pages divided by those of others"
  },
  {
   "name": "S sweeps",
@@ -564,7 +589,8 @@
   ],
   "rules_after": {
    "field": "property"
-  }
+  },
+  "title": "synthetic boxes, one property changed at a time: pages per counting query"
  },
  {
   "name": "milliseconds per counting query from a cold disk, memory about half of the packed size",
