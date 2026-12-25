@@ -53,5 +53,21 @@
   "doi_preprint": "",
   "doi_software": "",
   "space": "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
+ },
+ "tested": {
+  "3.10": [
+   "numpy==2.2.6",
+   "matplotlib==3.10.9",
+   "scipy==1.15.3",
+   "pytest==9.2.0",
+   "hypothesis==6.168.5"
+  ],
+  "3.13": [
+   "numpy==2.5.3",
+   "matplotlib==3.11.2",
+   "scipy==1.18.1",
+   "pytest==9.1.1",
+   "hypothesis==6.170.17"
+  ]
  }
 }

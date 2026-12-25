@@ -14,7 +14,7 @@ Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that d
 
 **Kutu** (Turkish for "box") is an index for millions of boxes with many dimensions, for example trips with a place, a time and a speed range. The exact boxes may lie on a disk; in memory every bound has only a few bits, and past queries decide which bounds get them.
 
-1. **Bits go where queries cut** (`Index`). For every block of 512 boxes the index counts how often the ends of logged queries fall into the range of a side. A side gets one more bit each time this count doubles. Sides that nobody limits get none.
+1. **Bits go where queries cut** (`Index`). For every block of 512 boxes the index counts how often the ends of logged queries fall into the range of a side, and weighs each end by the share of the boxes that pass the other limits of its query. A side gets one more bit each time this count doubles. Sides that nobody limits get none.
 2. **One price for everything.** The same threshold, expected reads saved per bit, decides the order of a block and which boxes share it.
 
 Every answer is exact: if the codes cannot decide a box, its exact bounds are looked at, and these looks are what the index saves.
@@ -120,7 +120,7 @@ python plot_kutu_figures.py        # results_kutu/figures/*.pdf and *.png
 
 ## Where it does not help
 
-* **Queries that return the boxes themselves.** Every box of the answer has to be read then, whatever the codes say, and an R-tree that caches pages is the better choice. The index is for counts and identifiers: maps, statistics, the pruning of blocks.
+* **Queries that return the boxes themselves.** Every box of the answer has to be read then, whatever the codes say. On three of our four data sets an R-tree that caches pages read fewer pages; on the ship windows our index did (1.6 pages per query against 3.2, with a quarter of the packed size as memory). The index is for counts and identifiers: maps, statistics, the pruning of blocks.
 * **Users who come back to the same places.** An index without codes can cache pages instead. On the ship tracks, with a quarter of the packed size as memory, it reads 1.5 pages per query, zone maps with packed pages 2.0, and our index 2.9. With half of the packed size ours is far ahead on the ship and gull tracks. For the requests of GBIF users it is not: ours reads 96 pages per request, zone maps with packed pages 96 and the index without codes 101, no clear difference, and both of them need fewer read operations. We found this only in later runs with fairer rivals (`study/code/later_runs/`).
 * **Small requests from a cold disk.** For 50 million species records on a cold disk, an R-tree with a page cache answers in 14 ms, our index in 34 ms, and in 25 ms with blocks along a curve.
 * **Another subject tomorrow.** The bits follow past queries. With a log about other questions, and a quarter of the packed size as memory, the index reads 38 pages per query on the ship tracks, more than the 15 of equal bits. It has to be built again when the questions change.
