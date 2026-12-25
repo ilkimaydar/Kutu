@@ -2,7 +2,7 @@
 
 `data_files.csv` lists every file that the programs fetch, with its size in bytes and its SHA-256 as our runs read it. The programs print both again at every run.
 
-| set in the manuscript | source | what is fetched | licence | cite |
+| set in our experiments | source | what is fetched | licence | cite |
 |---|---|---|---|---|
 | GBIF records (10,187,267 boxes, 8 dimensions) and the larger sets of 50 and 100 million | GBIF occurrence snapshot of 1 December 2026 in the open data bucket of GBIF on AWS, `gbif-open-data-us-east-1`, prefix `occurrence/2026-12-01/occurrence.parquet/` | 27 files (702,216,172 bytes), drawn with seed 20261223 from 10,139; the larger sets take further files of the same order | each record CC0 1.0, CC BY 4.0 or CC BY-NC 4.0, as its field `license` says | DOI of the snapshot, 10.15468/dl.kbnnz3 |
 | GBIF requests (4,212, February 2015 to December 2026) | public list of downloads per data set of the GBIF API (`https://api.gbif.org/v1/occurrence/download/dataset/{key}`), read for iNaturalist | the list as we froze it, `code/gbif_queries.json.gz` (104,649 bytes, sha256 3a1d284f...), no user names | facts from a public list | as above |

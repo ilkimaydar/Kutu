@@ -2,7 +2,7 @@
 // quantized leaves with exact refinement pages. The structure (order of the objects, node borders
 // per level) comes from a packer or from an exported Boost R*-tree.
 //
-// Page formats (float32 coordinates, 4-byte pointers and ids, as in the manuscript's page model)
+// Page formats (float32 coordinates, 4-byte pointers and ids, as in our page model)
 //   exact page      u16 count | u8 0 | u8 0 | lo_0[m] hi_0[m] lo_1[m] ... | ptr or id [m]
 //   quantized page  u16 count | u8 bits | u8 0 | u32 first exact position | node MBR lo[d] hi[d]
 //                   | codes lo_0[m] hi_0[m] ... (each column padded to a byte) | ptr or id [m]

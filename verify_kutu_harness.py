@@ -53,8 +53,11 @@ def main():
     r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests")
     check("the index against brute force on small sets that hypothesis draws", r.returncode == 0, r.stdout.strip().split("\n")[-1] + (r.stdout[-800:] if r.returncode else ""))
     files = ["boxbits.hpp", "bbcli.cpp", *sorted("kit/" + f for f in os.listdir(os.path.join(ROOT, "study", "code", "kit")))]
-    same = [f for f in files if text("kutu", "engine", f) == text("study", "code", f)]
-    check("C++ sources equal those of the experiments", len(same) == len(files), f"{len(same)} files")
+    mine, theirs = ({f: text(*folder, f).split("\n") for f in files} for folder in (("kutu", "engine"), ("study", "code")))
+    same = [f for f in files if mine[f] == theirs[f]]
+    index = [(a, b) for a, b in zip(mine["boxbits.hpp"], theirs["boxbits.hpp"]) if a != b]      # the package adds up the pages of a trial in whole numbers, so that every run chooses the same of two settings that are level
+    check("C++ sources equal those of the experiments, but for the sum of a trial in boxbits.hpp", set(files) - set(same) == {"boxbits.hpp"} and len(index) == 4 and len(mine["boxbits.hpp"]) == len(theirs["boxbits.hpp"]) and all("pages" in a and "pages" in b for a, b in index),
+          f"{len(same)} files equal, {len(index)} lines changed in one")
     g = np.random.default_rng(5)
     low = g.random((30_000, 4), dtype=np.float32)
     high = low + g.exponential(0.01, low.shape).astype(np.float32)

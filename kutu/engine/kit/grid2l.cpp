@@ -15,7 +15,7 @@
 //  - Besides INTERSECTS: CONTAINED_BY and EQUALS visit only the class of boxes that start in the tile;
 //    CONTAINS visits all classes of the single tile holding the query's low corner. A dimension
 //    that is not constrained visits all tiles, class "starts here" only.
-//  - Comparisons implied by the tile position are skipped as in the manuscript; its further sorted
+//  - Comparisons implied by the tile position are skipped as in that article; its further sorted
 //    decomposition of classes (2-layer+) is not implemented, SIMD tests are used instead.
 //  - Entries are stored in (tile, class) order in shared SoA pages; the directory is an array of
 //    offsets in pages. The grid can be uniform (paper) or equi-depth ("eq" = 1) per dimension.

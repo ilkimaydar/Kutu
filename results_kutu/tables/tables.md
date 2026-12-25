@@ -141,6 +141,17 @@ Written by `export_kutu_tables.py` from the files in this folder.
 | variation of the sizes 2 | 177 | 238 | 0.74 [0.73, 0.76] | 260 | 0.68 [0.66, 0.70] |
 | variation of the sizes 3 | 293 | 427 | 0.69 [0.67, 0.70] | 476 | 0.62 [0.60, 0.63] |
 
+**what a count for every block adds to one weight per dimension: pages per counting query on the same blocks** (`S_count.csv`)
+
+| Data set | Memory | Order of an R-tree: Per block | Order of an R-tree: One weight | Order of an R-tree: Ratio | Blocks by price: Per block | Blocks by price: One weight | Blocks by price: Ratio |
+|---|---|---|---|---|---|---|---|
+| GBIF records | 1/4 | 1290 | 1330 | 0.97 [0.92, 1.02] | 207 | 423 | 0.49 [0.43, 0.54] |
+|  | 1/2 | 424 | 498 | 0.85 [0.77, 0.95] | 127 | 162 | 0.78 [0.75, 0.81] |
+| Ship tracks | 1/4 | 8.03 | 10.6 | 0.76 [0.73, 0.79] | 3.38 | 12.6 | 0.27 [0.22, 0.31] |
+|  | 1/2 | 0.493 | 0.680 | 0.73 [0.63, 0.83] | 0.0521 | 0.421 | 0.12 [0.09, 0.16] |
+| Gull tracks | 1/4 | 3.97 | 4.30 | 0.92 [0.89, 0.95] | 2.11 | 5.30 | 0.40 [0.38, 0.42] |
+|  | 1/2 | 0.583 | 0.705 | 0.83 [0.79, 0.87] | 0.222 | 0.314 | 0.70 [0.64, 0.76] |
+
 **milliseconds per counting query from a cold disk, memory about half of the packed size** (`cold_now.csv`)
 
 | Boxes | Index | ms | Median | Reads |

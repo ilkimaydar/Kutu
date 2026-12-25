@@ -593,6 +593,81 @@
   "title": "synthetic boxes, one property changed at a time: pages per counting query"
  },
  {
+  "name": "S count",
+  "source": "S_count.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Data set",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Memory"
+   },
+   {
+    "field": "tree_ours",
+    "head": "Per block",
+    "format": "sig3"
+   },
+   {
+    "field": "tree_one",
+    "head": "One weight",
+    "format": "sig3"
+   },
+   {
+    "field": "tree",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "tree_low",
+     "tree_high"
+    ]
+   },
+   {
+    "field": "price_ours",
+    "head": "Per block",
+    "format": "sig3"
+   },
+   {
+    "field": "price_one",
+    "head": "One weight",
+    "format": "sig3"
+   },
+   {
+    "field": "price",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "price_low",
+     "price_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "set"
+  },
+  "groups": [
+   {
+    "head": "Order of an R-tree",
+    "columns": [
+     "tree_ours",
+     "tree_one",
+     "tree"
+    ]
+   },
+   {
+    "head": "Blocks by price",
+    "columns": [
+     "price_ours",
+     "price_one",
+     "price"
+    ]
+   }
+  ],
+  "title": "what a count for every block adds to one weight per dimension: pages per counting query on the same blocks"
+ },
+ {
   "name": "milliseconds per counting query from a cold disk, memory about half of the packed size",
   "source": "cold_now.csv",
   "columns": [

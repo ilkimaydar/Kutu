@@ -21,6 +21,7 @@ tested = ["numpy==2.2.6; python_version == '3.10'", "matplotlib==3.10.9; python_
 [project.urls]
 Homepage = "https://github.com/ilkimaydar/Kutu"
 Repository = "https://github.com/ilkimaydar/Kutu"
+Demo = "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
 
 [tool.setuptools]
 packages = ["kutu"]

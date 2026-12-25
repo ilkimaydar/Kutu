@@ -9,6 +9,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![verification](https://github.com/ilkimaydar/Kutu/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Kutu/actions/workflows/ci.yml)
 [![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Kutu/blob/main/Kutu_Quickstart.ipynb)
 [![Benchmarks in Colab](https://img.shields.io/badge/Colab-Benchmarks-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Kutu/blob/main/Kutu_Benchmarks.ipynb)
+[![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Kutu-demo)
 <!-- end -->
 
 **Kutu** (Turkish for "box") is an index for millions of boxes with many dimensions, for example trips with a place, a time and a speed range. The exact boxes may lie on a disk; in memory every bound has only a few bits, and past queries decide which bounds get them.
@@ -20,13 +21,17 @@ One block of 512 species records. Both ways spend 57 bits per box. With equal bi
 1. **Bits go where queries cut** (`Index`). For every block of 512 boxes the index counts how often the ends of logged queries fall into the range of a side, and weighs each end by the share of the boxes that pass the other limits of its query. A side gets one more bit each time this count doubles. Sides that nobody limits get none.
 2. **One price for everything.** The same threshold, expected reads saved per bit, decides the order of a block and which boxes share it.
 
+**Older work.** Giving bits by the logarithm of a count is older: C. Faloutsos and S. Christodoulakis chose the bits of the words in signature files for text this way ([1985](https://www.vldb.org/conf/1985/P165.PDF)). Kutu counts something else, the ends of range queries, and it counts them for every side of every block.
+
 Every answer is exact: if the codes cannot decide a box, its exact bounds are looked at, and these looks are what the index saves.
 
 ## Installation and quick start
 
 ```bash
-pip install git+https://github.com/ilkimaydar/Kutu      # Python 3.10 or newer, numpy, and g++ on Linux
-python -m kutu.selftest  # one to two minutes at the first use, most of them for building the index library
+# Python 3.10 or newer, numpy, and g++ on Linux
+pip install git+https://github.com/ilkimaydar/Kutu
+# one to two minutes at the first use, most of them for building the index library
+python -m kutu.selftest
 ```
 
 ```python
@@ -34,16 +39,20 @@ import numpy as np
 from kutu import Index
 
 g = np.random.default_rng(1)
-low = g.random((20_000, 4), dtype=np.float32)                            # 20,000 boxes, four dimensions
+# 20,000 boxes, four dimensions
+low = g.random((20_000, 4), dtype=np.float32)
 high = low + g.exponential(0.01, low.shape).astype(np.float32)
 ask = lambda k: [{"x": (a, a + 0.02), "time": (b, b + 0.1)} for a, b in g.random((k, 2))]
 
-log, later = ask(200), ask(100)                                          # what was asked before, what is asked next
+# what was asked before, what is asked next
+log, later = ask(200), ask(100)
 for rule in ("bits by cuts", "equal bits"):
     index = Index(low, high, log, bits=32, names=["x", "y", "speed", "time"], rule=rule)
     a = index.search(later)
-    print(f"{rule:12s} {a.counts.mean():.0f} boxes per query, {a.undecided.mean():.1f} exact boxes looked at, {a.pages.mean():.1f} pages read")
-print(index.search({"x": (0.30, 0.32), "time": (0.5, 0.6)})[:8], "...")   # row numbers of the boxes
+    print(f"{rule:12s} {a.counts.mean():.0f} boxes per query, "
+          f"{a.undecided.mean():.1f} exact boxes looked at, {a.pages.mean():.1f} pages read")
+# row numbers of the boxes
+print(index.search({"x": (0.30, 0.32), "time": (0.5, 0.6)})[:8], "...")
 ```
 
 prints
@@ -65,10 +74,16 @@ import numpy as np
 from kutu import compare
 
 g = np.random.default_rng(2)
-low = g.random((20_000, 4), dtype=np.float32); high = low + g.exponential(0.01, low.shape).astype(np.float32)
-log, later = ([{0: (a, a + 0.05), 3: (b, b + 0.1)} for a, b in g.random((k, 2))] for k in (100, 50))
-for row in compare(low, high, log, later, bits=32, methods=["bits by cuts", "equal bits", "one weight per dimension", "packed R-tree", "query-driven blocks"]):
-    print(f"{row['method']:26s} {row['pages per query']:5.2f} pages per query, {row['bytes per box']} bytes per box")      # the first call builds the published methods (one to two minutes)
+low = g.random((20_000, 4), dtype=np.float32)
+high = low + g.exponential(0.01, low.shape).astype(np.float32)
+log, later = ([{0: (a, a + 0.05), 3: (b, b + 0.1)} for a, b in g.random((k, 2))]
+              for k in (100, 50))
+methods = ["bits by cuts", "equal bits", "one weight per dimension", "packed R-tree",
+           "query-driven blocks"]
+for row in compare(low, high, log, later, bits=32, methods=methods):
+    # the first call builds the published methods (one to two minutes)
+    print(f"{row['method']:26s} {row['pages per query']:5.2f} pages per query, "
+          f"{row['bytes per box']} bytes per box")
 ```
 
 prints
@@ -96,7 +111,7 @@ Pages of exact boxes (4,096 bytes each) that a query reads if it counts the boxe
 | gull tracks: 89,631 boxes, 6 dimensions | a quarter | 4.10 | 12.2 | 9.22 | **1.52** |
 |  | half | 0.411 | 6.02 | 5.11 | **0.189** |
 
-Among the codes our index reads clearly fewer pages on three of the four sets; on the ship windows one weight per dimension is as good. On the species records, with the requests of real users, the R-tree with a page cache is level with ours, and with half of the packed size the zone maps are as well. More rivals, intervals and other sizes of the memory: [`results_kutu/tables/tables.md`](results_kutu/tables/tables.md).
+"One weight per dimension" is that older law with one weight for each dimension, the same in all blocks. Among the codes our index reads clearly fewer pages on three of the four sets; on the ship windows one weight per dimension is as good. On the species records, with the requests of real users, the R-tree with a page cache is level with ours, and with half of the packed size the zone maps are as well. More rivals, intervals and other sizes of the memory: [`results_kutu/tables/tables.md`](results_kutu/tables/tables.md).
 
 ## Where it does not help
 
@@ -129,8 +144,10 @@ No graphics processor was used. Counts of pages do not depend on the machine; ti
 ```bash
 git clone https://github.com/ilkimaydar/Kutu && cd Kutu
 pip install ".[dev]"
-python verify_kutu_theory.py       # the statements behind the method on small cases, index against brute force
-python verify_kutu_harness.py      # sources, all methods against a loop over all boxes, tables, figures
+# the statements behind the method on small cases, index against brute force
+python verify_kutu_theory.py
+# sources, all methods against a loop over all boxes, tables, figures
+python verify_kutu_harness.py
 ```
 
 ### 2. The runs
@@ -152,7 +169,7 @@ python plot_kutu_figures.py        # results_kutu/figures/*.pdf and *.png
 
 ## Structure
 
-* [`kutu/`](kutu): the package. `index.py` (index, comparison), `engine/` (the index `boxbits.hpp`, one C++17 header; `api.cpp`, its interface for Python; `bbcli.cpp`, the command line tool of the experiments; `kit/`, the published methods), `selftest.py`.
+* [`kutu/`](kutu): the package. `index.py` (index, comparison), `engine/` (the index `boxbits.hpp`, one C++17 header, that of the experiments but for four lines, so that every run builds the same index; `api.cpp`, its interface for Python; `bbcli.cpp`, the command line tool of the experiments; `kit/`, the published methods), `selftest.py`.
 * [`study/`](study): programs, plan and results of the experiments, and the checks of the statements behind the method; start with [`study/README.md`](study/README.md) and [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) (addresses, versions, checksums and licences of all public data).
 * [`project.json`](project.json) with name, author, version and addresses; [`sync_metadata.py`](sync_metadata.py) writes them into all other files.
 * [`verify_kutu_theory.py`](verify_kutu_theory.py), [`verify_kutu_harness.py`](verify_kutu_harness.py), [`run_kutu_benchmarks.py`](run_kutu_benchmarks.py), [`export_kutu_tables.py`](export_kutu_tables.py), [`plot_kutu_figures.py`](plot_kutu_figures.py), [`figures/`](figures) (the programs of the figures), [`tests/`](tests) (the index against brute force on small sets that hypothesis draws, `python -m pytest tests`).

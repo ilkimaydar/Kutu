@@ -5,7 +5,7 @@ A query names the dimensions that it limits: {dimension: (low, high)}, None for 
     "inside"         the box lies in the range
     "contains"       the box covers the range
     "equals"         the box has exactly these bounds
-Bounds are floats of 32 bits, as in the manuscript. A box with a bound that such a float cannot hold is refused; the ends of a query may be any numbers, they are rounded
+Bounds are floats of 32 bits, as in our experiments. A box with a bound that such a float cannot hold is refused; the ends of a query may be any numbers, they are rounded
 to the side that leaves the answer unchanged."""
 from __future__ import annotations
 
@@ -214,7 +214,7 @@ def gulls() -> tuple[np.ndarray, np.ndarray]:
 
 
 def compare(low, high, log, later, *, bits: float = 32, methods: Sequence[str] = (), relation: str = "intersects", names: Sequence[str] = (), rounded: bool = False, threads: int = 0) -> list[dict]:
-    """The comparison of the manuscript on your own boxes: every method learns from the log and answers the later queries. One row per method: pages of 4,096 bytes read per query, memory in
+    """Our comparison on your own boxes: every method learns from the log and answers the later queries. One row per method: pages of 4,096 bytes read per query, memory in
     bytes per box, and the number of wrong answers against a loop over all boxes (always 0). Every rival gets the memory that our index uses."""
     rows = _boxes(low, high, rounded)
     d, wanted = rows.shape[1] // 2, [ALIAS.get(m, m) for m in methods or METHODS]

@@ -52,7 +52,7 @@
   "arxiv": "",
   "doi_preprint": "",
   "doi_software": "",
-  "space": ""
+  "space": "https://huggingface.co/spaces/ilkimaydar/Kutu-demo"
  },
  "tested": {
   "3.10": [

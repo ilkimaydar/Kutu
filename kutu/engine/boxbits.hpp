@@ -728,13 +728,13 @@ struct BitIndex {
     auto cost = [&](double x, double eps, double pr, int back) { if (eps == 1 && !columns) x = 0.02; for (auto& m : memo) if (m[0] == x && m[1] == eps && m[2] == pr && m[4] == back) return m[3]; double c = 0;     // x: spread, or number of the column rule
       for (int f = 0; f < 2; f++) { Weights W; if (columns) { auto& e = col[f][(int)x]; if (e.empty()) e = J.column_shares(H[f], dom, (int)x); W = J.column_weights(e, dom, pr); }
         else { size_t r = 0; while (r < raw[f].size() && raw[f][r].first != x) r++; if (r == raw[f].size()) { AllocOpt o; o.sm = x; raw[f].push_back({x, J.weights_raw(0, H[f], dom, o)}); } W = raw[f][r].second; if (back == 2 && col[f][0].empty()) col[f][0] = J.column_shares(H[f], dom, 0); J.mix(0, W, eps, pr, back, back == 2 ? col[f][0] : std::vector<double>()); }
-        J.code_priced(0, W, kind, 0, budget, bmax, ways); const std::vector<Query>& T = H[1 - f]; double pages = 0;
-#pragma omp parallel reduction(+ : pages)
+        J.code_priced(0, W, kind, 0, budget, bmax, ways); const std::vector<Query>& T = H[1 - f]; int64_t pages = 0, open = 0;      // whole numbers: a sum of fractions would depend on the threads, and with it the choice between two settings that are level
+#pragma omp parallel reduction(+ : pages, open)
         { Answer an; Stats st;
 #pragma omp for schedule(dynamic, 1)
           for (size_t i = 0; i < T.size(); i++) J.search(T[i], an, st);
-          pages += (double)st.pages + 1e-3 * (double)st.open; }
-        c += pages; }
+          pages += (int64_t)st.pages; open += (int64_t)st.open; }
+        c += (double)pages + 1e-3 * (double)open; }
       c /= Q.size(); memo.push_back({x, eps, pr, c, (double)back}); return c; };
     if (columns) { best.held_default = best.held = cost(0, 0, 0, 0); for (int k = 0; k < 3; k++) for (double x : PR) { double c = cost(k, 0, x, 0); if (c < best.held) { best.held = c; best.rule = k; best.prior = x; } }
       const double lim = best.held * (1 + premium) + 1e-12; for (double x : PR) if (x > best.prior && cost(best.rule, 0, x, 0) <= lim) best.prior = x; best.held = cost(best.rule, 0, best.prior, 0); best.tried = (int)memo.size(); return best; }

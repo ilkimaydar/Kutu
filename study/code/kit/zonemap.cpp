@@ -16,7 +16,7 @@
 //  - Qd-tree: greedy construction only (no reinforcement learning), unary cuts "column < v" only (no
 //    categorical or advanced cuts), chosen on a row sample; a node is cut while both sides keep the
 //    minimum size and some sample query gains. Leaves larger than a block are cut further in
-//    Z-order, which the manuscript does not do; it matters where the sample queries give no cut.
+//    Z-order, which that article does not do; it matters where the sample queries give no cut.
 //    Queries use the min/max of the final blocks, not the tree, to skip.
 // Layouts (parameter "pax"): 0 = global column pages, blocks of B rows, late materialization, only
 // the constrained columns are read; 1 = one block per page with all columns and ids (B unused).

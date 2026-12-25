@@ -9,7 +9,7 @@
 // Deviations
 //  - Boxes: the dimension is picked by sample cost; full boxes are stored inline with every entry
 //    and the other dimensions are filtered with SIMD.
-//  - As in the manuscript, each level keeps one table per subdivision (O_in, O_aft, R_in, R_aft) with
+//  - As in that article, each level keeps one table per subdivision (O_in, O_aft, R_in, R_aft) with
 //    offsets, and comparisons are skipped by position (compfirst / complast). Entries inside a
 //    partition are not sorted, and empty partitions are not linked; both only matter for
 //    comparisons, which are vectorized here.

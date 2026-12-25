@@ -10,7 +10,7 @@ std::string last_error;
 std::vector<Query> take_queries(int64_t nq, int d, const uint8_t* pred, const uint8_t* has, const float* a, const float* b) {
   std::vector<Query> Q((size_t)nq); for (int64_t i = 0; i < nq; i++) { Query& q = Q[i]; q.pred = pred[i]; q.has.assign(has + i * d, has + (i + 1) * d); q.a.assign(a + i * d, a + (i + 1) * d); q.b.assign(b + i * d, b + (i + 1) * d); } return Q; }
 
-// the order of the manuscript: boxes are split where the cost at the price of one bit is lowest; the price comes from our codes on the Hilbert order (bbcli.cpp, priced_order and order_key)
+// our order: boxes are split where the cost at the price of one bit is lowest; the price comes from our codes on the Hilbert order (bbcli.cpp, priced_order and order_key)
 std::vector<uint32_t> own_order(const Boxes& X, const std::vector<Query>& TR, const std::vector<float>& dom, double S, AllocOpt ao) {
   const int d = X.d; double price; { BitIndex H; H.set_rows(X, hilbert_order(X)); H.shape(false); H.code_priced(0, H.weights(0, TR, dom, ao), BitIndex::PAIRS, 0, S, MOST, Ways{true, true}); price = H.last_price; char t[40]; std::snprintf(t, 40, "%.6g", price); price = std::stod(t); }
   const size_t step = std::max<size_t>(1, X.n / 20000); std::vector<double> rate(2 * d, 0), size(d, 0), big(d, 0), unit(d, 1); size_t cnt = 0; auto wh = whole_dims(X);

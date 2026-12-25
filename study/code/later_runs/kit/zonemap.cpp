@@ -16,7 +16,7 @@
 //  - Qd-tree: greedy construction only (no reinforcement learning), unary cuts "column < v" only (no
 //    categorical or advanced cuts), chosen on a row sample; a node is cut while both sides keep the
 //    minimum size and some sample query gains. Leaves larger than a block are cut further in
-//    Z-order, which the manuscript does not do; it matters where the sample queries give no cut.
+//    Z-order, which that article does not do; it matters where the sample queries give no cut.
 //    Queries use the min/max of the final blocks, not the tree, to skip.
 // Added on 2026-12-24 for the revision (the writing step), only if StoreRule::pack is set: pages packed without loss (pagestore.hpp); with pax = 1 a block is a tight page, filled with as many rows as fit; and, as in the
 // paper of Moerkotte, a block whose bounds lie wholly inside the query is counted without being read (for both methods).
