@@ -12,14 +12,14 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 **pages per counting query: our index beside other codes, published indexes and an index without codes** (`table_main.csv`)
 
-| Data set | Mem. | Other codes: Equal | Other codes: One weight | Published indexes: CR-tree | Published indexes: Query blocks | Published indexes: Zone maps | No codes | Ours, by: Price | Ours, by: Curve | Ours by price / other, 95% interval: Best other code | Ours by price / other, 95% interval: No codes |
+| Data set | Mem. | Other rules: Equal | Other rules: One weight | Published indexes: CR-tree | Published indexes: Query blocks | Published indexes: Zone maps | No codes | Ours, by: Price | Ours, by: Curve | Ours by price / other, 95% interval: Best other rule | Ours by price / other, 95% interval: No codes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | GBIF records | 1/4 | 623 | 468 | 1,250 | 528 | 762 | 183 | 171 | 195 | 0.36 [0.28, 0.47] | 0.93 [0.71, 1.28] |
 |  | 1/2 | 519 | 134 | 177 | 245 | 95.7 | 101 | 95.6 | 72.8 | 0.71 [0.56, 0.92] | 0.95 [0.66, 1.43] |
 | Ship tracks | 1/4 | 16.5 | 10.6 | 3.88 | 2.97 | 1.98 | 1.51 | 2.90 | 2.06 | 0.27 [0.24, 0.31] | 1.92 [1.45, 2.59] |
 |  | 1/2 | 10.3 | 0.117 | 2.96 | 1.97 | 0.527 | 0.412 | 0.0264 | 0.0229 | 0.22 [0.15, 0.31] | 0.06 [0.03, 0.12] |
-| Ship windows | 1/4 | 3.07 | 0.105 | 2.77 | 3.74 | 3.81 | 2.74 | 0.119 | – | 1.14 [0.71, 1.88] | 0.04 [0.03, 0.06] |
-|  | 1/2 | 1.70 | 0.00952 | 2.28 | 2.20 | 2.29 | 1.99 | 0.00952 | – | – | <0.01 [0.00, 0.01] |
+| Ship windows | 1/4 | 3.07 | 0.105 | 2.77 | 3.74 | 3.81 | 2.74 | 0.119 | 0.176 | 1.14 [0.71, 1.88] | 0.04 [0.03, 0.06] |
+|  | 1/2 | 1.70 | 0.00952 | 2.28 | 2.20 | 2.29 | 1.99 | 0.00952 | 0.0143 | – | <0.01 [0.00, 0.01] |
 | Gull tracks | 1/4 | 6.26 | 4.10 | 7.43 | 10.1 | 12.2 | 9.22 | 1.52 | 2.77 | 0.37 [0.34, 0.41] | 0.17 [0.15, 0.18] |
 |  | 1/2 | 1.14 | 0.411 | 4.46 | 6.44 | 6.02 | 5.11 | 0.189 | 0.192 | 0.46 [0.35, 0.57] | 0.04 [0.03, 0.05] |
 
@@ -62,13 +62,13 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 | Comparison | Mem. | Criterion | GBIF | Ship tracks | Ship windows | Gull tracks | Outcome |
 |---|---|---|---|---|---|---|---|
-| Pages: ours relative to best other code | 1/4 | at most 0.80, GBIF and ship sets | 0.36 [0.28, 0.47] | 0.27 [0.24, 0.31] | 1.14 [0.71, 1.88] | 0.37 [0.34, 0.41] | not reached |
+| Pages: ours relative to best other rule | 1/4 | at most 0.80, GBIF and ship sets | 0.36 [0.28, 0.47] | 0.27 [0.24, 0.31] | 1.14 [0.71, 1.88] | 0.37 [0.34, 0.41] | not reached |
 |  | 1/2 | at most 0.80, GBIF and ship sets | 0.71 [0.56, 0.92] | 0.22 [0.15, 0.31] | – | 0.46 [0.35, 0.57] | not reached |
 | Pages: ours relative to better index without codes | 1/4 | at most 0.50, GBIF and ship tracks | 0.93 [0.71, 1.28] | 1.92 [1.45, 2.59] | 0.04 [0.03, 0.06] | 0.17 [0.15, 0.18] | failed |
 |  | 1/2 | at most 0.50, GBIF and ship tracks | 0.95 [0.66, 1.43] | 0.06 [0.03, 0.12] | <0.01 [0.00, 0.01] | 0.04 [0.03, 0.05] | failed |
 | Pages: ours relative to best published index | 1/4 | at most 0.50, GBIF and ship tracks | 0.32 [0.20, 0.61] | 1.46 [1.13, 1.98] | 0.04 [0.03, 0.06] | 0.21 [0.19, 0.23] | failed |
 |  | 1/2 | at most 0.50, GBIF and ship tracks | 1.00 [0.73, 1.42] | 0.05 [0.03, 0.08] | <0.01 [0.00, 0.01] | 0.04 [0.03, 0.06] | failed |
-| Time from a cold disk: ours relative to best other code | 1/2 | at most 0.80 | 0.92 [0.64, 1.57] | 0.50 [0.27, 0.86] | – | – | not reached |
+| Time from a cold disk: ours relative to best other rule | 1/2 | at most 0.80 | 0.92 [0.64, 1.57] | 0.50 [0.27, 0.86] | – | – | not reached |
 | Time from a cold disk: ours relative to better index without codes | 1/2 | at most 0.50 | 2.45 [1.82, 3.79] | 0.10 [0.07, 0.16] | – | – | not reached |
 | Pages: old requests in the log relative to requests of the test years | 1/4 | at most 1.25 | 1.12 [1.01, 1.26] | – | – | – | reached |
 |  | 1/2 | at most 1.25 | 1.11 [1.02, 1.22] | – | – | – | reached |
@@ -107,20 +107,20 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 **read requests per counting query when small gaps are read along** (`S_requests.csv`)
 
-| Data set | Mem. | Equal bits | One weight | No codes | CR-tree | Query blocks | Zone maps | Ours | Ours, curve | Ours / best other code | Ours / no codes |
+| Data set | Mem. | Equal bits | One weight | No codes | CR-tree | Query blocks | Zone maps | Ours | Ours, curve | Ours / best other rule | Ours / no codes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | GBIF records | 1/4 | 23.2 | 22.0 | 14.4 | 19.2 | 12.0 | 16.3 | 23.3 | 23.8 | 1.06 [0.81, 1.34] | 1.62 [1.01, 2.71] |
 |  | 1/2 | 22.3 | 20.0 | 6.26 | 15.4 | 9.42 | 7.11 | 13.8 | 11.7 | 0.69 [0.61, 0.79] | 2.20 [1.76, 2.89] |
 | Ship tracks | 1/4 | 2.37 | 2.15 | 0.522 | 1.04 | 0.524 | 0.787 | 1.15 | 1.72 | 0.53 [0.47, 0.59] | 2.20 [1.84, 2.62] |
 |  | 1/2 | 2.06 | 0.109 | 0.183 | 0.849 | 0.465 | 0.323 | 0.0264 | 0.0222 | 0.24 [0.16, 0.33] | 0.14 [0.08, 0.26] |
-| Ship windows | 1/4 | 1.19 | 0.0952 | 1.15 | 1.58 | 1.32 | 1.29 | 0.100 | – | 1.05 [0.65, 1.72] | 0.09 [0.05, 0.13] |
-|  | 1/2 | 1.03 | 0.00952 | 1.03 | 1.40 | 1.04 | 0.952 | 0.00952 | – | – | 0.01 [0.00, 0.02] |
+| Ship windows | 1/4 | 1.19 | 0.0952 | 1.15 | 1.58 | 1.32 | 1.29 | 0.100 | 0.129 | 1.05 [0.65, 1.72] | 0.09 [0.05, 0.13] |
+|  | 1/2 | 1.03 | 0.00952 | 1.03 | 1.40 | 1.04 | 0.952 | 0.00952 | 0.0143 | – | 0.01 [0.00, 0.02] |
 | Gull tracks | 1/4 | 1.00 | 0.796 | 1.01 | 1.56 | 1.16 | 1.04 | 0.865 | 1.50 | 1.09 [1.01, 1.17] | 0.85 [0.79, 0.92] |
 |  | 1/2 | 0.466 | 0.234 | 0.857 | 1.32 | 0.922 | 0.759 | 0.0794 | 0.104 | 0.34 [0.28, 0.40] | 0.09 [0.07, 0.11] |
 
 **GBIF requests by the number of limited dimensions: our pages divided by those of others** (`S_limited.csv`)
 
-| Requests | Number | Best other code, 1/4 | Best other code, 1/2 | No codes, 1/4 | No codes, 1/2 |
+| Requests | Number | Best other rule, 1/4 | Best other rule, 1/2 | No codes, 1/4 | No codes, 1/2 |
 |---|---|---|---|---|---|
 | one dimension limited | 356 | 0.35 [0.19, 0.57] | 0.89 [0.56, 1.30] | 2.37 [1.26, 6.21] | 1.41 [0.69, 3.50] |
 | two dimensions limited | 237 | 0.34 [0.24, 0.46] | 0.80 [0.57, 1.05] | 0.70 [0.49, 1.03] | 0.90 [0.54, 1.60] |
@@ -130,7 +130,7 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 **synthetic boxes, one property changed at a time: pages per counting query** (`S_sweeps.csv`)
 
-| Setting | Ours | Best other code | Ratio | Equal bits | Ratio |
+| Setting | Ours | Best other rule | Ratio | Equal bits | Ratio |
 |---|---|---|---|---|---|
 | 4 dimensions | 46.8 | 53.3 | 0.88 [0.85, 0.91] | 55.3 | 0.85 [0.82, 0.88] |
 | 8 dimensions | 98.4 | 103 | 0.96 [0.91, 1.01] | 127 | 0.77 [0.74, 0.81] |
@@ -143,14 +143,14 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 **what a count for every block adds to one weight per dimension: pages per counting query on the same blocks** (`S_count.csv`)
 
-| Data set | Memory | Order of an R-tree: Per block | Order of an R-tree: One weight | Order of an R-tree: Ratio | Blocks by price: Per block | Blocks by price: One weight | Blocks by price: Ratio |
-|---|---|---|---|---|---|---|---|
-| GBIF records | 1/4 | 1290 | 1330 | 0.97 [0.92, 1.02] | 207 | 423 | 0.49 [0.43, 0.54] |
-|  | 1/2 | 424 | 498 | 0.85 [0.77, 0.95] | 127 | 162 | 0.78 [0.75, 0.81] |
-| Ship tracks | 1/4 | 8.03 | 10.6 | 0.76 [0.73, 0.79] | 3.38 | 12.6 | 0.27 [0.22, 0.31] |
-|  | 1/2 | 0.493 | 0.680 | 0.73 [0.63, 0.83] | 0.0521 | 0.421 | 0.12 [0.09, 0.16] |
-| Gull tracks | 1/4 | 3.97 | 4.30 | 0.92 [0.89, 0.95] | 2.11 | 5.30 | 0.40 [0.38, 0.42] |
-|  | 1/2 | 0.583 | 0.705 | 0.83 [0.79, 0.87] | 0.222 | 0.314 | 0.70 [0.64, 0.76] |
+| Data set | Memory | Order of an R-tree: Per block | Order of an R-tree: One weight | Order of an R-tree: Ratio | Blocks by price: Per block | Blocks by price: One weight | Blocks by price: Ratio | Hilbert curve: Per block | Hilbert curve: One weight | Hilbert curve: Ratio |
+|---|---|---|---|---|---|---|---|---|---|---|
+| GBIF records | 1/4 | 1290 | 1330 | 0.97 [0.92, 1.02] | 207 | 423 | 0.49 [0.43, 0.54] | 264 | 468 | 0.57 [0.49, 0.63] |
+|  | 1/2 | 424 | 498 | 0.85 [0.77, 0.95] | 127 | 162 | 0.78 [0.75, 0.81] | 94.2 | 134 | 0.70 [0.60, 0.84] |
+| Ship tracks | 1/4 | 8.03 | 10.6 | 0.76 [0.73, 0.79] | 3.38 | 12.6 | 0.27 [0.22, 0.31] | 4.42 | 14.4 | 0.31 [0.29, 0.32] |
+|  | 1/2 | 0.493 | 0.680 | 0.73 [0.63, 0.83] | 0.0521 | 0.421 | 0.12 [0.09, 0.16] | 0.0271 | 0.117 | 0.23 [0.16, 0.31] |
+| Gull tracks | 1/4 | 3.97 | 4.30 | 0.92 [0.89, 0.95] | 2.11 | 5.30 | 0.40 [0.38, 0.42] | 3.80 | 5.56 | 0.68 [0.66, 0.70] |
+|  | 1/2 | 0.583 | 0.705 | 0.83 [0.79, 0.87] | 0.222 | 0.314 | 0.70 [0.64, 0.76] | 0.234 | 0.411 | 0.57 [0.49, 0.64] |
 
 **milliseconds per counting query from a cold disk, memory about half of the packed size** (`cold_now.csv`)
 
@@ -179,6 +179,8 @@ Written by `export_kutu_tables.py` from the files in this folder.
 |  |  | hilbert | 2.06 | 2.90 | 0.71 [0.65, 0.79] |
 |  | 1/2 | rtree | 0.301 | 0.0264 | 11.42 [8.44, 16.70] |
 |  |  | hilbert | 0.0229 | 0.0264 | 0.87 [0.61, 1.23] |
+| Ship windows | 1/4 | hilbert | 0.176 | 0.119 | 1.48 [0.95, 2.22] |
+|  | 1/2 | hilbert | 0.0143 | 0.00952 | 1.50 [0.00, 2000000000.00] |
 | Gull tracks | 1/4 | rtree | 3.26 | 1.52 | 2.14 [1.97, 2.33] |
 |  |  | hilbert | 2.77 | 1.52 | 1.81 [1.68, 1.97] |
 |  | 1/2 | rtree | 0.464 | 0.189 | 2.46 [1.99, 3.22] |

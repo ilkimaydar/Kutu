@@ -5322,7 +5322,7 @@
 "status": "final"
 },
 "checks.answers": {
-"value": 350314.0,
+"value": 359600.0,
 "unit": "count",
 "source": "results/S1a, S1b, S3 result.json: queries x methods of the main sets",
 "status": "final"
@@ -5334,7 +5334,7 @@
 "status": "final"
 },
 "checks.methods": {
-"value": 559.0,
+"value": 575.0,
 "unit": "count",
 "source": "results/the same",
 "status": "final"
@@ -5903,6 +5903,30 @@
 "source": "results/S1b/result.json: share of the queries with more pages than the index without codes, L/2",
 "status": "final"
 },
+"orders.windows.hilbert_quarter_pages": {
+"value": 0.1761904761904762,
+"unit": "pages",
+"source": "results/S1b/result.json: H:auto, L/4",
+"status": "final"
+},
+"orders.windows.hilbert_over_price_quarter": {
+"value": 1.48,
+"unit": "ratio",
+"source": "results/csv_later/orders.csv",
+"status": "final"
+},
+"orders.windows.hilbert_over_price_quarter_ci_lo": {
+"value": 0.9545454545454546,
+"unit": "ratio",
+"source": "results/csv_later/orders.csv",
+"status": "final"
+},
+"orders.windows.hilbert_over_price_quarter_ci_hi": {
+"value": 2.217391304347826,
+"unit": "ratio",
+"source": "results/csv_later/orders.csv",
+"status": "final"
+},
 "spread.windows.ours_quarter_median": {
 "value": 0.0,
 "unit": "pages",
@@ -5985,6 +6009,30 @@
 "value": 0.4761904761904762,
 "unit": "percent",
 "source": "results/S1b/result.json: share of the queries with more pages than the index without codes, L/4",
+"status": "final"
+},
+"orders.windows.hilbert_half_pages": {
+"value": 0.014285714285714285,
+"unit": "pages",
+"source": "results/S1b/result.json: H:auto, L/2",
+"status": "final"
+},
+"orders.windows.hilbert_over_price_half": {
+"value": 1.5,
+"unit": "ratio",
+"source": "results/csv_later/orders.csv",
+"status": "final"
+},
+"orders.windows.hilbert_over_price_half_ci_lo": {
+"value": 0.0,
+"unit": "ratio",
+"source": "results/csv_later/orders.csv",
+"status": "final"
+},
+"orders.windows.hilbert_over_price_half_ci_hi": {
+"value": 1999999999.9999998,
+"unit": "ratio",
+"source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "spread.windows.ours_half_median": {
@@ -8088,7 +8136,7 @@
 "status": "final"
 },
 "orders.cases": {
-"value": 6.0,
+"value": 8.0,
 "unit": "count",
 "source": "results/csv_later/orders.csv: sets x budgets",
 "status": "final"

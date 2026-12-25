@@ -1,4 +1,8 @@
 """python -m pytest tests: the index against a plain loop over all boxes, on small sets of boxes and queries that hypothesis draws and makes smaller until a failure is easy to read."""
+import os
+import subprocess
+import sys
+
 import numpy as np
 import pytest
 from hypothesis import given, settings
@@ -89,6 +93,25 @@ def test_the_public_example_gives_the_stored_numbers(rule, open_boxes, pages):
     a = index.search(questions[200:])
     assert (int(a.counts.sum()), len(np.concatenate(a.ids))) == (833, 833)
     assert (int(a.undecided.sum()), int(a.pages.sum())) == pytest.approx((open_boxes, pages), rel=0.02, abs=2)
+
+
+THREADS = """import numpy as np
+from kutu import Index
+from kutu.index import gulls
+low, high = gulls()
+for seed in (1, 2, 3):
+    g = np.random.default_rng(seed)
+    ask = [{0: (float(x), float(x) + 900), 1: (float(y), float(y) + 1500)} for x, y in zip(g.integers(20000, 40000, 120), g.integers(20000, 60000, 120))]
+    for rule in ("bits by cuts", "bits by cuts, blocks along a curve"):
+        a = Index(low, high, ask[:60], bits=12, rule=rule).search(ask[60:])
+        print(seed, rule, a.undecided.tolist(), a.pages.tolist())
+"""
+
+
+def test_the_index_is_the_same_with_any_number_of_threads():
+    """the cost of a trial and the mean density of the logged limits are sums over all threads. Added as fractions in the order in which the threads finish, the last digit would now and then decide between two settings that are level"""
+    said = [subprocess.run([sys.executable, "-B", "-c", THREADS], env=dict(os.environ, OMP_NUM_THREADS=str(t)), capture_output=True, text=True, check=True).stdout for t in (1, 2, 3, 8)]
+    assert said[0].count("\n") == 6 and len(set(said)) == 1
 
 
 @pytest.mark.parametrize("bad", [{"bits": 0}, {"rule": "none of ours"}, {"names": ["x"]}])

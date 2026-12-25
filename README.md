@@ -119,8 +119,9 @@ Pages of exact boxes (4,096 bytes each) that a query reads if it counts the boxe
 * **Users who come back to the same places.** An index without codes can keep these pages in memory. On the ship tracks, with a quarter of the packed size, it reads 1.5 pages per query and ours 2.9.
 * **Much memory.** With three quarters of the packed size, an R-tree with a page cache reads 24 pages per request of the GBIF users and ours 68, each in its best order of the boxes.
 * **Small requests from a cold disk.** For 50 million species records, the R-tree with a page cache answers in 14 ms and our index in 34 ms.
+* **Disks that fetch neighbouring pages in one go.** We count pages. If a gap of up to 32 pages is simply read along, the picture is less good for us: with a quarter of the packed size our index stays ahead of the other rules on the ship tracks only, and a request on the species records costs 23 reads with ours, 14 with an index without codes and 12 with the best published index.
 * **Another subject tomorrow.** The bits follow past queries. With a log about other questions the index reads 38 pages per query on the ship tracks, more than the 15 of equal bits. Build it again when the questions change.
-* **New places.** The blocks of the default rule follow the places that the log asks for. Begin with the rule `"bits by cuts, blocks along a curve"` if you do not know where the next questions fall: it gives the same bits to blocks along a Hilbert curve, and reads 2.1 pages in place of 2.9 on the ship tracks, though more on the gull tracks.
+* **New places.** The blocks of the default rule follow the places that the log asks for. Begin with the rule `"bits by cuts, blocks along a curve"` if you do not know where the next questions fall: it gives the same bits to blocks along a Hilbert curve, and reads 2.1 pages in place of 2.9 on the ship tracks, though more on the gull tracks. If every question limits the same few dimensions, stay with the default rule: on the ship windows it read 0.12 pages per query and the curve 0.18, a difference that may be chance.
 * **Queries that fall everywhere alike.** On synthetic boxes the advantage over one weight per dimension is smaller: our index reads 0.69 to 0.96 times its pages.
 * **Boxes that come one by one.** Data are meant to arrive in batches, because a new box forces its block to be written again.
 
@@ -135,7 +136,7 @@ Pages of exact boxes (4,096 bytes each) that a query reads if it counts the boxe
 | part | machine | time |
 |---|---|---|
 | package, verification, tables, figures | any Linux computer with two processors, AVX2 and g++ | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 150 minutes together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 204 minutes together |
 
 No graphics processor was used. Counts of pages do not depend on the machine; times from a cold disk do.
 
@@ -152,7 +153,7 @@ python verify_kutu_harness.py
 
 ### 2. The runs
 
-[`results_kutu/runs.md`](results_kutu/runs.md) is the table of the 10 runs with their commands and minutes, 150 minutes together. `python run_kutu_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments. The data come from their public addresses with checksums.
+[`results_kutu/runs.md`](results_kutu/runs.md) is the table of the 13 runs with their commands and minutes, 204 minutes together. `python run_kutu_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments. The data come from their public addresses with checksums.
 
 ### 3. Tables and figures from the stored results
 
@@ -169,7 +170,7 @@ python plot_kutu_figures.py        # results_kutu/figures/*.pdf and *.png
 
 ## Structure
 
-* [`kutu/`](kutu): the package. `index.py` (index, comparison), `engine/` (the index `boxbits.hpp`, one C++17 header, that of the experiments but for four lines, so that every run builds the same index; `api.cpp`, its interface for Python; `bbcli.cpp`, the command line tool of the experiments; `kit/`, the published methods), `selftest.py`.
+* [`kutu/`](kutu): the package. `index.py` (index, comparison), `engine/` (the index `boxbits.hpp`, one C++17 header, that of the experiments but for twelve lines, so that every run builds the same index, with any number of threads; `api.cpp`, its interface for Python; `bbcli.cpp`, the command line tool of the experiments; `kit/`, the published methods), `selftest.py`.
 * [`study/`](study): programs, plan and results of the experiments, and the checks of the statements behind the method; start with [`study/README.md`](study/README.md) and [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) (addresses, versions, checksums and licences of all public data).
 * [`project.json`](project.json) with name, author, version and addresses; [`sync_metadata.py`](sync_metadata.py) writes them into all other files.
 * [`verify_kutu_theory.py`](verify_kutu_theory.py), [`verify_kutu_harness.py`](verify_kutu_harness.py), [`run_kutu_benchmarks.py`](run_kutu_benchmarks.py), [`export_kutu_tables.py`](export_kutu_tables.py), [`plot_kutu_figures.py`](plot_kutu_figures.py), [`figures/`](figures) (the programs of the figures), [`tests/`](tests) (the index against brute force on small sets that hypothesis draws, `python -m pytest tests`).

@@ -1,0 +1,8 @@
+#!/bin/bash
+# goX.sh (goS.sh of BOX-S1a, and the second command line program bbcli_r) "PREP PARTS" "STAGES" STOP_MINUTES : compile, test, prepare the data, count; the clock starts here and runs.py starts nothing new after STOP_MINUTES
+export JOB_T0=$(date +%s) PYTHONDONTWRITEBYTECODE=1; T=$(nproc); lscpu | grep -E "Model name|^CPU\(s\)|L2|L3"; free -g | sed -n 2p; df -h . | tail -1; g++ --version | head -1; sha256sum *.hpp *.cpp kit/* *.py *.md *.sh *.gz old/*
+F="${OPT:--O3} -march=native -std=c++17 -fopenmp -pthread -Wno-misleading-indentation"; mkdir -p data out; date -u +"start %H:%M:%SZ"
+[ -f compiled ] || ( for f in registry trees zonemap scan grid2l hint; do g++ $F -DNO_BOOST -c -o kit_$f.o kit/$f.cpp & done; g++ $F -o bbtest bbtest.cpp & g++ $F -o bbcli_r bbcli_r.cpp & g++ $F -DWITH_KIT -c -o bbcli.o bbcli.cpp; wait; g++ $F -o bbcli bbcli.o kit_*.o && ./bbtest ${ROUNDS:-6} && touch compiled ) > compile.log 2>&1 & C=$!
+prep() { echo "== prep $1 $(date -u +%H:%M:%SZ)"; if [ $1 = gulls ]; then python3 prep_gulls.py data; elif [ $1 = ais ]; then BOX_SWAP=1 python3 prep.py ais data_s > swap.log 2>&1 & S=$!; python3 prep.py ais data; wait $S; tail -4 swap.log | cut -c1-300; for e in tr te json; do mv data_s/ais9.$e data/ais9s.$e; done; cmp data_s/ais9.box data/ais9.box && ln data/ais9.box data/ais9s.box; else python3 prep.py $1 data; fi || echo "PART FAILED: prep $1"; }
+for p in ${1//,/ }; do prep $p; done; wait $C; tail -5 compile.log; [ -f compiled ] || { cat compile.log; echo "compile or test failed"; exit 1; }
+echo "== count $(date -u +%H:%M:%SZ)"; python3 runs.py ./bbcli data out "$2" --threads $T --stop $3; RC=$?; cp compile.log out/; date -u +"end %H:%M:%SZ"; exit $RC

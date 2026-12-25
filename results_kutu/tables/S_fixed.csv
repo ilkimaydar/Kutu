@@ -1,11 +1,11 @@
 comparison,criterion,gbif,gbif_low,gbif_high,ships,ships_low,ships_high,windows,windows_low,windows_high,gulls,gulls_low,gulls_high,outcome,status,memory
-Pages: ours relative to best other code,"at most 0.80, GBIF and ship sets",0.36,0.28,0.47,0.27,0.24,0.31,1.14,0.71,1.88,0.37,0.34,0.41,not reached,final,1/4
-Pages: ours relative to best other code,"at most 0.80, GBIF and ship sets",0.71,0.56,0.92,0.22,0.15,0.31,,,,0.46,0.35,0.57,not reached,final,1/2
+Pages: ours relative to best other rule,"at most 0.80, GBIF and ship sets",0.36,0.28,0.47,0.27,0.24,0.31,1.14,0.71,1.88,0.37,0.34,0.41,not reached,final,1/4
+Pages: ours relative to best other rule,"at most 0.80, GBIF and ship sets",0.71,0.56,0.92,0.22,0.15,0.31,,,,0.46,0.35,0.57,not reached,final,1/2
 Pages: ours relative to better index without codes,"at most 0.50, GBIF and ship tracks",0.93,0.71,1.28,1.92,1.45,2.59,0.04,0.03,0.06,0.17,0.15,0.18,failed,final,1/4
 Pages: ours relative to better index without codes,"at most 0.50, GBIF and ship tracks",0.95,0.66,1.43,0.06,0.03,0.12,<0.01,0.00,0.01,0.04,0.03,0.05,failed,final,1/2
 Pages: ours relative to best published index,"at most 0.50, GBIF and ship tracks",0.32,0.20,0.61,1.46,1.13,1.98,0.04,0.03,0.06,0.21,0.19,0.23,failed,final,1/4
 Pages: ours relative to best published index,"at most 0.50, GBIF and ship tracks",1.00,0.73,1.42,0.05,0.03,0.08,<0.01,0.00,0.01,0.04,0.03,0.06,failed,final,1/2
-Time from a cold disk: ours relative to best other code,at most 0.80,0.92,0.64,1.57,0.50,0.27,0.86,,,,,,,not reached,final,1/2
+Time from a cold disk: ours relative to best other rule,at most 0.80,0.92,0.64,1.57,0.50,0.27,0.86,,,,,,,not reached,final,1/2
 Time from a cold disk: ours relative to better index without codes,at most 0.50,2.45,1.82,3.79,0.10,0.07,0.16,,,,,,,not reached,final,1/2
 Pages: old requests in the log relative to requests of the test years,at most 1.25,1.12,1.01,1.26,,,,,,,,,,reached,final,1/4
 Pages: old requests in the log relative to requests of the test years,at most 1.25,1.11,1.02,1.22,,,,,,,,,,reached,final,1/2

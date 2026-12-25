@@ -5,6 +5,7 @@ set -e; H=$(cd "$(dirname "$0")" && pwd); S=$(cd "$H/../.." && pwd); mkdir -p "$
 NEW="$S/results/R1a $S/results/R1b"; COLD="$S/results/R2x"; ORDERS="$S/results/R5a $S/results/R5b $S/results/R5c"
 python3 -B "$H/merge_r1.py" "$M" $NEW
 python3 -B "$H/merge_r2.py" "$M" "$COLD"
+if [ -d "$S/results/S2y" ]; then python3 -B "$H/merge_s2.py" "$M" "$S/results/S2y"; fi      # our own codes, counted again with the engine that builds the same index in every run
 python3 -B "$H/fastboot.py" "$H/eval_short_r.py" "$C" "$M/S1a" "$M/S1b" "$M/S2" "$M/S3" "$S/results/BOX-02b"      # eval_short.py with one more row for the cold disk
 cp "$S/results/csv/rules.csv" "$C/"                                       # the table of all rules holds codes only, nothing of it changes
 cp "$S/results/csv_later/fixed.csv" "$C/"                                  # eval_r5.py checks and notes two ratios in this table; extra_short.py below writes it anew

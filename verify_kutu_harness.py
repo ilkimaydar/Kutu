@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Checks the software: self test, sources equal to those of the experiments, every published method against a loop over all boxes, tables and figures from the result files.
 Four to six minutes, most of it for the compiler."""
+import difflib
 import importlib
 import os
 import pkgutil
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -55,9 +57,14 @@ def main():
     files = ["boxbits.hpp", "bbcli.cpp", *sorted("kit/" + f for f in os.listdir(os.path.join(ROOT, "study", "code", "kit")))]
     mine, theirs = ({f: text(*folder, f).split("\n") for f in files} for folder in (("kutu", "engine"), ("study", "code")))
     same = [f for f in files if mine[f] == theirs[f]]
-    index = [(a, b) for a, b in zip(mine["boxbits.hpp"], theirs["boxbits.hpp"]) if a != b]      # the package adds up the pages of a trial in whole numbers, so that every run chooses the same of two settings that are level
-    check("C++ sources equal those of the experiments, but for the sum of a trial in boxbits.hpp", set(files) - set(same) == {"boxbits.hpp"} and len(index) == 4 and len(mine["boxbits.hpp"]) == len(theirs["boxbits.hpp"]) and all("pages" in a and "pages" in b for a, b in index),
-          f"{len(same)} files equal, {len(index)} lines changed in one")
+    new = {f: sum(x.startswith("+") and not x.startswith("+++") for x in difflib.unified_diff(theirs[f], mine[f], n=0)) for f in files if f not in same}      # exact sums, and every rule starts from the same order of the rows
+    check("C++ sources equal those of the first runs, but for the lines that make every run build the same index", new == {"boxbits.hpp": 12, "bbcli.cpp": 1}, f"{len(same)} files equal, {new}")
+    with tempfile.TemporaryDirectory() as d:
+        for f in (os.path.join("kutu", "engine", "boxbits.hpp"), os.path.join("tests", "test_engine_repeatable.cpp")):
+            shutil.copy(os.path.join(ROOT, f), d)
+        built = subprocess.run("g++ -O2 -march=native -std=c++17 -fopenmp -pthread -w -o t test_engine_repeatable.cpp".split(), cwd=d, capture_output=True, text=True)
+        r = built if built.returncode else subprocess.run(["./t"], cwd=d, capture_output=True, text=True)
+        check("the same index, every byte of it, with 1, 2, 3 and 8 threads and whatever rule ran before", "RESULT: PASS" in r.stdout, " ".join(x for x in r.stdout.split("\n") if x.startswith("checks")) + r.stderr[-400:])
     g = np.random.default_rng(5)
     low = g.random((30_000, 4), dtype=np.float32)
     high = low + g.exponential(0.01, low.shape).astype(np.float32)

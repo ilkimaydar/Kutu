@@ -101,7 +101,7 @@
    },
    {
     "field": "over_code",
-    "head": "Best other code",
+    "head": "Best other rule",
     "format": ".2f",
     "interval": [
      "over_code_low",
@@ -123,7 +123,7 @@
   },
   "groups": [
    {
-    "head": "Other codes",
+    "head": "Other rules",
     "columns": [
      "equal",
      "code"
@@ -471,7 +471,7 @@
    },
    {
     "field": "over_code",
-    "head": "Ours / best other code",
+    "head": "Ours / best other rule",
     "format": ".2f",
     "interval": [
      "over_code_low",
@@ -508,7 +508,7 @@
    },
    {
     "field": "code_4",
-    "head": "Best other code, 1/4",
+    "head": "Best other rule, 1/4",
     "format": ".2f",
     "interval": [
      "code_4_low",
@@ -517,7 +517,7 @@
    },
    {
     "field": "code_2",
-    "head": "Best other code, 1/2",
+    "head": "Best other rule, 1/2",
     "format": ".2f",
     "interval": [
      "code_2_low",
@@ -560,7 +560,7 @@
    },
    {
     "field": "other",
-    "head": "Best other code",
+    "head": "Best other rule",
     "format": "sig3"
    },
    {
@@ -642,6 +642,25 @@
      "price_low",
      "price_high"
     ]
+   },
+   {
+    "field": "curve_ours",
+    "head": "Per block",
+    "format": "sig3"
+   },
+   {
+    "field": "curve_one",
+    "head": "One weight",
+    "format": "sig3"
+   },
+   {
+    "field": "curve",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "curve_low",
+     "curve_high"
+    ]
    }
   ],
   "rules_after": {
@@ -662,6 +681,14 @@
      "price_ours",
      "price_one",
      "price"
+    ]
+   },
+   {
+    "head": "Hilbert curve",
+    "columns": [
+     "curve_ours",
+     "curve_one",
+     "curve"
     ]
    }
   ],

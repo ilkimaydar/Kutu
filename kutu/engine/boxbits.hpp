@@ -524,7 +524,7 @@ struct BitIndex {
     std::vector<std::vector<Test>> TT; for (auto& q : Q) { std::vector<Test> t(4 * d); t.resize(make_tests(q, t.data())); TT.push_back(t); }
     std::vector<double> g1(L.P, 0), g2(L.P, 0);
 #pragma omp parallel
-    { std::vector<double> l1(L.P, 0), l2(L.P, 0); double pass[MAXT], cr[MAXT]; int pr[MAXT], wh[MAXT];
+    { double pass[MAXT], cr[MAXT]; int pr[MAXT], wh[MAXT];
 #pragma omp for schedule(static)
     for (size_t v = 0; v < L.blocks; v++) {
       for (auto& T : TT) {
@@ -537,10 +537,9 @@ struct BitIndex {
         if (zero > 1) continue;
         for (int i = 0; i < k; i++) { if (zero == 1 && i != zi) continue; double w = cr[i] * (zero ? all : all / pass[i]); if (o.alone && w > 0) for (int j = 0; j < k; j++) if (j != i && T[j].dim == T[i].dim && pass[j] > 1e-9) w /= pass[j]; (wh[i] ? W.n2 : W.n1)[v * L.P + pr[i]] += (float)w; }
       }
-      for (int p = 0; p < L.P; p++) { const float* f = &fr[(v * L.P + p) * 4]; double w1 = (f[1] - f[0]) / dw(p), w2 = (f[3] - f[2]) / dw(p); W.n1[v * L.P + p] /= Q.size(); W.n2[v * L.P + p] /= Q.size(); if (w1 > 0) l1[p] += W.n1[v * L.P + p] / w1; if (w2 > 0) l2[p] += W.n2[v * L.P + p] / w2; }
-    }
-#pragma omp critical
-    for (int p = 0; p < L.P; p++) { g1[p] += l1[p]; g2[p] += l2[p]; } }
+      for (int p = 0; p < L.P; p++) { W.n1[v * L.P + p] /= Q.size(); W.n2[v * L.P + p] /= Q.size(); }
+    } }
+    for (size_t v = 0; v < L.blocks; v++) for (int p = 0; p < L.P; p++) { const float* f = &fr[(v * L.P + p) * 4]; double w1 = (f[1] - f[0]) / dw(p), w2 = (f[3] - f[2]) / dw(p); if (w1 > 0) g1[p] += W.n1[v * L.P + p] / w1; if (w2 > 0) g2[p] += W.n2[v * L.P + p] / w2; }      // block after block, the same order for every number of threads
     W.w1.resize(L.blocks * L.P); W.w2.resize(L.blocks * L.P); W.g1.resize(L.P); W.g2.resize(L.P); for (int p = 0; p < L.P; p++) { W.g1[p] = g1[p] / L.blocks; W.g2[p] = g2[p] / L.blocks; }
 #pragma omp parallel for schedule(static)
     for (size_t v = 0; v < L.blocks; v++) for (int p = 0; p < L.P; p++) { const float* f = &fr[(v * L.P + p) * 4]; W.w1[v * L.P + p] = (float)((f[1] - f[0]) / dw(p)); W.w2[v * L.P + p] = (float)((f[3] - f[2]) / dw(p)); }
@@ -549,7 +548,7 @@ struct BitIndex {
   }
   std::vector<double> column_shares(const std::vector<Query>& Q, const std::vector<float>& dom, int rule) const {
     std::vector<double> e(2 * d, 0); if (rule) { AllocOpt o; Weights W = weights_raw(0, Q, dom, o); for (size_t v = 0; v < lv[0].blocks; v++) for (int p = 0; p < d; p++) { e[p] += W.n1[v * d + p]; e[d + p] += W.n2[v * d + p]; } if (rule == 1) for (int p = 0; p < d; p++) e[p] = e[d + p] = 0.5 * (e[p] + e[d + p]); return e; }
-    std::vector<double> pr(d, 0), sl(d, 0); std::mt19937_64 g(7); const int ns = 4000; std::vector<size_t> smp(ns); for (auto& x : smp) x = g() % n;
+    std::vector<double> pr(d, 0), sl(d, 0); std::mt19937_64 g(7); const int ns = 4000; std::vector<size_t> smp(ns); for (auto& x : smp) { x = g() % n; if (!perm.empty()) { const size_t s = x / BN * BN; size_t k = 0; while (perm[s + k] != x - s) k++; x = s + k; } }      // the same boxes, wherever a sorted coding has put them
     for (auto& q : Q) { Test T[MAXT]; int nt = make_tests(q, T); for (int j = 0; j < d; j++) { bool ask = false; int ok = 0; for (int i = 0; i < nt; i++) ask |= T[i].dim == j; if (!ask) continue; for (size_t x : smp) { bool y = true; for (int i = 0; i < nt; i++) if (T[i].dim == j) y &= exact_pass(rows.p + x * 2 * d, d, T + i, 1); ok += y; } pr[j]++; sl[j] += (double)ok / ns; } }
     std::vector<int> id(d); std::iota(id.begin(), id.end(), 0); for (int j = 0; j < d; j++) { if (pr[j] > 0) sl[j] /= pr[j]; pr[j] /= std::max<size_t>(1, Q.size()); } std::sort(id.begin(), id.end(), [&](int x, int y) { return pr[x] * (1 - sl[x]) > pr[y] * (1 - sl[y]); });
     double Pj = 1; for (int j : id) { e[j] = e[d + j] = std::sqrt(pr[j] * Pj); Pj *= 1 - pr[j] * (1 - sl[j]); } return e;
@@ -721,21 +720,21 @@ struct BitIndex {
     BitIndex J; J.d = d; J.dual = dual; J.whole = whole; J.same = same; J.rpp = rpp; const size_t B = lv[0].blocks, step = std::max<size_t>(1, (B + sample - 1) / sample); std::vector<size_t> pick; for (size_t v = 0; v < B; v += step) pick.push_back(v);
     J.n = (pick.size() - 1) * BN + std::min(n - pick.back() * BN, (size_t)BN); J.order.resize(J.n); std::iota(J.order.begin(), J.order.end(), 0u); J.rows.alloc(J.n * 2 * d);
 #pragma omp parallel for schedule(static)
-    for (size_t i = 0; i < pick.size(); i++) std::memcpy(J.rows.p + i * BN * 2 * d, rows.p + pick[i] * BN * 2 * d, std::min(n - pick[i] * BN, (size_t)BN) * 8 * d);
+    for (size_t i = 0; i < pick.size(); i++) { const size_t s = pick[i] * BN, m = std::min(n - s, (size_t)BN);      // the rows in the order of the packing, whatever a sorted coding has done to them before
+      if (perm.empty()) std::memcpy(J.rows.p + i * BN * 2 * d, rows.p + s * 2 * d, m * 8 * d); else for (size_t k = 0; k < m; k++) std::memcpy(J.rows.p + (i * BN + perm[s + k]) * 2 * d, rows.p + (s + k) * 2 * d, 8 * d); }
     J.shape(false); for (size_t L = 1; L < J.lv.size(); L++) J.code_equal((int)L, 8);
     static const double SM[] = {0.002, 0.005, 0.02, 0.05, 0.1}, EP[] = {0.02, 0.05, 0.2, 0.4, 0.8, 1.0}, PR[] = {0, 1e-5, 1e-4, 1e-3, 0.005, 0.02, 0.05, 0.1};
     std::vector<std::pair<double, Weights>> raw[2]; std::vector<double> col[2][3]; std::vector<std::vector<double>> memo;
-    auto cost = [&](double x, double eps, double pr, int back) { if (eps == 1 && !columns) x = 0.02; for (auto& m : memo) if (m[0] == x && m[1] == eps && m[2] == pr && m[4] == back) return m[3]; double c = 0;     // x: spread, or number of the column rule
+    auto cost = [&](double x, double eps, double pr, int back) { if (eps == 1 && !columns) x = 0.02; for (auto& m : memo) if (m[0] == x && m[1] == eps && m[2] == pr && m[4] == back) return m[3]; double c = 0; int64_t pages = 0, open = 0;      // whole numbers over both halves: a sum of fractions would depend on the threads, and with it the choice between two settings that are level; of two that are level the one tried first stays. x: spread, or number of the column rule
       for (int f = 0; f < 2; f++) { Weights W; if (columns) { auto& e = col[f][(int)x]; if (e.empty()) e = J.column_shares(H[f], dom, (int)x); W = J.column_weights(e, dom, pr); }
         else { size_t r = 0; while (r < raw[f].size() && raw[f][r].first != x) r++; if (r == raw[f].size()) { AllocOpt o; o.sm = x; raw[f].push_back({x, J.weights_raw(0, H[f], dom, o)}); } W = raw[f][r].second; if (back == 2 && col[f][0].empty()) col[f][0] = J.column_shares(H[f], dom, 0); J.mix(0, W, eps, pr, back, back == 2 ? col[f][0] : std::vector<double>()); }
-        J.code_priced(0, W, kind, 0, budget, bmax, ways); const std::vector<Query>& T = H[1 - f]; int64_t pages = 0, open = 0;      // whole numbers: a sum of fractions would depend on the threads, and with it the choice between two settings that are level
+        J.code_priced(0, W, kind, 0, budget, bmax, ways); const std::vector<Query>& T = H[1 - f];
 #pragma omp parallel reduction(+ : pages, open)
         { Answer an; Stats st;
 #pragma omp for schedule(dynamic, 1)
           for (size_t i = 0; i < T.size(); i++) J.search(T[i], an, st);
-          pages += (int64_t)st.pages; open += (int64_t)st.open; }
-        c += (double)pages + 1e-3 * (double)open; }
-      c /= Q.size(); memo.push_back({x, eps, pr, c, (double)back}); return c; };
+          pages += (int64_t)st.pages; open += (int64_t)st.open; } }
+      c = ((double)pages + 1e-3 * (double)open) / Q.size(); memo.push_back({x, eps, pr, c, (double)back}); return c; };
     if (columns) { best.held_default = best.held = cost(0, 0, 0, 0); for (int k = 0; k < 3; k++) for (double x : PR) { double c = cost(k, 0, x, 0); if (c < best.held) { best.held = c; best.rule = k; best.prior = x; } }
       const double lim = best.held * (1 + premium) + 1e-12; for (double x : PR) if (x > best.prior && cost(best.rule, 0, x, 0) <= lim) best.prior = x; best.held = cost(best.rule, 0, best.prior, 0); best.tried = (int)memo.size(); return best; }
     best.held_default = best.held = cost(best.sm, best.eps, best.prior, 0);

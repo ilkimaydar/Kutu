@@ -25,6 +25,12 @@ code/later_runs/kit/pagestore.hpp	aaeed229c06c7d4adbb62afa3d78c0d2d72239901879df
 code/later_runs/kit/zonemap.cpp	73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52	words replaced in comments and texts, the program is the same
 code/later_runs/merge_r1.py	eca2de6f7e62580fd51efc91e54063e4389912c870c372b1c557b718b91f488b	changed: folders in a fixed order, not in that of the file system; folder of this repository; the same; the same
 code/later_runs/merge_r2.py	23b101e8cd542339471abad4df07e5dcd631d269752e58c4df7888265ff7300d	changed: folder of this repository; the same; the same
+code/later_runs/merge_s2.py	05402de7fb71be1c3f1686c49ad898fb6129328d7ae3cf1af034df1c6b140bd5	changed: folder of this repository; the same
+code/later_runs/same_index/PLAN_S2c.md	b6b03c32b5759b24a188fe90101828d6ea0a89d3e67f04d2280ed8abd6451916	words replaced in comments and texts, the program is the same
+code/later_runs/same_index/PLAN_S2x.md	f2e46e129d677e217334324c34894945dd17f43e34cb5bdfa35a36a403de2d14	words replaced in comments and texts, the program is the same
+code/later_runs/same_index/PLAN_S2y.md	6897767e04b68072c8e99e9342798e528f2b1da9b9bfda17a9c2d5546d41a5a8	words replaced in comments and texts, the program is the same
+code/later_runs/same_index/bbcli.cpp	1aefc6325f29af9944c780dcdaaf0c50a81f21055b4839522a0585d03897eb08	changed: words of a comment
+code/later_runs/same_index/bbcli_r.cpp	bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696	changed: words of a comment
 code/prep.py	505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc	words replaced in comments and texts, the program is the same
 code/prep_gulls.py	0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3	changed: several tries for the download; the same; the three functions that it needs stand in gulls.py; the same
 code/running_case/case.cpp	80ffa4e6ad5c50cb523c78a3c81d3349e7cf14c1410200f18d079a20334a8fd4	words replaced in comments and texts, the program is the same

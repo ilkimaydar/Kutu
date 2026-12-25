@@ -61,6 +61,24 @@
    "what": "the indexes without codes with memory for three quarters and for all of the packed gull tracks (two processors of another machine)",
    "command": "cp -r code work; cp -r code/later_runs/* work/; cp code/later_runs/runr_r5c.py work/runr.py; cd work; bash goR.sh gulls \"full:gull_f\" 23",
    "minutes": 0.5
+  },
+  {
+   "name": "S2c",
+   "what": "blocks along a curve with the count per block alone, without the sorted side (engine of the first runs)",
+   "command": "cp -r code work; cp code/later_runs/same_index/runs_s2c.py work/runs.py; cp code/later_runs/same_index/before_s2c.json work/before.json; cd work; bash goS.sh gulls,ais,gbif \"hilbert:gull_f,hilbert:gull_g,hilbert:gull_h,hilbert:ais9,hilbert:ais9s,thin:gbif8:3,hilbert:gbif8,hilbert:ais_tw17\" 40",
+   "minutes": 10.8
+  },
+  {
+   "name": "S2x",
+   "what": "the counts again with an engine that builds the same index in every run",
+   "command": "cp -r code work; cp code/later_runs/same_index/boxbits.hpp code/later_runs/same_index/bbcli_r.cpp code/later_runs/same_index/goX.sh work/; cp code/later_runs/same_index/runs_s2x.py work/runs.py; cp code/later_runs/same_index/before_s2x.json work/before.json; cd work; bash goX.sh gulls,ais,gbif \"again:gull_f,rest:gull_f,again:gull_g,again:gull_h,again:ais9,again:ais9s,again:ais_tw17,dims2:ais9,cache:ais9,cache:ais9s,thin:gbif8:3,again:gbif8,growth2:gull_f,threads:gull_f,threads:ais9,rest:ais9,rest:ais9s,rest:ais_tw17,rest:gull_g,rest:gull_h\" 38",
+   "minutes": 31.7
+  },
+  {
+   "name": "S2y",
+   "what": "the same, every rule starting from the same order of the rows; forwards and in the opposite order",
+   "command": "cp -r code work; cp code/later_runs/same_index/boxbits.hpp code/later_runs/same_index/bbcli.cpp work/; cp code/later_runs/same_index/runs_s2y.py work/runs.py; cp code/later_runs/same_index/before_s2y.json work/before.json; cd work; bash goS.sh gulls,ais,gbif \"again:ais9,again:ais9s,again:ais_tw17,thin:gbif8:3,again:gbif8,again:gull_f,again:gull_g,again:gull_h,turned:gull_f,turned:ais_tw17,turned:ais9\" 30",
+   "minutes": 11.3
   }
  ]
 }
