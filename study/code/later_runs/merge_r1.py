@@ -5,7 +5,7 @@ import json, os, sys
 import numpy as np
 SH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "results"); OUT = sys.argv[1]; NEW = {}
 for d in sys.argv[2:]:
-    for top, _, fs in os.walk(d):
+    for top, _, fs in sorted(os.walk(d), reverse=True):
         if "result.json" in fs and "per_query.npz" in fs:
             J = json.load(open(os.path.join(top, "result.json"))); z = np.load(os.path.join(top, "per_query.npz"))
             if "from_S" in J: [NEW.__setitem__(s, (J, z)) for s in J["sets"]]

@@ -1,5 +1,5 @@
 file	sha256 of the file as it was used	difference
-DATA_SOURCES.md	fafe6e9247d4cd3f0ff4c8c1a2194cf9deead10e7e56597c38089accd1788731	words replaced in comments and texts, the program is the same
+DATA_SOURCES.md	fafe6e9247d4cd3f0ff4c8c1a2194cf9deead10e7e56597c38089accd1788731	changed: a limit of the source, read on 25 December 2026
 README.md	1cd78f060e2668f2fa38e9142920156aa8e8b37899c71e310dfa10de79220ef2	front page of the experiments, written for the public repository
 code/PLAN_SHORT.md	afdd937edbdaca42def4300830dae705e413e32325beb2fe9c1586b8576f219f	words replaced in comments and texts, the program is the same
 code/bbcli.cpp	1115312abd4db515115e2e7f6af60c9f08c767993daae391aac9a6cfa912bf25	changed: words of a comment
@@ -16,13 +16,13 @@ code/later_runs/PLAN_R5.md	0e5f2fa92d13852522ffd68b819b72aa72957d04645809abab73e
 code/later_runs/PLAN_R5b.md	a83772e38187517a27cb91a77e871609da16c704e1dbaf331d6e1c82a42f0246	words replaced in comments and texts, the program is the same
 code/later_runs/PLAN_R5c.md	adfc2dafc9ec08881f4b358000bdc38e9b19a465d3d5bd8bb21c610fb3fe133e	words replaced in comments and texts, the program is the same
 code/later_runs/bbcli.cpp	bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696	changed: words of a comment
-code/later_runs/eval_r1.py	2af29c4a160ac1e68c7ad7d10780ee273c0b5020861dce4665f2a6cbb555fd76	changed: folder of this repository; the same; the same
+code/later_runs/eval_r1.py	2af29c4a160ac1e68c7ad7d10780ee273c0b5020861dce4665f2a6cbb555fd76	changed: folders in a fixed order, not in that of the file system; folder of this repository; the same; the same
 code/later_runs/eval_short_r.py	0a78671418c9864d0d1b76e3e7817320c1bbdd8fb386699ec82ccd648c2eb8a4	words replaced in comments and texts, the program is the same
 code/later_runs/keys_short_r.py	7a826baed2c31fe92c0f85e9d3dff9e18b9827a076859d90c5241f8a5f366b49	changed: folder of this repository
 code/later_runs/kit/pagedtree.hpp	534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4	words replaced in comments and texts, the program is the same
 code/later_runs/kit/pagestore.hpp	aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3	words replaced in comments and texts, the program is the same
 code/later_runs/kit/zonemap.cpp	73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52	words replaced in comments and texts, the program is the same
-code/later_runs/merge_r1.py	eca2de6f7e62580fd51efc91e54063e4389912c870c372b1c557b718b91f488b	changed: folder of this repository; the same; the same
+code/later_runs/merge_r1.py	eca2de6f7e62580fd51efc91e54063e4389912c870c372b1c557b718b91f488b	changed: folders in a fixed order, not in that of the file system; folder of this repository; the same; the same
 code/later_runs/merge_r2.py	23b101e8cd542339471abad4df07e5dcd631d269752e58c4df7888265ff7300d	changed: folder of this repository; the same; the same
 code/prep.py	505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc	words replaced in comments and texts, the program is the same
 code/prep_gulls.py	0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3	changed: several tries for the download; the same; the three functions that it needs stand in gulls.py; the same
