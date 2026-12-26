@@ -1,0 +1,31 @@
+{
+"run": "BOX-S1a_counts_requests, rows of our index along the curve; unchanged in BOX-S2b_repeatable and BOX-S2c_packing_order",
+"n": 10187267,
+"sha256": "089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560",
+"sha256_train": "a4de2958792cdd5b715add2095154593193ab495010237ea5ae94d09973bb8b5",
+"sha256_test": "e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12",
+"rows": [
+"H:auto:46:b",
+"H:auto:23:b"
+],
+"arrays": {
+"gbif8|H:auto:46:b|fpages": "0451241afb62ef78e9a4ec29144530ef8197ebc3018c59032ea7bb671c4089f4",
+"gbif8|H:auto:46:b|rpages": "d859b98947bcbac2a034f61de3e12f95a42a52b51218106b2a064faa6ac3cf62",
+"gbif8|H:auto:46:b|rjoined": "c7dd461a719f587e060d64d9a63f1b554c659d6fd3a28b3641cb03676bb3b853",
+"gbif8|H:auto:46:b|rnear": "8976a7df140e3278349606980a2402f211fc0ab355f6db2476689b339b3bfbd3",
+"gbif8|H:auto:46:b|cpages": "d197e9e4148c3af153459a0ad468d29c0a98ba5529976d0287f2cfb9807f47d2",
+"gbif8|H:auto:46:b|cjoined": "69749a7f11608dd48d481ce9f6ab954cdd49b6a3ef137f62910703088f4e5956",
+"gbif8|H:auto:46:b|cnear": "37510c05e53b8d42968788fd8e5d997c0172cab6c8544128de871417e380042a",
+"gbif8|H:auto:46:b|fetch": "655a2ffe6457a47c19ec4e5a47be0fa00bd2df7710e553a6fb0de822d83038e5",
+"gbif8|H:auto:46:b|fnear": "a7afd32ce84a2d9df286265cd1368ba786f4a5f762d6fc3b33661f0d70df6297",
+"gbif8|H:auto:23:b|fpages": "cf9e58c74ca47d000e5b545b32ce064e4f5fd99b4ab118b91d6f55f25876d8d1",
+"gbif8|H:auto:23:b|rpages": "05f29b4400f55d7f03351bed48cd6af68975b6d802a7020a8b92324e197f18e6",
+"gbif8|H:auto:23:b|rjoined": "33346daec6f23e42ac9a2895052a0c605916205e4edf25e6dd3f5096f8695003",
+"gbif8|H:auto:23:b|rnear": "71019211b6ef5b75c5ee488c82f88b3402051d4c5697001432103d3bcedddc54",
+"gbif8|H:auto:23:b|cpages": "2c7057bcd15a0b27f6f1fafbd73147c8276aa1742a7b6e65ceec5e0a9d42f0a5",
+"gbif8|H:auto:23:b|cjoined": "a410fc1c6a988e52188cea29ca299a43dc433f47ab3841dcb9edff83f32122dc",
+"gbif8|H:auto:23:b|cnear": "5bdc5a8a5cb9c3d4192d8c8b830aaa218429be28975e278579a07bdaaa2953a1",
+"gbif8|H:auto:23:b|fetch": "28d8b62221569448549c7851746cf79821a177bb09bffc38c0618055cfd1ea86",
+"gbif8|H:auto:23:b|fnear": "6e59e97fce516366b3cf9e82a856e9f911a992b067c4d1a87c403c2d6755550e"
+}
+}

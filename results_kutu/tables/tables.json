@@ -76,7 +76,7 @@
    },
    {
     "field": "blocks",
-    "head": "Query blocks",
+    "head": "Qd-tree",
     "format": ",sig3"
    },
    {
@@ -116,6 +116,24 @@
      "over_bare_low",
      "over_bare_high"
     ]
+   },
+   {
+    "field": "curve_code",
+    "head": "Best other rule",
+    "format": ".2f",
+    "interval": [
+     "curve_code_low",
+     "curve_code_high"
+    ]
+   },
+   {
+    "field": "curve_bare",
+    "head": "No codes",
+    "format": ".2f",
+    "interval": [
+     "curve_bare_low",
+     "curve_bare_high"
+    ]
    }
   ],
   "rules_after": {
@@ -145,10 +163,17 @@
     ]
    },
    {
-    "head": "Ours by price / other, 95% interval",
+    "head": "Ours by price / other",
     "columns": [
      "over_code",
      "over_bare"
+    ]
+   },
+   {
+    "head": "Ours along the curve / other",
+    "columns": [
+     "curve_code",
+     "curve_bare"
     ]
    }
   ],
@@ -451,7 +476,7 @@
    },
    {
     "field": "blocks",
-    "head": "Query blocks",
+    "head": "Qd-tree",
     "format": "sig3"
    },
    {
@@ -693,6 +718,248 @@
    }
   ],
   "title": "what a count for every block adds to one weight per dimension: pages per counting query on the same blocks"
+ },
+ {
+  "name": "S second",
+  "source": "S_second.csv",
+  "columns": [
+   {
+    "field": "sample",
+    "head": "Requests",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Mem."
+   },
+   {
+    "field": "code",
+    "head": "One weight",
+    "format": ",sig3"
+   },
+   {
+    "field": "crtree",
+    "head": "CR-tree",
+    "format": ",sig3"
+   },
+   {
+    "field": "blocks",
+    "head": "Qd-tree",
+    "format": ",sig3"
+   },
+   {
+    "field": "zonemaps",
+    "head": "Zone maps",
+    "format": ",sig3"
+   },
+   {
+    "field": "bare",
+    "head": "No codes",
+    "format": ",sig3"
+   },
+   {
+    "field": "ours",
+    "head": "Price",
+    "format": ",sig3"
+   },
+   {
+    "field": "hilbert",
+    "head": "Curve",
+    "format": ",sig3"
+   },
+   {
+    "field": "over_code",
+    "head": "Best other rule",
+    "format": ".2f",
+    "interval": [
+     "over_code_low",
+     "over_code_high"
+    ]
+   },
+   {
+    "field": "over_bare",
+    "head": "No codes",
+    "format": ".2f",
+    "interval": [
+     "over_bare_low",
+     "over_bare_high"
+    ]
+   },
+   {
+    "field": "curve_code",
+    "head": "Best other rule",
+    "format": ".2f",
+    "interval": [
+     "curve_code_low",
+     "curve_code_high"
+    ]
+   },
+   {
+    "field": "curve_bare",
+    "head": "No codes",
+    "format": ".2f",
+    "interval": [
+     "curve_bare_low",
+     "curve_bare_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "sample"
+  },
+  "groups": [
+   {
+    "head": "Published indexes",
+    "columns": [
+     "crtree",
+     "blocks",
+     "zonemaps"
+    ]
+   },
+   {
+    "head": "Ours, by",
+    "columns": [
+     "ours",
+     "hilbert"
+    ]
+   },
+   {
+    "head": "Ours by price / other",
+    "columns": [
+     "over_code",
+     "over_bare"
+    ]
+   },
+   {
+    "head": "Ours along the curve / other",
+    "columns": [
+     "curve_code",
+     "curve_bare"
+    ]
+   }
+  ],
+  "title": "a second sample of GBIF requests, drawn at random: pages per counting request, and ratios with intervals"
+ },
+ {
+  "name": "S known",
+  "source": "S_known.csv",
+  "columns": [
+   {
+    "field": "records",
+    "head": "Records",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Mem."
+   },
+   {
+    "field": "code",
+    "head": "One weight",
+    "format": ",sig3"
+   },
+   {
+    "field": "crtree",
+    "head": "CR-tree",
+    "format": ",sig3"
+   },
+   {
+    "field": "blocks",
+    "head": "Qd-tree",
+    "format": ",sig3"
+   },
+   {
+    "field": "zonemaps",
+    "head": "Zone maps",
+    "format": ",sig3"
+   },
+   {
+    "field": "bare",
+    "head": "No codes",
+    "format": ",sig3"
+   },
+   {
+    "field": "ours",
+    "head": "Price",
+    "format": ",sig3"
+   },
+   {
+    "field": "hilbert",
+    "head": "Curve",
+    "format": ",sig3"
+   },
+   {
+    "field": "over_code",
+    "head": "Best other rule",
+    "format": ".2f",
+    "interval": [
+     "over_code_low",
+     "over_code_high"
+    ]
+   },
+   {
+    "field": "over_bare",
+    "head": "No codes",
+    "format": ".2f",
+    "interval": [
+     "over_bare_low",
+     "over_bare_high"
+    ]
+   },
+   {
+    "field": "curve_code",
+    "head": "Best other rule",
+    "format": ".2f",
+    "interval": [
+     "curve_code_low",
+     "curve_code_high"
+    ]
+   },
+   {
+    "field": "curve_bare",
+    "head": "No codes",
+    "format": ".2f",
+    "interval": [
+     "curve_bare_low",
+     "curve_bare_high"
+    ]
+   }
+  ],
+  "rules_after": {
+   "field": "records"
+  },
+  "groups": [
+   {
+    "head": "Published indexes",
+    "columns": [
+     "crtree",
+     "blocks",
+     "zonemaps"
+    ]
+   },
+   {
+    "head": "Ours, by",
+    "columns": [
+     "ours",
+     "hilbert"
+    ]
+   },
+   {
+    "head": "Ours by price / other",
+    "columns": [
+     "over_code",
+     "over_bare"
+    ]
+   },
+   {
+    "head": "Ours along the curve / other",
+    "columns": [
+     "curve_code",
+     "curve_bare"
+    ]
+   }
+  ],
+  "title": "what the marks for a missing value cost on the GBIF records: pages per counting request, and ratios with intervals"
  },
  {
   "name": "milliseconds per counting query from a cold disk, memory about half of the packed size",

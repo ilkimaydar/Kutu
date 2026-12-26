@@ -1,0 +1,27 @@
+{
+ "gbifK": {
+  "L": 92.42,
+  "S4": 23,
+  "S2": 46,
+  "bare": {
+   "46": {
+    "tree": "R:packed:64:6.281",
+    "zone": ""
+   },
+   "23": {
+    "tree": "R:packed:64:3.423",
+    "zone": ""
+   }
+  },
+  "memory": {
+   "46": 6.476,
+   "23": 3.618
+  },
+  "sha256": "475f2f04372f6cd542e2c1787c6c18ebcdd50027a482cc9cb76a0a4f9003c912",
+  "sha256_test": "e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12",
+  "n": 9334254,
+  "d": 8,
+  "test": 983,
+  "note": "memory of our index by price on these records, BOX-S4_known_values; checksum of the records from the same run"
+ }
+}

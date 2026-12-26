@@ -1,0 +1,17 @@
+{
+ "what": "bytes per box of our index by price (P:auto) on gbifA in BOX-S3_second_sample: the memory of the indexes without codes",
+ "result_json_sha256": "c8fd9de89de42eaf0c16896a9743236f6b71b0b8aa98d2178ec822fc6f283e4b",
+ "mem": {
+  "gbifA": {
+   "46": 6.517,
+   "23": 3.622,
+   "12": 2.267
+  }
+ },
+ "same": {
+  "n": 10187267,
+  "sha256": "089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560",
+  "sha256_train": "627c222913d74186763dd7bf61c5c52c69856b6d66481f44c55173ec35348f51",
+  "sha256_test": "2d5befe294dd88219f0670fb2da46d9ffda8631d49c40c6c958f946d88446eff"
+ }
+}

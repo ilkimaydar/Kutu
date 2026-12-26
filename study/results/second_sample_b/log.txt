@@ -1,0 +1,369 @@
+##### cell 1
+{
+ "job": "BOX-S3b_whole",
+ "archive_sha256": "b5c460551e1a804193821f1462848537fe8a74a72fd695a7394538063ccce9a1",
+ "started_utc": "2026-12-26T02:28:20Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[    0.0] CPU(s):                                  8
+[    0.0] Model name:                              AMD EPYC 7B12
+[    0.0] L2 cache:                                2 MiB (4 instances)
+[    0.0] L3 cache:                                16 MiB (1 instance)
+[    0.0] Mem:              50           1          47           0           2          49
+[    0.0] overlay         226G   92M  226G   1% /
+[    0.1] g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[    0.1] 29f75fe35bd87ee086f62483918ea56a23f97738e9c1fc2342fe180d2614e0ff  boxbits.hpp
+[    0.1] 1aefc6325f29af9944c780dcdaaf0c50a81f21055b4839522a0585d03897eb08  bbcli.cpp
+[    0.1] 0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+[    0.1] 2281654aaa20d2a33241158f081c03f1ca961164ad48e305e2c5d73b44c5cb74  r/boxbits.hpp
+[    0.1] bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696  r/bbcli.cpp
+[    0.1] 7d0900ccca482c815438cbfe5c08991a43d4a6a9fa5edff16a59313aa8106ab9  r/kit/columnar.hpp
+[    0.1] ce9bc3d22f28e576e23657d8531bbfe78abf5c7a76f0428d747e3694da0317ef  r/kit/core.hpp
+[    0.1] 15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60cc189  r/kit/grid2l.cpp
+[    0.1] 09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b  r/kit/hint.cpp
+[    0.1] 32a68e76c0ec049b06e65d30cb54f1b44a1bec409f875d1ab596e0c44e7a70b6  r/kit/kernels.hpp
+[    0.1] 21423aff8fd65c04bf677a2226f8297eb971e4a46349eded3e120711416b0b35  r/kit/packers.hpp
+[    0.1] 534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4  r/kit/pagedtree.hpp
+[    0.1] aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3  r/kit/pagestore.hpp
+[    0.1] fce124047c4eecaeb53f34b3bca06b2a8f806f3b37a0f6fff7853f1d6a8a983b  r/kit/registry.cpp
+[    0.1] 9ad331058235c5af44f704bc2ed69d6ebf785d168a01ab15d2af5dea23243894  r/kit/scan.cpp
+[    0.1] 1ac086178880c9d47cd10a57a484ff56469e0c895f9bb2207dbd6870e4650161  r/kit/trees.cpp
+[    0.1] 73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52  r/kit/zonemap.cpp
+[    0.1] fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+[    0.1] 9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+[    0.1] 2c103667f296b6e3401b5eccfc907353189064d45d1eba3ef48fe0cc5a214f0a  prep.py
+[    0.1] 719133d955e90ef072f23b0a83b285dcdf92bfbf7d8d6b3fdea289d989d37581  runs3.py
+[    0.1] ab3070540b7ea5bbdb721404c7fe864b44e5fe9f21a5fb8e90dac55ccac522a6  second.py
+[    0.1] 7982f17842ce605af60ee9bd6bd83c95242cd200dca4e1e9c5d4163b5d7877d3  PLAN_S3.md
+[    0.1] f3546342e2b297959fc03b153ef3c547ce9b8ea62aff5eb2bd5b5181f8c63ab6  goS3.sh
+[    0.1] 8392b71ca2bf9512c07d50c7c02856622f9382abfaa60b505bd283e62c59d646  control.json
+[    0.1] 50798a3242dfa5eb251827d29e4d6df3bbd016478425d0e7929326e774eba8a7  mem.json
+[    0.1] 3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+[    0.1] 3bff50716cd0679a87a025a6d64d4a9e19f6340b613e5c7afe3559c7f871ed76  requests_1.json.xz
+[    0.1] 9bb70c784f2942dda704a4a6c9592033c792f2e013aa5309fd182172733d335f  requests_2.json.xz
+[    0.1] start 02:28:20Z
+[    0.1] == prep gbif 02:28:20Z
+[    8.7] [    8.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004961
+[    8.7]             3903503 bytes, sha256 05ac79898d4bbc0d0e33e7080a83857f2447dd00a1e0353d7177bd3905a1e82a, 2.1 s
+[    9.5] [    9.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004330
+[    9.5]             18120894 bytes, sha256 c4150c848f3c4211f706bcf71203fcd973016cb11c3548a43abefe9b3f1d2165, 2.8 s
+[    9.5] [    9.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007092
+[    9.5]             17875753 bytes, sha256 fa876934bbfddfb871a2a3fab4ce75ed6914748314d14f80ce544e25da380c81, 2.9 s
+[   10.4] [   10.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001124
+[   10.4]             38339425 bytes, sha256 1879e8f27d3faf3730884637bac5b4074a59bf95ce2949d64cb0a70428d99e06, 3.8 s
+[   11.0] [   10.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000276
+[   11.0]             38572101 bytes, sha256 95b83dc89e3c87c5f51ef56bbc64e60cc888f911b8a66dc8f951831450cbdd53, 2.3 s
+[   11.2] [   10.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000320
+[   11.2]             30765214 bytes, sha256 1281a63f0335fec68e578227183fbbc47bddc50becae82fb96b538e592ac0092, 1.7 s
+[   11.5] [   11.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007732
+[   11.5]             17661613 bytes, sha256 062121f3037c56d93f2454cb8cc0f27156c32a275d78afc3c4f761a91fc0637c, 1.1 s
+[   11.9] [   11.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003215
+[   11.9]             45215313 bytes, sha256 ae503d5439f9c7a00e26a7316b01eea6bfdca5e93270e087dac198ed9009ef62, 2.3 s
+[   12.9] [   12.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008806
+[   12.9]             34616586 bytes, sha256 35990bd446096521317fb094d711c2f62f75b13952f68474c6b10ca3504781d1, 1.9 s
+[   13.4] [   13.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000138
+[   13.4]             40699441 bytes, sha256 a0707a108f93030e17a0d9df9b9e487c9c0bd8f8199f0128c592f500a5a4d0e3, 2.2 s
+[   13.9] [   13.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000554
+[   13.9]             40442229 bytes, sha256 70623579d4c96ca26f61b339a7bc2961fba50eed3eb4d85d13077087f61b3c27, 2.3 s
+[   14.1] [   13.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008000
+[   14.1]             16832621 bytes, sha256 f95ea2ee540e4786e3c22c52cccf466d9389f1bf81da4b42beb2931989b2d7f1, 1.2 s
+[   14.2] [   13.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002797
+[   14.2]             41492038 bytes, sha256 c575976cde1e5ed5a1d95e7ea2d1eb13ab2c4daf8693af0e83b0ee9546687b0f, 2.3 s
+[   14.8] [   14.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004361
+[   14.8]             26929553 bytes, sha256 e42a351433c6db433841d8738347af330df65074db264be7d9184e92d957cb52, 1.4 s
+[   15.3] [   14.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009227
+[   15.3]             24714901 bytes, sha256 6cf0ef6c976aa62d1843b27a46ec6d08717a0a6403c777084800e1e1e1e1fcbb, 1.4 s
+[   15.3] [   14.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007756
+[   15.3]             17647306 bytes, sha256 351445ef570dc9407e1daaa3fb073ae58490b7304c3edc6daa74097e1ed6b51a, 1.1 s
+[   15.7] [   15.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004226
+[   15.7]             4208834 bytes, sha256 ca56ca5a22fdaf85c9d6422cf99db2c7b62b9b081668c8d5315d718e110de4e0, 0.5 s
+[   16.7] [   16.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008947
+[   16.7]             48622162 bytes, sha256 ff3bbf0ea64c3403a87e69799b4cb40236c42b94a77770840ec1d25fcf216a28, 2.7 s
+[   16.9] [   16.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003951
+[   16.9]             22395767 bytes, sha256 77b9ec8ff38db8e7b82f129d03d8978f139eb8b9f40734d17ab6ed7508f98b11, 1.2 s
+[   17.0] [   16.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002673
+[   17.0]             41665019 bytes, sha256 507cb8b3724fd20bf17166b2043c8c9f0fd347d7b0b3053ae1819652390b688f, 2.2 s
+[   17.2] [   16.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008955
+[   17.2]             1411878 bytes, sha256 3111fdb4f18cb4bdc05f6e2d5effbf93a731957ea83fb45209cd148911b23e4c, 0.2 s
+[   17.6] [   17.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004339
+[   17.6]             5158979 bytes, sha256 31aa43a3ba05d4984e9a40ca793c88071b0faae192a4eb2a09c16d09b787da9c, 0.4 s
+[   17.6] [   17.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000754
+[   17.6]             43408457 bytes, sha256 d89aa716194d6c915368f570fed54d6ef2b49806144f6b79d12609c0b8998ee2, 2.4 s
+[   17.7] [   17.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007600
+[   17.7]             17718689 bytes, sha256 3fbd20c47c06137c882b5e1be8d3455d514338735a46efe54849304972161cae, 1.0 s
+[   17.9] [   17.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009848
+[   17.9]             3431276 bytes, sha256 d366a9c32643d6d7a65f366b69cd99d36540f9fd8ffee78af9b9589bbbd3f016, 0.3 s
+[   18.7] [   18.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007182
+[   18.7]             17720213 bytes, sha256 93983d63cc8af18b7479e12570ec98f8c54596d4f59d1126ddb07890e9c7ab81, 1.0 s
+[   19.2] [   18.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000571
+[   19.2]             42646407 bytes, sha256 ce737c2203528a520a2ee53b6ff3a01a74f2baf744f9dc28cdff342df5398ed3, 2.2 s
+[   21.3] [   20.8 s]   g_001124.parquet: 538713 records, total 538713
+[   21.9] [   21.5 s]   g_007092.parquet: 148306 records, total 687019
+[   22.3] [   21.9 s]   g_004330.parquet: 425850 records, total 1112869
+[   22.5] [   22.1 s]   g_004961.parquet: 172878 records, total 1285747
+[   23.9] [   23.4 s]   g_000276.parquet: 580434 records, total 1866181
+[   24.8] [   24.4 s]   g_000320.parquet: 429172 records, total 2295353
+[   26.3] [   25.9 s]   g_003215.parquet: 608913 records, total 2904266
+[   26.8] [   26.4 s]   g_007732.parquet: 145365 records, total 3049631
+[   27.2] [   26.7 s]   g_008806.parquet: 390619 records, total 3440250
+[   28.5] [   28.0 s]   g_000138.parquet: 546773 records, total 3987023
+[   29.9] [   29.5 s]   g_000554.parquet: 594697 records, total 4581720
+[   31.3] [   30.9 s]   g_002797.parquet: 579694 records, total 5161414
+[   31.7] [   31.2 s]   g_008000.parquet: 424179 records, total 5585593
+[   32.1] [   31.7 s]   g_004361.parquet: 493995 records, total 6079588
+[   32.6] [   32.2 s]   g_009227.parquet: 376724 records, total 6456312
+[   34.0] [   33.6 s]   g_008947.parquet: 866596 records, total 7322908
+[   35.0] [   34.6 s]   g_007756.parquet: 145232 records, total 7468140
+[   37.3] [   36.9 s]   g_002673.parquet: 562001 records, total 8030141
+[   39.7] [   39.3 s]   g_000754.parquet: 596329 records, total 8626470
+[   39.9] [   39.5 s]   g_004226.parquet: 123065 records, total 8749535
+[   41.1] [   40.7 s]   g_003951.parquet: 350428 records, total 9099963
+[   42.0] [   41.6 s]   g_007600.parquet: 146142 records, total 9246105
+[   42.1] [   41.7 s]   g_008955.parquet: 27059 records, total 9273164
+[   44.9] [   44.4 s]   g_000571.parquet: 594829 records, total 9867993
+[   45.1] [   44.7 s]   g_004339.parquet: 72848 records, total 9940841
+[   46.0] [   45.6 s]   g_007182.parquet: 146066 records, total 10086907
+[   46.2] [   45.7 s]   g_009848.parquet: 100360 records, total 10187267
+[   48.5] frozen list: 4212 requests, 2015-02-10T13:04:13 to 2026-12-23T23:38:45
+[  108.8] gbif8 n 10187267 d 8 train 1264 test 2948 groups in test 47 cold 120 limits of the test part known from training 0.2782 sha256 089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560 108 s
+[  108.8]    dimensions: lon, lat, date, month whole x1, elevation, depth, uncertainty, taxon
+[  110.2] taxa of our records: 144660 | requests: {"logged": {"taxon: path": 4674, "taxon: absent": 2067, "no taxon": 408, "taxon: list": 445, "taxon: name": 1, "used": 5528}, "asked": {"taxon: absent": 1992, "taxon: path": 3671, "taxon: list": 964, "no taxon": 751, "taxon: name": 1, "used": 5387}, "before": {"taxon: path": 2523, "taxon: absent": 3207, "no taxon": 335, "taxon: list": 206, "taxon: name": 1, "used": 3065}}
+[  132.4] gbifA log 5528 2024-12-01T00:05 to 2025-11-30T22:58 | test 5387 2025-12-01T03:06 to 2026-11-30T21:46 | weeks 53 | test requests whose box was logged 289 | that came before in the test 293
+[  145.5] gbifB log 3065 2023-12-01T00:25 to 2024-11-30T23:51 | test 5528 2024-12-01T00:05 to 2025-11-30T22:58 | weeks 53 | test requests whose box was logged 222 | that came before in the test 241
+[  145.8] checks 2118404  failures 0  open boxes 2849254  decided without exact values 1737724
+[  145.8] indexes with sorted blocks: 46
+[  145.8] certificate: open sides 3652775, lower bound 1001613 over all codes, in all runs
+[  145.8] RESULT: PASS
+[  145.8] == count 02:30:46Z
+[  146.0] [   146 s] == control:gbif8 2254 s left
+[  156.1] [   156 s]     x_gbif8 | tuned Hauto64: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 25.857 (start 26.132), 24 choices tried
+[  167.1] [   167 s] x_gbif8      H:auto:46:b              bits 45.82 bytes 6.505 dir 0.543 open 920.06 pages 249.18 near 31.138 rows 125.78 cols 72.804 s 8.3 cols; pages per logged query: rows 135.587, columns 64.082 wrong 0
+[  178.4] [   179 s] x_gbif8      H:auto:23:b              bits 22.99 bytes 3.651 dir 0.543 open 5721.8 pages 711.88 near 56.556 rows 282.4 cols 194.82 s 0.671 cols; pages per logged query: rows 210.037, columns 131.491 wrong 0
+[  178.4] [   179 s]    x_gbif8: 2 methods, 32 s
+[  178.4] [   179 s] CHECK control: same records and requests as in the manuscript: {'n': True, 'sha256': True, 'sha256_train': True, 'sha256_test': True} | stored rows of our index: 18 of 18 arrays equal PASS
+[  178.4] [   179 s] == whole:gbifA 2221 s left
+[  261.8] [   262 s]     wPauto_gbifA | price at 46 bits in the Hilbert order: 1.314e-06
+[  284.7] [   285 s]     wPauto_gbifA | tuned P1.31376e-06auto46: rule 0 sm 0.002 eps 1 prior 0.02, held-out pages 26.025 (start 25.914), 50 choices tried
+[  314.8] [   315 s] wPauto_gbifA P:auto:46:b              bits 45.95 bytes 6.521 dir 0.543 open 559.16 pages 240.66 near 37.652 rows 132.69 cols 82.034 s 21.548 cols; pages per logged query: rows 142.321, columns 82.257 wrong 0
+[  317.5] [   318 s]     wPauto_gbifA | price at 23 bits in the Hilbert order: 3.494e-05
+[  345.6] [   346 s]     wPauto_gbifA | tuned P3.49384e-05auto23: rule 0 sm 0.002 eps 0.05 prior 0.001, held-out pages 40.806 (start 54.867), 40 choices tried
+[  384.7] [   385 s] wPauto_gbifA P:auto:23:b              bits 22.95 bytes 3.646 dir 0.543 open 6168.8 pages 743.24 near 68.956 rows 337.54 cols 184.47 s 26.676 cols; pages per logged query: rows 245.747, columns 149.912 wrong 0
+[  387.4] [   388 s]     wPauto_gbifA | price at 12 bits in the Hilbert order: 0.0002075
+[  406.8] [   407 s]     wPauto_gbifA | tuned P0.00020751auto12: rule 0 sm 0.002 eps 0.2 prior 0.005, held-out pages 68.241 (start 76.320), 46 choices tried
+[  438.5] [   439 s] wPauto_gbifA P:auto:12:b              bits 11.89 bytes 2.264 dir 0.543 open 19514 pages 1671.7 near 85.585 rows 581.99 cols 286.45 s 17.634 cols; pages per logged query: rows 305.443, columns 179.452 wrong 0
+[  438.6] [   439 s]    wPauto_gbifA: 3 methods, 260 s
+[  452.7] [   453 s]     c_gbifAw | packed leaves: order R, groups of 64 boxes, 31576 pages, 101.6 bits per box, 1586.266 leaf pages per logged query
+[  466.7] [   467 s]     c_gbifAw | packed leaves: order R, groups of 322 boxes, 31575 pages, 101.6 bits per box, 1584.857 leaf pages per logged query
+[  477.8] [   478 s]     c_gbifAw | packed leaves: order B, groups of 64 boxes, 27741 pages, 89.2 bits per box, 431.408 leaf pages per logged query
+[  489.4] [   490 s]     c_gbifAw | packed leaves: order B, groups of 367 boxes, 27724 pages, 89.2 bits per box, 441.103 leaf pages per logged query
+[  499.0] [   499 s] c_gbifAw     R:packed:64:6.322        bits 50.57 bytes 6.51 dir 0.189 pages 154.02 near 12.196 rows 154.02 s 50.455 cache places 15723; used after the log 15723; after the test 15723; pages of the file 27741 wrong 0
+[  503.3] [   504 s] c_gbifAw     R:packed:64:3.427        bits 27.41 bytes 3.615 dir 0.189 pages 380.19 near 16.818 rows 380.19 cache places 8523; used after the log 8523; after the test 8523; pages of the file 27741 wrong 0
+[  507.7] [   508 s] c_gbifAw     R:packed:64:2.072        bits 16.57 bytes 2.26 dir 0.189 pages 544.77 near 19.136 rows 544.77 cache places 5153; used after the log 5153; after the test 5153; pages of the file 27741 wrong 0
+[  507.7] [   508 s]    c_gbifAw: 3 methods, 69 s
+[  507.7] [   508 s] directory of the R-tree: 0.189
+[  514.0] [   514 s]     c_gbifAw | packed leaves: order B, groups of 64 boxes, 27741 pages, 89.2 bits per box, 0.000 leaf pages per logged query
+[  523.6] [   524 s] c_gbifAw     R:packed:64:6.328        bits 50.62 bytes 6.516 dir 0.189 pages 153.81 near 12.175 rows 153.81 s 5.912 cache places 15738; used after the log 15738; after the test 15738; pages of the file 27741 wrong 0
+[  527.9] [   528 s] c_gbifAw     R:packed:64:3.433        bits 27.46 bytes 3.621 dir 0.189 pages 379.47 near 16.782 rows 379.47 cache places 8538; used after the log 8538; after the test 8538; pages of the file 27741 wrong 0
+[  532.3] [   533 s] c_gbifAw     R:packed:64:2.078        bits 16.62 bytes 2.267 dir 0.189 pages 543.84 near 19.118 rows 543.84 cache places 5168; used after the log 5168; after the test 5168; pages of the file 27741 wrong 0
+[  532.4] [   533 s]    c_gbifAw: 3 methods, 25 s
+[  534.2] [   535 s]     zs_gbifAw | zone 6.52 bytes per box: rows:32:R; cache places 536; used after the log 536; after the test 536; pages of the file 3282: directory 4.14, disk 14.5 bytes per box, held-out pages 173.398, test pages 4.
+[  535.0] [   535 s]     zs_gbifAw | zone 6.52 bytes per box: cols:32:R; cache places 486; used after the log 486; after the test 486; pages of the file 5421: directory 4.36, disk 24.0 bytes per box, held-out pages 198.082, test pages 5.
+[  535.1] [   535 s]     zs_gbifAw | zone 6.52 bytes per box: rows:64:R; cache places 1003; used after the log 1003; after the test 1003; pages of the file 3282: directory 2.08, disk 14.5 bytes per box, held-out pages 141.788, test pages
+[  535.1] [   535 s]     zs_gbifAw | zone 3.62 bytes per box: rows:64:R; cache places 348; used after the log 348; after the test 348; pages of the file 3282: directory 2.08, disk 14.5 bytes per box, held-out pages 197.948, test pages 4.
+[  535.2] [   536 s]     zs_gbifAw | zone 2.27 bytes per box: rows:64:R; cache places 42; used after the log 42; after the test 42; pages of the file 3282: directory 2.08, disk 14.5 bytes per box, held-out pages 229.838, test pages 11.12
+[  535.9] [   536 s]     zs_gbifAw | zone 6.52 bytes per box: cols:64:R; cache places 953; used after the log 953; after the test 953; pages of the file 5421: directory 2.30, disk 24.0 bytes per box, held-out pages 182.029, test pages 4.
+[  535.9] [   536 s]     zs_gbifAw | zone 3.62 bytes per box: cols:64:R; cache places 299; used after the log 299; after the test 299; pages of the file 5421: directory 2.30, disk 24.0 bytes per box, held-out pages 208.501, test pages 5.
+[  536.0] [   536 s]     zs_gbifAw | zone 6.52 bytes per box: rows:128:R; cache places 1236; used after the log 1236; after the test 1236; pages of the file 3282: directory 1.05, disk 14.5 bytes per box, held-out pages 131.054, test page
+[  536.1] [   536 s]     zs_gbifAw | zone 3.62 bytes per box: rows:128:R; cache places 582; used after the log 582; after the test 582; pages of the file 3282: directory 1.05, disk 14.5 bytes per box, held-out pages 185.080, test pages 4
+[  536.1] [   536 s]     zs_gbifAw | zone 2.27 bytes per box: rows:128:R; cache places 275; used after the log 275; after the test 275; pages of the file 3282: directory 1.05, disk 14.5 bytes per box, held-out pages 215.280, test pages 4
+[  536.8] [   537 s]     zs_gbifAw | zone 6.52 bytes per box: cols:128:R; cache places 1187; used after the log 1187; after the test 1187; pages of the file 5421: directory 1.27, disk 24.0 bytes per box, held-out pages 172.360, test page
+[  536.9] [   537 s]     zs_gbifAw | zone 3.62 bytes per box: cols:128:R; cache places 532; used after the log 532; after the test 532; pages of the file 5421: directory 1.27, disk 24.0 bytes per box, held-out pages 203.298, test pages 5
+[  537.0] [   537 s]     zs_gbifAw | zone 2.27 bytes per box: cols:128:R; cache places 226; used after the log 226; after the test 226; pages of the file 5421: directory 1.27, disk 24.0 bytes per box, held-out pages 213.318, test pages 5
+[  537.0] [   537 s]     zs_gbifAw | zone 6.52 bytes per box: rows:256:R; cache places 1353; used after the log 1353; after the test 1353; pages of the file 3282: directory 0.53, disk 14.5 bytes per box, held-out pages 130.250, test page
+[  537.1] [   537 s]     zs_gbifAw | zone 3.62 bytes per box: rows:256:R; cache places 698; used after the log 698; after the test 698; pages of the file 3282: directory 0.53, disk 14.5 bytes per box, held-out pages 185.746, test pages 5
+[  537.1] [   537 s]     zs_gbifAw | zone 2.27 bytes per box: rows:256:R; cache places 392; used after the log 392; after the test 392; pages of the file 3282: directory 0.53, disk 14.5 bytes per box, held-out pages 215.695, test pages 5
+[  537.8] [   538 s]     zs_gbifAw | zone 6.52 bytes per box: cols:256:R; cache places 1303; used after the log 1303; after the test 1303; pages of the file 5421: directory 0.75, disk 24.0 bytes per box, held-out pages 169.721, test page
+[  537.9] [   538 s]     zs_gbifAw | zone 3.62 bytes per box: cols:256:R; cache places 649; used after the log 649; after the test 649; pages of the file 5421: directory 0.75, disk 24.0 bytes per box, held-out pages 202.371, test pages 4
+[  538.0] [   538 s]     zs_gbifAw | zone 2.27 bytes per box: cols:256:R; cache places 342; used after the log 342; after the test 342; pages of the file 5421: directory 0.75, disk 24.0 bytes per box, held-out pages 212.309, test pages 5
+[  538.0] [   538 s]     zs_gbifAw | zone 6.52 bytes per box: rows:512:R; cache places 1411; used after the log 1411; after the test 1411; pages of the file 3282: directory 0.27, disk 14.5 bytes per box, held-out pages 136.351, test page
+[  538.1] [   538 s]     zs_gbifAw | zone 3.62 bytes per box: rows:512:R; cache places 757; used after the log 757; after the test 757; pages of the file 3282: directory 0.27, disk 14.5 bytes per box, held-out pages 193.602, test pages 5
+[  538.1] [   538 s]     zs_gbifAw | zone 2.27 bytes per box: rows:512:R; cache places 450; used after the log 450; after the test 450; pages of the file 3282: directory 0.27, disk 14.5 bytes per box, held-out pages 224.384, test pages 6
+[  538.7] [   539 s]     zs_gbifAw | zone 6.52 bytes per box: cols:512:R; cache places 1362; used after the log 1362; after the test 1362; pages of the file 5421: directory 0.49, disk 24.0 bytes per box, held-out pages 171.228, test page
+[  538.8] [   539 s]     zs_gbifAw | zone 3.62 bytes per box: cols:512:R; cache places 707; used after the log 707; after the test 707; pages of the file 5421: directory 0.49, disk 24.0 bytes per box, held-out pages 204.520, test pages 5
+[  538.8] [   539 s]     zs_gbifAw | zone 2.27 bytes per box: cols:512:R; cache places 401; used after the log 401; after the test 401; pages of the file 5421: directory 0.49, disk 24.0 bytes per box, held-out pages 213.981, test pages 5
+[  539.9] [   540 s]     zs_gbifAw | zone 6.52 bytes per box: rows:32:B; cache places 537; used after the log 537; after the test 537; pages of the file 2910: directory 4.14, disk 12.9 bytes per box, held-out pages 52.700, test pages 14.
+[  540.1] [   540 s]     zs_gbifAw | zone 6.52 bytes per box: cols:32:B; cache places 486; used after the log 486; after the test 486; pages of the file 4425: directory 4.36, disk 19.6 bytes per box, held-out pages 33.064, test pages 8.2
+[  540.1] [   540 s]     zs_gbifAw | zone 6.52 bytes per box: rows:64:B; cache places 1003; used after the log 1003; after the test 1003; pages of the file 2910: directory 2.08, disk 12.9 bytes per box, held-out pages 39.751, test pages 
+[  540.2] [   540 s]     zs_gbifAw | zone 3.62 bytes per box: rows:64:B; cache places 349; used after the log 349; after the test 349; pages of the file 2910: directory 2.08, disk 12.9 bytes per box, held-out pages 61.963, test pages 14.
+[  540.2] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: rows:64:B; cache places 42; used after the log 42; after the test 42; pages of the file 2910: directory 2.08, disk 12.9 bytes per box, held-out pages 79.148, test pages 21.500
+[  540.3] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: cols:64:B; cache places 953; used after the log 953; after the test 953; pages of the file 4425: directory 2.30, disk 19.6 bytes per box, held-out pages 24.565, test pages 5.5
+[  540.3] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: cols:64:B; cache places 299; used after the log 299; after the test 299; pages of the file 4425: directory 2.30, disk 19.6 bytes per box, held-out pages 38.931, test pages 9.1
+[  540.4] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: rows:128:B; cache places 1237; used after the log 1237; after the test 1237; pages of the file 2910: directory 1.05, disk 12.9 bytes per box, held-out pages 34.815, test pages
+[  540.4] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: rows:128:B; cache places 582; used after the log 582; after the test 582; pages of the file 2910: directory 1.05, disk 12.9 bytes per box, held-out pages 55.482, test pages 15
+[  540.4] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: rows:128:B; cache places 276; used after the log 276; after the test 276; pages of the file 2910: directory 1.05, disk 12.9 bytes per box, held-out pages 68.558, test pages 17
+[  540.5] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: cols:128:B; cache places 1187; used after the log 1187; after the test 1187; pages of the file 4425: directory 1.27, disk 19.6 bytes per box, held-out pages 20.941, test pages
+[  540.5] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: cols:128:B; cache places 532; used after the log 532; after the test 532; pages of the file 4425: directory 1.27, disk 19.6 bytes per box, held-out pages 33.440, test pages 8.
+[  540.5] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: cols:128:B; cache places 226; used after the log 226; after the test 226; pages of the file 4425: directory 1.27, disk 19.6 bytes per box, held-out pages 42.797, test pages 8.
+[  540.6] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: rows:256:B; cache places 1353; used after the log 1353; after the test 1353; pages of the file 2910: directory 0.53, disk 12.9 bytes per box, held-out pages 33.785, test pages
+[  540.6] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: rows:256:B; cache places 699; used after the log 699; after the test 699; pages of the file 2910: directory 0.53, disk 12.9 bytes per box, held-out pages 55.517, test pages 17
+[  540.6] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: rows:256:B; cache places 392; used after the log 392; after the test 392; pages of the file 2910: directory 0.53, disk 12.9 bytes per box, held-out pages 68.432, test pages 16
+[  540.8] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: cols:256:B; cache places 1303; used after the log 1303; after the test 1303; pages of the file 4425: directory 0.75, disk 19.6 bytes per box, held-out pages 19.576, test pages
+[  540.8] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: cols:256:B; cache places 649; used after the log 649; after the test 649; pages of the file 4425: directory 0.75, disk 19.6 bytes per box, held-out pages 31.704, test pages 7.
+[  540.8] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: cols:256:B; cache places 342; used after the log 342; after the test 342; pages of the file 4425: directory 0.75, disk 19.6 bytes per box, held-out pages 39.639, test pages 8.
+[  540.8] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: rows:512:B; cache places 1412; used after the log 1412; after the test 1412; pages of the file 2910: directory 0.27, disk 12.9 bytes per box, held-out pages 35.792, test pages
+[  540.8] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: rows:512:B; cache places 757; used after the log 757; after the test 757; pages of the file 2910: directory 0.27, disk 12.9 bytes per box, held-out pages 59.200, test pages 20
+[  540.9] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: rows:512:B; cache places 451; used after the log 451; after the test 451; pages of the file 2910: directory 0.27, disk 12.9 bytes per box, held-out pages 72.847, test pages 19
+[  541.0] [   541 s]     zs_gbifAw | zone 6.52 bytes per box: cols:512:B; cache places 1362; used after the log 1362; after the test 1362; pages of the file 4425: directory 0.49, disk 19.6 bytes per box, held-out pages 19.532, test pages
+[  541.0] [   541 s]     zs_gbifAw | zone 3.62 bytes per box: cols:512:B; cache places 707; used after the log 707; after the test 707; pages of the file 4425: directory 0.49, disk 19.6 bytes per box, held-out pages 32.010, test pages 6.
+[  541.0] [   541 s]     zs_gbifAw | zone 2.27 bytes per box: cols:512:B; cache places 401; used after the log 401; after the test 401; pages of the file 4425: directory 0.49, disk 19.6 bytes per box, held-out pages 39.603, test pages 7.
+[  542.2] [   543 s]     zs_gbifAw | zone 6.52 bytes per box: rows:32:H; cache places 537; used after the log 537; after the test 537; pages of the file 2795: directory 4.14, disk 12.4 bytes per box, held-out pages 218.823, test pages 21
+[  542.9] [   543 s]     zs_gbifAw | zone 6.52 bytes per box: cols:32:H; cache places 486; used after the log 486; after the test 486; pages of the file 4380: directory 4.36, disk 19.4 bytes per box, held-out pages 79.894, test pages 63.
+[  543.0] [   543 s]     zs_gbifAw | zone 6.52 bytes per box: rows:64:H; cache places 1003; used after the log 1003; after the test 1003; pages of the file 2795: directory 2.08, disk 12.4 bytes per box, held-out pages 136.501, test pages
+[  543.1] [   543 s]     zs_gbifAw | zone 3.62 bytes per box: rows:64:H; cache places 349; used after the log 349; after the test 349; pages of the file 2795: directory 2.08, disk 12.4 bytes per box, held-out pages 276.230, test pages 25
+[  543.2] [   544 s]     zs_gbifAw | zone 2.27 bytes per box: rows:64:H; cache places 42; used after the log 42; after the test 42; pages of the file 2795: directory 2.08, disk 12.4 bytes per box, held-out pages 362.661, test pages 302.0
+[  543.7] [   544 s]     zs_gbifAw | zone 6.52 bytes per box: cols:64:H; cache places 953; used after the log 953; after the test 953; pages of the file 4380: directory 2.30, disk 19.4 bytes per box, held-out pages 44.326, test pages 45.
+[  543.8] [   544 s]     zs_gbifAw | zone 3.62 bytes per box: cols:64:H; cache places 299; used after the log 299; after the test 299; pages of the file 4380: directory 2.30, disk 19.4 bytes per box, held-out pages 108.743, test pages 73
+[  543.9] [   544 s]     zs_gbifAw | zone 6.52 bytes per box: rows:128:H; cache places 1237; used after the log 1237; after the test 1237; pages of the file 2795: directory 1.04, disk 12.4 bytes per box, held-out pages 110.329, test page
+[  543.9] [   544 s]     zs_gbifAw | zone 3.62 bytes per box: rows:128:H; cache places 582; used after the log 582; after the test 582; pages of the file 2795: directory 1.04, disk 12.4 bytes per box, held-out pages 232.624, test pages 2
+[  544.0] [   544 s]     zs_gbifAw | zone 2.27 bytes per box: rows:128:H; cache places 276; used after the log 276; after the test 276; pages of the file 2795: directory 1.04, disk 12.4 bytes per box, held-out pages 314.207, test pages 2
+[  544.5] [   545 s]     zs_gbifAw | zone 6.52 bytes per box: cols:128:H; cache places 1187; used after the log 1187; after the test 1187; pages of the file 4380: directory 1.27, disk 19.4 bytes per box, held-out pages 34.200, test pages
+[  544.5] [   545 s]     zs_gbifAw | zone 3.62 bytes per box: cols:128:H; cache places 532; used after the log 532; after the test 532; pages of the file 4380: directory 1.27, disk 19.4 bytes per box, held-out pages 78.412, test pages 66
+[  544.6] [   545 s]     zs_gbifAw | zone 2.27 bytes per box: cols:128:H; cache places 226; used after the log 226; after the test 226; pages of the file 4380: directory 1.27, disk 19.4 bytes per box, held-out pages 125.780, test pages 8
+[  544.7] [   545 s]     zs_gbifAw | zone 6.52 bytes per box: rows:256:H; cache places 1353; used after the log 1353; after the test 1353; pages of the file 2795: directory 0.53, disk 12.4 bytes per box, held-out pages 107.546, test page
+[  544.8] [   545 s]     zs_gbifAw | zone 3.62 bytes per box: rows:256:H; cache places 699; used after the log 699; after the test 699; pages of the file 2795: directory 0.53, disk 12.4 bytes per box, held-out pages 230.014, test pages 2
+[  544.8] [   545 s]     zs_gbifAw | zone 2.27 bytes per box: rows:256:H; cache places 393; used after the log 393; after the test 393; pages of the file 2795: directory 0.53, disk 12.4 bytes per box, held-out pages 314.582, test pages 2
+[  545.4] [   546 s]     zs_gbifAw | zone 6.52 bytes per box: cols:256:H; cache places 1303; used after the log 1303; after the test 1303; pages of the file 4380: directory 0.75, disk 19.4 bytes per box, held-out pages 31.261, test pages
+[  545.4] [   546 s]     zs_gbifAw | zone 3.62 bytes per box: cols:256:H; cache places 649; used after the log 649; after the test 649; pages of the file 4380: directory 0.75, disk 19.4 bytes per box, held-out pages 69.154, test pages 60
+[  545.4] [   546 s]     zs_gbifAw | zone 2.27 bytes per box: cols:256:H; cache places 342; used after the log 342; after the test 342; pages of the file 4380: directory 0.75, disk 19.4 bytes per box, held-out pages 107.160, test pages 7
+[  545.5] [   546 s]     zs_gbifAw | zone 6.52 bytes per box: rows:512:H; cache places 1412; used after the log 1412; after the test 1412; pages of the file 2795: directory 0.27, disk 12.4 bytes per box, held-out pages 115.545, test page
+[  545.6] [   546 s]     zs_gbifAw | zone 3.62 bytes per box: rows:512:H; cache places 757; used after the log 757; after the test 757; pages of the file 2795: directory 0.27, disk 12.4 bytes per box, held-out pages 245.935, test pages 2
+[  545.7] [   546 s]     zs_gbifAw | zone 2.27 bytes per box: rows:512:H; cache places 451; used after the log 451; after the test 451; pages of the file 2795: directory 0.27, disk 12.4 bytes per box, held-out pages 335.419, test pages 3
+[  546.3] [   547 s]     zs_gbifAw | zone 6.52 bytes per box: cols:512:H; cache places 1362; used after the log 1362; after the test 1362; pages of the file 4380: directory 0.49, disk 19.4 bytes per box, held-out pages 31.318, test pages
+[  546.3] [   547 s]     zs_gbifAw | zone 3.62 bytes per box: cols:512:H; cache places 707; used after the log 707; after the test 707; pages of the file 4380: directory 0.49, disk 19.4 bytes per box, held-out pages 67.366, test pages 61
+[  546.3] [   547 s]     zs_gbifAw | zone 2.27 bytes per box: cols:512:H; cache places 401; used after the log 401; after the test 401; pages of the file 4380: directory 0.49, disk 19.4 bytes per box, held-out pages 102.197, test pages 7
+[  547.7] [   548 s]     zs_gbifAw | zone 6.52 bytes per box: rows:32:Q1; cache places 487; used after the log 487; after the test 487; pages of the file 2934: directory 4.36, disk 13.0 bytes per box, held-out pages 43.843, test pages 5.
+[  547.9] [   548 s]     zs_gbifAw | zone 6.52 bytes per box: cols:32:Q1; cache places 437; used after the log 437; after the test 437; pages of the file 4658: directory 4.58, disk 20.6 bytes per box, held-out pages 33.063, test pages 3.
+[  548.0] [   548 s]     zs_gbifAw | zone 6.52 bytes per box: rows:64:Q1; cache places 967; used after the log 967; after the test 967; pages of the file 2934: directory 2.24, disk 13.0 bytes per box, held-out pages 32.355, test pages 2.
+[  548.0] [   548 s]     zs_gbifAw | zone 3.62 bytes per box: rows:64:Q1; cache places 312; used after the log 312; after the test 312; pages of the file 2934: directory 2.24, disk 13.0 bytes per box, held-out pages 50.971, test pages 6.
+[  548.0] [   548 s]     zs_gbifAw | zone 2.27 bytes per box: rows:64:Q1; cache places 6; used after the log 6; after the test 6; pages of the file 2934: directory 2.24, disk 13.0 bytes per box, held-out pages 65.736, test pages 10.625 r
+[  548.2] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: cols:64:Q1; cache places 916; used after the log 916; after the test 916; pages of the file 4658: directory 2.46, disk 20.6 bytes per box, held-out pages 24.212, test pages 3.
+[  548.2] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: cols:64:Q1; cache places 262; used after the log 262; after the test 262; pages of the file 4658: directory 2.46, disk 20.6 bytes per box, held-out pages 37.775, test pages 3.
+[  548.2] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: rows:128:Q1; cache places 1206; used after the log 1206; after the test 1206; pages of the file 2934: directory 1.18, disk 13.0 bytes per box, held-out pages 27.883, test page
+[  548.2] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: rows:128:Q1; cache places 552; used after the log 552; after the test 552; pages of the file 2934: directory 1.18, disk 13.0 bytes per box, held-out pages 44.649, test pages 6
+[  548.2] [   549 s]     zs_gbifAw | zone 2.27 bytes per box: rows:128:Q1; cache places 245; used after the log 245; after the test 245; pages of the file 2934: directory 1.18, disk 13.0 bytes per box, held-out pages 55.697, test pages 7
+[  548.4] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: cols:128:Q1; cache places 1156; used after the log 1156; after the test 1156; pages of the file 4658: directory 1.40, disk 20.6 bytes per box, held-out pages 20.687, test page
+[  548.4] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: cols:128:Q1; cache places 502; used after the log 502; after the test 502; pages of the file 4658: directory 1.40, disk 20.6 bytes per box, held-out pages 32.524, test pages 3
+[  548.4] [   549 s]     zs_gbifAw | zone 2.27 bytes per box: cols:128:Q1; cache places 195; used after the log 195; after the test 195; pages of the file 4658: directory 1.40, disk 20.6 bytes per box, held-out pages 40.142, test pages 3
+[  548.4] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: rows:256:Q1; cache places 1324; used after the log 1324; after the test 1324; pages of the file 2934: directory 0.66, disk 13.0 bytes per box, held-out pages 26.253, test page
+[  548.5] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: rows:256:Q1; cache places 670; used after the log 670; after the test 670; pages of the file 2934: directory 0.66, disk 13.0 bytes per box, held-out pages 42.998, test pages 6
+[  548.5] [   549 s]     zs_gbifAw | zone 2.27 bytes per box: rows:256:Q1; cache places 363; used after the log 363; after the test 363; pages of the file 2934: directory 0.66, disk 13.0 bytes per box, held-out pages 53.101, test pages 6
+[  548.6] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: cols:256:Q1; cache places 1274; used after the log 1274; after the test 1274; pages of the file 4658: directory 0.88, disk 20.6 bytes per box, held-out pages 19.130, test page
+[  548.6] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: cols:256:Q1; cache places 620; used after the log 620; after the test 620; pages of the file 4658: directory 0.88, disk 20.6 bytes per box, held-out pages 30.448, test pages 3
+[  548.6] [   549 s]     zs_gbifAw | zone 2.27 bytes per box: cols:256:Q1; cache places 313; used after the log 313; after the test 313; pages of the file 4658: directory 0.88, disk 20.6 bytes per box, held-out pages 37.613, test pages 3
+[  548.7] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: rows:512:Q1; cache places 1382; used after the log 1382; after the test 1382; pages of the file 2934: directory 0.40, disk 13.0 bytes per box, held-out pages 25.919, test page
+[  548.7] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: rows:512:Q1; cache places 727; used after the log 727; after the test 727; pages of the file 2934: directory 0.40, disk 13.0 bytes per box, held-out pages 43.274, test pages 7
+[  548.7] [   549 s]     zs_gbifAw | zone 2.27 bytes per box: rows:512:Q1; cache places 421; used after the log 421; after the test 421; pages of the file 2934: directory 0.40, disk 13.0 bytes per box, held-out pages 53.595, test pages 7
+[  548.8] [   549 s]     zs_gbifAw | zone 6.52 bytes per box: cols:512:Q1; cache places 1332; used after the log 1332; after the test 1332; pages of the file 4658: directory 0.63, disk 20.6 bytes per box, held-out pages 18.454, test page
+[  548.8] [   549 s]     zs_gbifAw | zone 3.62 bytes per box: cols:512:Q1; cache places 677; used after the log 677; after the test 677; pages of the file 4658: directory 0.63, disk 20.6 bytes per box, held-out pages 29.825, test pages 3
+[  548.8] [   549 s]     zs_gbifAw | zone 2.27 bytes per box: cols:512:Q1; cache places 371; used after the log 371; after the test 371; pages of the file 4658: directory 0.63, disk 20.6 bytes per box, held-out pages 36.588, test pages 3
+[  550.1] [   550 s]     zs_gbifAw | zone 6.52 bytes per box: rows:32:Q4; cache places 503; used after the log 503; after the test 503; pages of the file 2985: directory 4.29, disk 13.2 bytes per box, held-out pages 56.664, test pages 3.
+[  550.3] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: cols:32:Q4; cache places 453; used after the log 453; after the test 453; pages of the file 4761: directory 4.51, disk 21.1 bytes per box, held-out pages 41.223, test pages 3.
+[  550.4] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: rows:64:Q4; cache places 984; used after the log 984; after the test 984; pages of the file 2985: directory 2.16, disk 13.2 bytes per box, held-out pages 42.507, test pages 3.
+[  550.4] [   551 s]     zs_gbifAw | zone 3.62 bytes per box: rows:64:Q4; cache places 329; used after the log 329; after the test 329; pages of the file 2985: directory 2.16, disk 13.2 bytes per box, held-out pages 65.037, test pages 4.
+[  550.4] [   551 s]     zs_gbifAw | zone 2.27 bytes per box: rows:64:Q4; cache places 23; used after the log 23; after the test 23; pages of the file 2985: directory 2.16, disk 13.2 bytes per box, held-out pages 81.830, test pages 8.375
+[  550.6] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: cols:64:Q4; cache places 933; used after the log 933; after the test 933; pages of the file 4761: directory 2.39, disk 21.1 bytes per box, held-out pages 31.234, test pages 3.
+[  550.6] [   551 s]     zs_gbifAw | zone 3.62 bytes per box: cols:64:Q4; cache places 279; used after the log 279; after the test 279; pages of the file 4761: directory 2.39, disk 21.1 bytes per box, held-out pages 46.593, test pages 4.
+[  550.6] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: rows:128:Q4; cache places 1224; used after the log 1224; after the test 1224; pages of the file 2985: directory 1.10, disk 13.2 bytes per box, held-out pages 36.044, test page
+[  550.7] [   551 s]     zs_gbifAw | zone 3.62 bytes per box: rows:128:Q4; cache places 570; used after the log 570; after the test 570; pages of the file 2985: directory 1.10, disk 13.2 bytes per box, held-out pages 56.666, test pages 5
+[  550.7] [   551 s]     zs_gbifAw | zone 2.27 bytes per box: rows:128:Q4; cache places 263; used after the log 263; after the test 263; pages of the file 2985: directory 1.10, disk 13.2 bytes per box, held-out pages 70.363, test pages 5
+[  550.9] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: cols:128:Q4; cache places 1174; used after the log 1174; after the test 1174; pages of the file 4761: directory 1.32, disk 21.1 bytes per box, held-out pages 26.585, test page
+[  550.9] [   551 s]     zs_gbifAw | zone 3.62 bytes per box: cols:128:Q4; cache places 519; used after the log 519; after the test 519; pages of the file 4761: directory 1.32, disk 21.1 bytes per box, held-out pages 40.512, test pages 3
+[  550.9] [   551 s]     zs_gbifAw | zone 2.27 bytes per box: cols:128:Q4; cache places 213; used after the log 213; after the test 213; pages of the file 4761: directory 1.32, disk 21.1 bytes per box, held-out pages 49.627, test pages 4
+[  550.9] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: rows:256:Q4; cache places 1344; used after the log 1344; after the test 1344; pages of the file 2985: directory 0.57, disk 13.2 bytes per box, held-out pages 34.181, test page
+[  550.9] [   551 s]     zs_gbifAw | zone 3.62 bytes per box: rows:256:Q4; cache places 690; used after the log 690; after the test 690; pages of the file 2985: directory 0.57, disk 13.2 bytes per box, held-out pages 54.257, test pages 6
+[  551.0] [   551 s]     zs_gbifAw | zone 2.27 bytes per box: rows:256:Q4; cache places 383; used after the log 383; after the test 383; pages of the file 2985: directory 0.57, disk 13.2 bytes per box, held-out pages 66.834, test pages 5
+[  551.1] [   551 s]     zs_gbifAw | zone 6.52 bytes per box: cols:256:Q4; cache places 1294; used after the log 1294; after the test 1294; pages of the file 4761: directory 0.79, disk 21.1 bytes per box, held-out pages 24.922, test page
+[  551.1] [   551 s]     zs_gbifAw | zone 3.62 bytes per box: cols:256:Q4; cache places 640; used after the log 640; after the test 640; pages of the file 4761: directory 0.79, disk 21.1 bytes per box, held-out pages 38.295, test pages 3
+[  551.2] [   552 s]     zs_gbifAw | zone 2.27 bytes per box: cols:256:Q4; cache places 333; used after the log 333; after the test 333; pages of the file 4761: directory 0.79, disk 21.1 bytes per box, held-out pages 46.249, test pages 4
+[  551.2] [   552 s]     zs_gbifAw | zone 6.52 bytes per box: rows:512:Q4; cache places 1404; used after the log 1404; after the test 1404; pages of the file 2985: directory 0.31, disk 13.2 bytes per box, held-out pages 33.607, test page
+[  551.2] [   552 s]     zs_gbifAw | zone 3.62 bytes per box: rows:512:Q4; cache places 749; used after the log 749; after the test 749; pages of the file 2985: directory 0.31, disk 13.2 bytes per box, held-out pages 54.986, test pages 6
+[  551.2] [   552 s]     zs_gbifAw | zone 2.27 bytes per box: rows:512:Q4; cache places 443; used after the log 443; after the test 443; pages of the file 2985: directory 0.31, disk 13.2 bytes per box, held-out pages 67.536, test pages 6
+[  551.4] [   552 s]     zs_gbifAw | zone 6.52 bytes per box: cols:512:Q4; cache places 1354; used after the log 1354; after the test 1354; pages of the file 4761: directory 0.53, disk 21.1 bytes per box, held-out pages 24.240, test page
+[  551.4] [   552 s]     zs_gbifAw | zone 3.62 bytes per box: cols:512:Q4; cache places 699; used after the log 699; after the test 699; pages of the file 4761: directory 0.53, disk 21.1 bytes per box, held-out pages 37.305, test pages 3
+[  551.4] [   552 s]     zs_gbifAw | zone 2.27 bytes per box: cols:512:Q4; cache places 393; used after the log 393; after the test 393; pages of the file 4761: directory 0.53, disk 21.1 bytes per box, held-out pages 45.274, test pages 3
+[  551.4] [   552 s] zs_gbifAw    Z:zone:6.517             bits 52.13 bytes 6.517 dir 6.517 pages 2.125 near 1.5 rows 2.125 s 18.588 cols:512:Q1; cache places 1332; used after the log 1332; after the test 1332; pages of the file 4658 wrong 0
+[  551.4] [   552 s] zs_gbifAw    Z:zone:3.622             bits 28.96 bytes 3.62 dir 3.62 pages 3.375 near 2.25 rows 3.375 cols:512:Q1; cache places 677; used after the log 677; after the test 677; pages of the file 4658 wrong 0
+[  551.4] [   552 s] zs_gbifAw    Z:zone:2.267             bits 18.13 bytes 2.266 dir 2.266 pages 3.75 near 2.5 rows 3.75 cols:512:Q1; cache places 371; used after the log 371; after the test 371; pages of the file 4658 wrong 0
+[  551.5] [   552 s]    zs_gbifAw: 3 methods, 19 s
+[  567.5] [   568 s]     z_gbifAw | zone 6.52 bytes per box: cols:32:Q1; cache places 4831; used after the log 4831; after the test 4831; pages of the file 44397: directory 4.57, disk 17.9 bytes per box, held-out pages 97.765, test page
+[  570.8] [   571 s]     z_gbifAw | zone 6.52 bytes per box: cols:64:Q1; cache places 10112; used after the log 10112; after the test 10112; pages of the file 44397: directory 2.45, disk 17.9 bytes per box, held-out pages 63.298, test p
+[  571.1] [   571 s]     z_gbifAw | zone 3.62 bytes per box: cols:64:Q1; cache places 2912; used after the log 2912; after the test 2912; pages of the file 44397: directory 2.45, disk 17.9 bytes per box, held-out pages 118.439, test pag
+[  574.3] [   575 s]     z_gbifAw | zone 6.52 bytes per box: cols:128:Q1; cache places 12747; used after the log 12747; after the test 12747; pages of the file 44397: directory 1.39, disk 17.9 bytes per box, held-out pages 50.314, test 
+[  574.5] [   575 s]     z_gbifAw | zone 3.62 bytes per box: cols:128:Q1; cache places 5547; used after the log 5547; after the test 5547; pages of the file 44397: directory 1.39, disk 17.9 bytes per box, held-out pages 92.751, test pag
+[  574.8] [   575 s]     z_gbifAw | zone 2.27 bytes per box: cols:128:Q1; cache places 2177; used after the log 2177; after the test 2177; pages of the file 44397: directory 1.39, disk 17.9 bytes per box, held-out pages 127.743, test pa
+[  577.7] [   578 s]     z_gbifAw | zone 6.52 bytes per box: cols:256:Q1; cache places 14054; used after the log 14054; after the test 14054; pages of the file 44397: directory 0.87, disk 17.9 bytes per box, held-out pages 44.453, test 
+[  577.9] [   578 s]     z_gbifAw | zone 3.62 bytes per box: cols:256:Q1; cache places 6854; used after the log 6854; after the test 6854; pages of the file 44397: directory 0.87, disk 17.9 bytes per box, held-out pages 83.131, test pag
+[  578.2] [   579 s]     z_gbifAw | zone 2.27 bytes per box: cols:256:Q1; cache places 3484; used after the log 3484; after the test 3484; pages of the file 44397: directory 0.87, disk 17.9 bytes per box, held-out pages 114.198, test pa
+[  580.9] [   581 s]     z_gbifAw | zone 6.52 bytes per box: cols:512:Q1; cache places 14691; used after the log 14691; after the test 14691; pages of the file 44397: directory 0.61, disk 17.9 bytes per box, held-out pages 41.919, test 
+[  581.1] [   581 s]     z_gbifAw | zone 3.62 bytes per box: cols:512:Q1; cache places 7490; used after the log 7490; after the test 7490; pages of the file 44397: directory 0.61, disk 17.9 bytes per box, held-out pages 79.425, test pag
+[  581.4] [   582 s]     z_gbifAw | zone 2.27 bytes per box: cols:512:Q1; cache places 4120; used after the log 4120; after the test 4120; pages of the file 44397: directory 0.61, disk 17.9 bytes per box, held-out pages 108.603, test pa
+[  581.4] [   582 s] z_gbifAw     Z:zone:6.517:cols:0:Q1   bits 52.14 bytes 6.517 dir 6.517 pages 89.95 near 15.825 rows 89.95 s 29.574 cols:512:Q1; cache places 14691; used after the log 14691; after the test 14691; pages of the file 44397 wrong 0
+[  581.4] [   582 s] z_gbifAw     Z:zone:3.622:cols:0:Q1   bits 28.97 bytes 3.622 dir 3.622 pages 164.32 near 25.558 rows 164.32 cols:512:Q1; cache places 7490; used after the log 7490; after the test 7490; pages of the file 44397 wrong 0
+[  581.4] [   582 s] z_gbifAw     Z:zone:2.267:cols:0:Q1   bits 18.13 bytes 2.267 dir 2.267 pages 276.62 near 34.907 rows 276.62 cols:512:Q1; cache places 4120; used after the log 4120; after the test 4120; pages of the file 44397 wrong 0
+[  581.5] [   582 s]    z_gbifAw: 3 methods, 30 s
+[  590.0] [   590 s]     wHauto_gbifA | tuned Hauto64: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 19.471 (start 20.022), 24 choices tried
+[  611.7] [   612 s] wHauto_gbifA H:auto:46:b              bits 45.95 bytes 6.522 dir 0.543 open 3446.4 pages 589.77 near 35.518 rows 242.35 cols 72.62 s 9.996 cols; pages per logged query: rows 112.674, columns 55.118 wrong 0
+[  638.5] [   639 s] wHauto_gbifA H:auto:23:b              bits 22.99 bytes 3.651 dir 0.543 open 7458.8 pages 1039.9 near 73.544 rows 436.41 cols 209.77 s 1.803 cols; pages per logged query: rows 260.294, columns 150.865 wrong 0
+[  670.9] [   671 s] wHauto_gbifA H:auto:12:b              bits 11.93 bytes 2.269 dir 0.543 open 35684 pages 2041.3 near 119.65 rows 786.15 cols 428.88 s 1.76 cols; pages per logged query: rows 527.735, columns 307.973 wrong 0
+[  671.0] [   671 s]    wHauto_gbifA: 3 methods, 89 s
+[  678.3] [   679 s]     wHcol2_gbifA | tuned Hcol264: rule 2 sm 0.02 eps 0.2 prior 0.1, held-out pages 18.217 (start 18.403), 24 choices tried
+[  698.5] [   699 s] wHcol2_gbifA H:col2:46:b              bits 45.9 bytes 6.513 dir 0.541 open 4469.9 pages 675.43 near 62.249 rows 328.71 cols 142.26 s 8.615 cols; pages per logged query: rows 181.217, columns 104.871 wrong 0
+[  714.0] [   714 s] wHcol2_gbifA H:col2:23:b              bits 22.8 bytes 3.625 dir 0.541 open 23128 pages 2488.9 near 148.06 rows 1144.4 cols 570.66 s 1.613 cols; pages per logged query: rows 880.437, columns 432.241 wrong 0
+[  742.8] [   743 s] wHcol2_gbifA H:col2:12:b              bits 11.92 bytes 2.266 dir 0.541 open 1.1712e+05 pages 5023.8 near 164.59 rows 1817.3 cols 796.67 s 1.879 cols; pages per logged query: rows 1491.007, columns 629.951 wrong 0
+[  742.9] [   743 s]    wHcol2_gbifA: 3 methods, 72 s
+[  754.0] [   754 s]     wBcol2_gbifA | tuned Bcol264: rule 2 sm 0.02 eps 0.2 prior 0.02, held-out pages 14.237 (start 16.356), 24 choices tried
+[  772.5] [   773 s] wBcol2_gbifA B:col2:46:b              bits 45.67 bytes 6.484 dir 0.541 open 7656.8 pages 905.18 near 48.397 rows 380.8 cols 179.4 s 8.545 cols; pages per logged query: rows 155.618, columns 84.337 wrong 0
+[  784.5] [   785 s] wBcol2_gbifA B:col2:23:b              bits 22.44 bytes 3.581 dir 0.541 open 21381 pages 1802.6 near 61.98 rows 691.75 cols 342.93 s 1.557 cols; pages per logged query: rows 317.506, columns 156.440 wrong 0
+[  806.0] [   806 s] wBcol2_gbifA B:col2:12:b              bits 11.47 bytes 2.21 dir 0.541 open 99656 pages 2857.8 near 67.359 rows 876.61 cols 428.34 s 1.499 cols; pages per logged query: rows 384.505, columns 186.797 wrong 0
+[  806.1] [   806 s]    wBcol2_gbifA: 3 methods, 63 s
+[  806.1] [   806 s] wrong answers, all rows and requests: {'gbifA': 0} | rows: {'gbifA': 18}
+[  806.1] [   806 s] stages: [['control:gbif8', 32, 179], ['whole:gbifA', 628, 806]]
+[  806.1] [   806 s] stopped by the limit: [] failed: []
+[  806.1] [   806 s] done
+[  806.2] end 02:41:46Z
+return code 0 seconds 806.2
+
+##### cell 3
+27644 bytes 9b0e257075c597d4c0ec6a9203e225172e1f796d859e1b92317c510a29d3b721
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[36860 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"BOX-S3b_whole","archive_sha256":"b5c460551e1a804193821f1462848537fe8a74a72fd695a7394538063ccce9a1","started_utc":"2026-12-26T02:28:20Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":806.2,"out_sha256":"9b0e257075c597d4c0ec6a9203e225172e1f796d859e1b92317c510a29d3b721","out_bytes":27644,"files":[["out/per_query.npz",130592],["out/weekly.npz",44642],["out/compile.log",210],["out/result.json",10319]],"result":{"sets":{"gbifA":[{"method":"P:auto:46:b","n":10187267,"d":8,"queries":5387,"bits_per_box":45.95,"mem_bytes_per_box":6.521,"dir_bytes_per_box":0.543,"row_bytes_per_box":9.718,"answers":293280.98,"open":559.159,"price":1.281e-06,"prof_pages":240.664,"near":37.652,"packed_pages":132.687,"packed_near":17.186,"col_pages":82.034,"col_near":13.282,"wrong":0,"kept":"cols; pages per logged query: rows 142.321, columns 82.257","code_build_s":21.548,"order_s":2.97,"mark":" whole log"},{"method":"P:auto:23:b","n":10187267,"d":8,"queries":5387,"bits_per_box":22.95,"mem_bytes_per_box":3.646,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.45,"answers":293280.98,"open":6168.835,"price":2.258e-05,"prof_pages":743.244,"near":68.956,"packed_pages":337.537,"packed_near":30.04,"col_pages":184.474,"col_near":31.859,"wrong":0,"kept":"cols; pages per logged query: rows 245.747, columns 149.912","code_build_s":26.676,"order_s":3.12,"mark":" whole log"},{"method":"P:auto:12:b","n":10187267,"d":8,"queries":5387,"bits_per_box":11.89,"mem_bytes_per_box":2.264,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.957,"answers":293280.98,"open":19514.178,"price":0.0001486,"prof_pages":1671.658,"near":85.585,"packed_pages":581.992,"packed_near":39.631,"col_pages":286.455,"col_near":27.382,"wrong":0,"kept":"cols; pages per logged query: rows 305.443, columns 179.452","code_build_s":17.634,"order_s":3.13,"mark":" whole log"},{"method":"R:packed:64:6.328","n":10187267,"d":8,"queries":5387,"bits_per_box":50.62,"mem_bytes_per_box":6.516,"dir_bytes_per_box":0.189,"row_bytes_per_box":11.154,"answers":0.0,"open":0.0,"price":0,"prof_pages":153.814,"near":12.175,"packed_pages":153.814,"packed_near":12.175,"col_pages":0.0,"col_near":0.0,"wrong":0,"kept":"cache places 15738; used after the log 15738; after the test 15738; pages of the file 27741","code_build_s":5.912,"order_s":3.67,"size":46,"mark":" whole log"},{"method":"R:packed:64:3.433","n":10187267,"d":8,"queries":5387,"bits_per_box":27.46,"mem_bytes_per_box":3.621,"dir_bytes_per_box":0.189,"row_bytes_per_box":11.154,"answers":0.0,"open":0.0,"price":0,"prof_pages":379.469,"near":16.782,"packed_pages":379.469,"packed_near":16.782,"col_pages":0.0,"col_near":0.0,"wrong":0,"kept":"cache places 8538; used after the log 8538; after the test 8538; pages of the file 27741","code_build_s":0.0,"order_s":3.67,"size":23,"mark":" whole log"},{"method":"R:packed:64:2.078","n":10187267,"d":8,"queries":5387,"bits_per_box":16.62,"mem_bytes_per_box":2.267,"dir_bytes_per_box":0.189,"row_bytes_per_box":11.154,"answers":0.0,"open":0.0,"price":0,"prof_pages":543.838,"near":19.118,"packed_pages":543.838,"packed_near":19.118,"col_pages":0.0,"col_near":0.0,"wrong":0,"kept":"cache places 5168; used after the log 5168; after the test 5168; pages of the file 27741","code_build_s":0.0,"order_s":3.67,"size":12,"mark":" whole log"},{"method":"Z:zone:6.517:cols:0:Q1","n":10187267,"d":8,"queries":5387,"bits_per_box":52.14,"mem_bytes_per_box":6.517,"dir_bytes_per_box":6.517,"row_bytes_per_box":17.851,"answers":0.0,"open":0.0,"price":0,"prof_pages":89.95,"near":15.825,"packed_pages":89.95,"packed_near":15.825,"col_pages":0.0,"col_near":0.0,"wrong":0,"kept":"cols:512:Q1; cache places 14691; used after the log 14691; after the test 14691; pages of the file 44397","code_build_s":29.574,"order_s":9.44,"size":46,"mark":" whole log"},{"method":"Z:zone:3.622:cols:0:Q1","n":10187267,"d":8,"queries":5387,"bits_per_box":28.97,"mem_bytes_per_box":3.622,"dir_bytes_per_box":3.622,"row_bytes_per_box":17.851,"answers":0.0,"open":0.0,"price":0,"prof_pages":164.323,"near":25.558,"packed_pages":164.323,"packed_near":25.558,"col_pages":0.0,"col_near":0.0,"wrong":0,"kept":"cols:512:Q1; cache places 7490; used after the log 7490; after the test 7490; pages of the file 44397","code_build_s":0.0,"order_s":9.44,"size":23,"mark":" whole log"},{"method":"Z:zone:2.267:cols:0:Q1","n":10187267,"d":8,"queries":5387,"bits_per_box":18.13,"mem_bytes_per_box":2.267,"dir_bytes_per_box":2.267,"row_bytes_per_box":17.851,"answers":0.0,"open":0.0,"price":0,"prof_pages":276.615,"near":34.907,"packed_pages":276.615,"packed_near":34.907,"col_pages":0.0,"col_near":0.0,"wrong":0,"kept":"cols:512:Q1; cache places 4120; used after the log 4120; after the test 4120; pages of the file 44397","code_build_s":0.0,"order_s":9.44,"size":12,"mark":" whole log"},{"method":"H:auto:46:b","n":10187267,"d":8,"queries":5387,"bits_per_box":45.95,"mem_bytes_per_box":6.522,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.304,"answers":293280.98,"open":3446.379,"price":2.42e-06,"prof_pages":589.774,"near":35.518,"packed_pages":242.353,"packed_near":14.19,"col_pages":72.62,"col_near":10.862,"wrong":0,"kept":"cols; pages per logged query: rows 112.674, columns 55.118","code_build_s":9.996,"order_s":1.85,"mark":" whole log"},{"method":"H:auto:23:b","n":10187267,"d":8,"queries":5387,"bits_per_box":22.99,"mem_bytes_per_box":3.651,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.404,"answers":293280.98,"open":7458.798,"price":6.695e-05,"prof_pages":1039.87,"near":73.544,"packed_pages":436.408,"packed_near":28.967,"col_pages":209.766,"col_near":26.793,"wrong":0,"kept":"cols; pages per logged query: rows 260.294, columns 150.865","code_build_s":1.803,"order_s":1.85,"mark":" whole log"},{"method":"H:auto:12:b","n":10187267,"d":8,"queries":5387,"bits_per_box":11.93,"mem_bytes_per_box":2.269,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.412,"answers":293280.98,"open":35684.067,"price":0.0004057,"prof_pages":2041.301,"near":119.647,"packed_pages":786.146,"packed_near":44.644,"col_pages":428.881,"col_near":39.788,"wrong":0,"kept":"cols; pages per logged query: rows 527.735, columns 307.973","code_build_s":1.76,"order_s":1.85,"mark":" whole log"},{"method":"H:col2:46:b","n":10187267,"d":8,"queries":5387,"bits_per_box":45.9,"mem_bytes_per_box":6.513,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.053,"answers":293280.98,"open":4469.862,"price":0,"prof_pages":675.435,"near":62.249,"packed_pages":328.707,"packed_near":25.517,"col_pages":142.265,"col_near":21.099,"wrong":0,"kept":"cols; pages per logged query: rows 181.217, columns 104.871","code_build_s":8.615,"order_s":1.85,"mark":" whole log"},{"method":"H:col2:23:b","n":10187267,"d":8,"queries":5387,"bits_per_box":22.8,"mem_bytes_per_box":3.625,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.053,"answers":293280.98,"open":23127.838,"price":0,"prof_pages":2488.891,"near":148.064,"packed_pages":1144.356,"packed_near":51.332,"col_pages":570.663,"col_near":46.482,"wrong":0,"kept":"cols; pages per logged query: rows 880.437, columns 432.241","code_build_s":1.613,"order_s":1.85,"mark":" whole log"},{"method":"H:col2:12:b","n":10187267,"d":8,"queries":5387,"bits_per_box":11.92,"mem_bytes_per_box":2.266,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.053,"answers":293280.98,"open":117116.565,"price":0,"prof_pages":5023.769,"near":164.588,"packed_pages":1817.294,"packed_near":54.997,"col_pages":796.669,"col_near":61.517,"wrong":0,"kept":"cols; pages per logged query: rows 1491.007, columns 629.951","code_build_s":1.879,"order_s":1.85,"mark":" whole log"},{"method":"B:col2:46:b","n":10187267,"d":8,"queries":5387,"bits_per_box":45.67,"mem_bytes_per_box":6.484,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.153,"answers":293280.98,"open":7656.754,"price":0,"prof_pages":905.184,"near":48.397,"packed_pages":380.802,"packed_near":16.963,"col_pages":179.398,"col_near":23.189,"wrong":0,"kept":"cols; pages per logged query: rows 155.618, columns 84.337","code_build_s":8.545,"order_s":3.82,"mark":" whole log"},{"method":"B:col2:23:b","n":10187267,"d":8,"queries":5387,"bits_per_box":22.44,"mem_bytes_per_box":3.581,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.153,"answers":293280.98,"open":21381.384,"price":0,"prof_pages":1802.575,"near":61.98,"packed_pages":691.746,"packed_near":22.215,"col_pages":342.934,"col_near":41.134,"wrong":0,"kept":"cols; pages per logged query: rows 317.506, columns 156.440","code_build_s":1.557,"order_s":3.82,"mark":" whole log"},{"method":"B:col2:12:b","n":10187267,"d":8,"queries":5387,"bits_per_box":11.47,"mem_bytes_per_box":2.21,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.153,"answers":293280.98,"open":99656.184,"price":0,"prof_pages":2857.792,"near":67.359,"packed_pages":876.614,"packed_near":24.871,"col_pages":428.342,"col_near":48.834,"wrong":0,"kept":"cols; pages per logged query: rows 384.505, columns 186.797","code_build_s":1.499,"order_s":3.82,"mark":" whole log"}]},"facts":{"gbifA":{"n":10187267,"d":8,"log":"logged","asked":"asked","train":5528,"test":5387,"sha256":"089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560","sha256_train":"627c222913d74186763dd7bf61c5c52c69856b6d66481f44c55173ec35348f51","sha256_test":"2d5befe294dd88219f0670fb2da46d9ffda8631d49c40c6c958f946d88446eff","left_out":{"logged":{"taxon: path":4674,"taxon: absent":2067,"no taxon":408,"taxon: list":445,"taxon: name":1,"used":5528},"asked":{"taxon: absent":1992,"taxon: path":3671,"taxon: list":964,"no taxon":751,"taxon: name":1,"used":5387}},"begin":["2024-12-01T00:05","2025-12-01T03:06"],"end":["2025-11-30T22:58","2026-11-30T21:46"]}},"stages":[["control:gbif8",32,179],["whole:gbifA",628,806]],"stopped":[],"failed":[],"checks":{"control":{"same_data":{"n":true,"sha256":true,"sha256_train":true,"sha256_test":true},"rows":2,"arrays":18,"different":[]}},"seconds":806,"wrong":{"gbifA":0}}}
+===RESULT_JSON_END===

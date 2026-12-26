@@ -84,6 +84,10 @@ def main():
         there = sorted(f for f in os.listdir(os.path.join(ROOT, "study", "results", "csv_later")) if f.endswith(".csv"))
         same = [f for f in there if os.path.isfile(os.path.join(d, "csv", f)) and _near(os.path.join(d, "csv", f), os.path.join(ROOT, "study", "results", "csv_later", f))]
         check("all tables of the evaluation again from the raw counts", r.returncode == 0 and len(same) == len(there) > 30, f"{len(same)} of {len(there)} files equal the stored ones" + (r.stderr[-400:] if r.returncode else ""))
+        r = subprocess.run(["bash", os.path.join(ROOT, "study", "code", "later_runs", "last_runs", "evaluate.sh"), os.path.join(d, "last"), d], capture_output=True, text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PATH=os.path.dirname(sys.executable) + os.pathsep + os.environ["PATH"]))
+        there = sorted(f for f in os.listdir(os.path.join(ROOT, "study", "results", "csv_last")) if f.endswith(".csv"))
+        same = [f for f in there if os.path.isfile(os.path.join(d, "last", f)) and _near(os.path.join(d, "last", f), os.path.join(ROOT, "study", "results", "csv_last", f))]
+        check("tables of the last runs again from their rows, the main numbers by three programs", r.returncode == 0 and len(same) == len(there) > 7 and "FAIL" not in r.stdout, f"{len(same)} of {len(there)} files equal the stored ones" + (r.stderr[-400:] if r.returncode else ""))
         r = run("plot_kutu_figures.py", "--out", d)
         check("figures", r.returncode == 0, f"{sum(f.endswith('.pdf') for f in os.listdir(d))} drawn" + (r.stdout[-600:] + r.stderr[-600:] if r.returncode else ""))
     print(f"{sum(DONE)} of {len(DONE)} checks passed")

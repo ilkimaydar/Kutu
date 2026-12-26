@@ -79,6 +79,36 @@
    "what": "the same, every rule starting from the same order of the rows; forwards and in the opposite order",
    "command": "cp -r code work; cp code/later_runs/same_index/boxbits.hpp code/later_runs/same_index/bbcli.cpp work/; cp code/later_runs/same_index/runs_s2y.py work/runs.py; cp code/later_runs/same_index/before_s2y.json work/before.json; cd work; bash goS.sh gulls,ais,gbif \"again:ais9,again:ais9s,again:ais_tw17,thin:gbif8:3,again:gbif8,again:gull_f,again:gull_g,again:gull_h,turned:gull_f,turned:ais_tw17,turned:ais9\" 30",
    "minutes": 11.3
+  },
+  {
+   "name": "second_sample",
+   "what": "a second sample of GBIF requests, drawn at random from all downloads",
+   "command": "bash code/later_runs/last_runs/go.sh second_sample",
+   "minutes": 70.1
+  },
+  {
+   "name": "second_sample_b",
+   "what": "the last part of the same, which the first notebook did not end",
+   "command": "bash code/later_runs/last_runs/go.sh second_sample_b",
+   "minutes": 13.4
+  },
+  {
+   "name": "known_values",
+   "what": "our codes and the other rules on the species records that lack no day, place or taxon",
+   "command": "bash code/later_runs/last_runs/go.sh known_values",
+   "minutes": 5.0
+  },
+  {
+   "name": "known_rivals",
+   "what": "the indexes without codes and the published indexes on these records",
+   "command": "bash code/later_runs/last_runs/go.sh known_rivals",
+   "minutes": 4.2
+  },
+  {
+   "name": "whole_marks",
+   "what": "all species records with whole numbers as marks for a missing value, all methods",
+   "command": "bash code/later_runs/last_runs/go.sh whole_marks",
+   "minutes": 8.5
   }
  ]
 }

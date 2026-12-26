@@ -1,0 +1,8 @@
+{
+ "gbif.total": {
+  "value": 3912585675,
+  "round": ",d",
+  "unit": "records",
+  "where": "https://api.datacite.org/dois/10.15468/dl.kbnnz3, field description, read 2026-12-24 (3,912,585,675 species occurrences, 91,371 datasets)"
+ }
+}

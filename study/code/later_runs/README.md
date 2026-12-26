@@ -6,6 +6,8 @@ Three more runs give every rival its best order of the boxes at every size of th
 
 Three small runs of the same day are in `same_index/`, each with a plan that was fixed before it (`PLAN_S2c.md`, `PLAN_S2x.md`, `PLAN_S2y.md`). The first one asked what the count per block brings by itself on blocks along a curve. It also brought a flaw of ours to light: the same settings did not always give the same index. A trial of a setting added up fractions over threads, which finish in another order every time, so that the last digit decided between two settings that were level. And a rule started from the rows of a block as the rule before it had left them. `boxbits.hpp` in that folder adds whole numbers and sums block by block in one order, and `bbcli.cpp` has one line that puts the rows back. No answer had been wrong, and nearly all stored counts came out again, query by query; the logs of these runs (`log.txt` in `study/results/S2x` and `S2y`) name the few rows that moved a little. The engine of the package has the same repairs. `tests/test_engine_repeatable.cpp`, at the top of the repository, builds the index with 1, 2, 3 and 8 threads and behind different rules, and compares every byte; the engine of the first runs fails it.
 
+The last runs are in `last_runs/`: a second sample of requests of real users, and what records that lack a value cost our index.
+
 This folder holds only the files that are new or that differ from `study/code/`. To repeat a run, lay them over a copy of that folder:
 
 ```

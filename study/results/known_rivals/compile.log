@@ -1,0 +1,4 @@
+checks 2118404  failures 0  open boxes 2849240  decided without exact values 1737724
+indexes with sorted blocks: 46
+certificate: open sides 3652770, lower bound 1001613 over all codes, in all runs
+RESULT: PASS

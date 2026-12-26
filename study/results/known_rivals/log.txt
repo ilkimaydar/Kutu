@@ -1,0 +1,198 @@
+##### cell 1
+{
+ "job": "BOX-S5_known_rivals",
+ "archive_sha256": "b4b4b1352605ab0d8fb68312c8455dcbe722b353014194b7a2915b1d41683095",
+ "started_utc": "2026-12-26T03:49:16Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[    0.0] CPU(s):                                  8
+[    0.0] Model name:                              AMD EPYC 7B12
+[    0.0] L2 cache:                                2 MiB (4 instances)
+[    0.0] L3 cache:                                16 MiB (1 instance)
+[    0.0] Mem:              50           1          41           0           7          49
+[    0.0] overlay         226G  2.5G  224G   2% /
+[    0.0] g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[    0.0] 2281654aaa20d2a33241158f081c03f1ca961164ad48e305e2c5d73b44c5cb74  boxbits.hpp
+[    0.0] bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696  bbcli.cpp
+[    0.0] 0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+[    0.0] 7d0900ccca482c815438cbfe5c08991a43d4a6a9fa5edff16a59313aa8106ab9  kit/columnar.hpp
+[    0.0] ce9bc3d22f28e576e23657d8531bbfe78abf5c7a76f0428d747e3694da0317ef  kit/core.hpp
+[    0.0] 15553a749ac4555cddd2a1ae3dc13e8c4c92b34323a81018d6121b7ad60cc189  kit/grid2l.cpp
+[    0.0] 09ba48342d78d274cac115967c22b5cb30db1bf542f0ef5beac243f03ae6e11b  kit/hint.cpp
+[    0.0] 32a68e76c0ec049b06e65d30cb54f1b44a1bec409f875d1ab596e0c44e7a70b6  kit/kernels.hpp
+[    0.0] 21423aff8fd65c04bf677a2226f8297eb971e4a46349eded3e120711416b0b35  kit/packers.hpp
+[    0.0] 534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4  kit/pagedtree.hpp
+[    0.0] aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3  kit/pagestore.hpp
+[    0.0] fce124047c4eecaeb53f34b3bca06b2a8f806f3b37a0f6fff7853f1d6a8a983b  kit/registry.cpp
+[    0.0] 9ad331058235c5af44f704bc2ed69d6ebf785d168a01ab15d2af5dea23243894  kit/scan.cpp
+[    0.0] 1ac086178880c9d47cd10a57a484ff56469e0c895f9bb2207dbd6870e4650161  kit/trees.cpp
+[    0.0] 73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52  kit/zonemap.cpp
+[    0.0] fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+[    0.0] 539fbdd842c5a269e3ec2a7b406bbf3796ef4b16d1ecf8cb3cb951f65926d5c1  known.py
+[    0.0] 9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+[    0.0] 57d4c4711ff6d0094388bb06f3670e85df7dcb58d10a86e9dcb0113442f762ce  prep.py
+[    0.0] a66866c656756e24e992baee39c56e131dc9b72933b715dfb57f545631d70c29  runs5.py
+[    0.0] 20b4b8b6256662d2b58af21f8c597649a90137cc9aa02018ba02ec32ccc95c8c  PLAN_S5.md
+[    0.0] 1e7f1b0f0da9787ae7446b763252ca8c70b4cee39da29c9144c671c6dac96107  goS5.sh
+[    0.0] 3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+[    0.0] start 03:49:16Z
+[    0.0] == prep gbif 03:49:16Z
+[    5.8] [    5.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004961
+[    5.8]             3903503 bytes, sha256 05ac79898d4bbc0d0e33e7080a83857f2447dd00a1e0353d7177bd3905a1e82a, 1.1 s
+[    6.2] [    5.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004330
+[    6.2]             18120894 bytes, sha256 c4150c848f3c4211f706bcf71203fcd973016cb11c3548a43abefe9b3f1d2165, 1.6 s
+[    6.4] [    6.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007092
+[    6.4]             17875753 bytes, sha256 fa876934bbfddfb871a2a3fab4ce75ed6914748314d14f80ce544e25da380c81, 1.7 s
+[    6.9] [    6.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001124
+[    6.9]             38339425 bytes, sha256 1879e8f27d3faf3730884637bac5b4074a59bf95ce2949d64cb0a70428d99e06, 2.2 s
+[    7.1] [    6.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000276
+[    7.1]             38572101 bytes, sha256 95b83dc89e3c87c5f51ef56bbc64e60cc888f911b8a66dc8f951831450cbdd53, 1.4 s
+[    7.3] [    6.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000320
+[    7.3]             30765214 bytes, sha256 1281a63f0335fec68e578227183fbbc47bddc50becae82fb96b538e592ac0092, 1.1 s
+[    7.6] [    7.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007732
+[    7.6]             17661613 bytes, sha256 062121f3037c56d93f2454cb8cc0f27156c32a275d78afc3c4f761a91fc0637c, 0.7 s
+[    8.3] [    7.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008806
+[    8.3]             34616586 bytes, sha256 35990bd446096521317fb094d711c2f62f75b13952f68474c6b10ca3504781d1, 1.2 s
+[    8.5] [    8.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003215
+[    8.5]             45215313 bytes, sha256 ae503d5439f9c7a00e26a7316b01eea6bfdca5e93270e087dac198ed9009ef62, 2.1 s
+[    8.7] [    8.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000138
+[    8.7]             40699441 bytes, sha256 a0707a108f93030e17a0d9df9b9e487c9c0bd8f8199f0128c592f500a5a4d0e3, 1.4 s
+[    8.9] [    8.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000554
+[    8.9]             40442229 bytes, sha256 70623579d4c96ca26f61b339a7bc2961fba50eed3eb4d85d13077087f61b3c27, 1.4 s
+[    9.3] [    8.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008000
+[    9.3]             16832621 bytes, sha256 f95ea2ee540e4786e3c22c52cccf466d9389f1bf81da4b42beb2931989b2d7f1, 0.8 s
+[    9.8] [    9.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009227
+[    9.8]             24714901 bytes, sha256 6cf0ef6c976aa62d1843b27a46ec6d08717a0a6403c777084800e1e1e1e1fcbb, 0.9 s
+[    9.8] [    9.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004361
+[    9.8]             26929553 bytes, sha256 e42a351433c6db433841d8738347af330df65074db264be7d9184e92d957cb52, 1.1 s
+[    9.9] [    9.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002797
+[    9.9]             41492038 bytes, sha256 c575976cde1e5ed5a1d95e7ea2d1eb13ab2c4daf8693af0e83b0ee9546687b0f, 1.5 s
+[   10.5] [   10.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007756
+[   10.5]             17647306 bytes, sha256 351445ef570dc9407e1daaa3fb073ae58490b7304c3edc6daa74097e1ed6b51a, 0.7 s
+[   10.7] [   10.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004226
+[   10.7]             4208834 bytes, sha256 ca56ca5a22fdaf85c9d6422cf99db2c7b62b9b081668c8d5315d718e110de4e0, 0.2 s
+[   11.2] [   10.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002673
+[   11.2]             41665019 bytes, sha256 507cb8b3724fd20bf17166b2043c8c9f0fd347d7b0b3053ae1819652390b688f, 1.4 s
+[   11.3] [   10.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000754
+[   11.3]             43408457 bytes, sha256 d89aa716194d6c915368f570fed54d6ef2b49806144f6b79d12609c0b8998ee2, 1.5 s
+[   11.5] [   11.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008947
+[   11.5]             48622162 bytes, sha256 ff3bbf0ea64c3403a87e69799b4cb40236c42b94a77770840ec1d25fcf216a28, 2.2 s
+[   11.5] [   11.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008955
+[   11.5]             1411878 bytes, sha256 3111fdb4f18cb4bdc05f6e2d5effbf93a731957ea83fb45209cd148911b23e4c, 0.2 s
+[   11.5] [   11.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003951
+[   11.5]             22395767 bytes, sha256 77b9ec8ff38db8e7b82f129d03d8978f139eb8b9f40734d17ab6ed7508f98b11, 0.8 s
+[   11.8] [   11.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004339
+[   11.8]             5158979 bytes, sha256 31aa43a3ba05d4984e9a40ca793c88071b0faae192a4eb2a09c16d09b787da9c, 0.3 s
+[   11.9] [   11.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007600
+[   11.9]             17718689 bytes, sha256 3fbd20c47c06137c882b5e1be8d3455d514338735a46efe54849304972161cae, 0.7 s
+[   12.0] [   11.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009848
+[   12.0]             3431276 bytes, sha256 d366a9c32643d6d7a65f366b69cd99d36540f9fd8ffee78af9b9589bbbd3f016, 0.2 s
+[   12.2] [   11.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007182
+[   12.2]             17720213 bytes, sha256 93983d63cc8af18b7479e12570ec98f8c54596d4f59d1126ddb07890e9c7ab81, 0.7 s
+[   13.4] [   13.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000571
+[   13.4]             42646407 bytes, sha256 ce737c2203528a520a2ee53b6ff3a01a74f2baf744f9dc28cdff342df5398ed3, 1.9 s
+[   14.9] [   14.5 s]   g_001124.parquet: 538713 records, total 538713
+[   15.4] [   15.0 s]   g_007092.parquet: 148306 records, total 687019
+[   15.8] [   15.3 s]   g_004330.parquet: 425850 records, total 1112869
+[   16.0] [   15.5 s]   g_004961.parquet: 172878 records, total 1285747
+[   17.1] [   16.7 s]   g_000276.parquet: 580434 records, total 1866181
+[   18.0] [   17.6 s]   g_000320.parquet: 429172 records, total 2295353
+[   19.2] [   18.8 s]   g_003215.parquet: 608913 records, total 2904266
+[   19.7] [   19.3 s]   g_007732.parquet: 145365 records, total 3049631
+[   20.0] [   19.6 s]   g_008806.parquet: 390619 records, total 3440250
+[   21.2] [   20.8 s]   g_000138.parquet: 546773 records, total 3987023
+[   22.5] [   22.1 s]   g_000554.parquet: 594697 records, total 4581720
+[   23.7] [   23.3 s]   g_002797.parquet: 579694 records, total 5161414
+[   24.0] [   23.6 s]   g_008000.parquet: 424179 records, total 5585593
+[   24.4] [   23.9 s]   g_004361.parquet: 493995 records, total 6079588
+[   24.7] [   24.3 s]   g_009227.parquet: 376724 records, total 6456312
+[   25.3] [   24.9 s]   g_008947.parquet: 866596 records, total 7322908
+[   26.3] [   25.9 s]   g_007756.parquet: 145232 records, total 7468140
+[   28.6] [   28.2 s]   g_002673.parquet: 562001 records, total 8030141
+[   30.7] [   30.3 s]   g_000754.parquet: 596329 records, total 8626470
+[   30.9] [   30.4 s]   g_004226.parquet: 123065 records, total 8749535
+[   32.0] [   31.5 s]   g_003951.parquet: 350428 records, total 9099963
+[   33.0] [   32.6 s]   g_007600.parquet: 146142 records, total 9246105
+[   33.1] [   32.7 s]   g_008955.parquet: 27059 records, total 9273164
+[   35.4] [   34.9 s]   g_000571.parquet: 594829 records, total 9867993
+[   35.6] [   35.1 s]   g_004339.parquet: 72848 records, total 9940841
+[   36.3] [   35.9 s]   g_007182.parquet: 146066 records, total 10086907
+[   36.5] [   36.0 s]   g_009848.parquet: 100360 records, total 10187267
+[   38.5] frozen list: 4212 requests, 2015-02-10T13:04:13 to 2026-12-23T23:38:45
+[   80.1] gbif8 n 10187267 d 8 train 1264 test 2948 groups in test 47 cold 120 limits of the test part known from training 0.2782 sha256 089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560 80 s
+[   80.1]    dimensions: lon, lat, date, month whole x1, elevation, depth, uncertainty, taxon
+[   83.1] gbifK n 9334254 of 10187267 | left out 853013 (8.37 percent) for a gap in lon, lat, date, month, taxon | marks of a gap now {'elevation': -430.0000305175781, 'depth': -1.401298464324817e-45, 'uncertainty': 0.10999999195337296} | sha256 475f2f04372f6cd542e2c1787c6c18ebcdd50027a482cc9cb76a0a4f9003c912
+[   85.3] checks 2118404  failures 0  open boxes 2849240  decided without exact values 1737724
+[   85.3] indexes with sorted blocks: 46
+[   85.3] certificate: open sides 3652770, lower bound 1001613 over all codes, in all runs
+[   85.3] RESULT: PASS
+[   85.3] == count 03:50:42Z
+[   85.4] [    86 s] == stream:gbifK 1714 s left
+[   85.4] [    86 s] gbifK same boxes and queries as before: {'boxes': True, 'queries': True, 'n': True}
+[   85.5] [    86 s] gbifK: stream of 3262 requests, 2948 different, 983 counted in the tables
+[   85.5] [    86 s] == main:gbifK 1714 s left
+[  125.0] [   126 s]     packed leaves: order R, groups of 64 boxes, 26390 pages, 92.6 bits per box, 608.972 leaf pages per logged query
+[  133.1] [   134 s]     packed leaves: order R, groups of 353 boxes, 26378 pages, 92.6 bits per box, 608.376 leaf pages per logged query
+[  141.4] [   142 s]     packed leaves: order B, groups of 64 boxes, 24969 pages, 87.7 bits per box, 202.713 leaf pages per logged query
+[  150.3] [   151 s]     packed leaves: order B, groups of 373 boxes, 24981 pages, 87.7 bits per box, 208.438 leaf pages per logged query
+[  154.1] [   155 s] gbifK       R:packed:64                    bytes 11.143 disk 10.957 pages 1081.5 near 23.231 fetch 1399.3 s 33.153  wrong 0
+[  154.2] [   155 s]    a_gbifK: 1 methods, 69 s
+[  164.8] [   166 s]     packed leaves: order B, groups of 64 boxes, 24969 pages, 87.7 bits per box, 0.000 leaf pages per logged query
+[  173.4] [   174 s] gbifK       R:packed:64:6.281              bytes 6.467 disk 10.957 pages 114.66 near 8.829 before 114.66 near 8.829 fetch 288.36 s 10.123 cache places 14313; used after the log 14313; after the test 14313; pages of the file 24969 wrong 0
+[  178.0] [   179 s] gbifK       R:packed:64:3.423              bytes 3.609 disk 10.957 pages 406.13 near 13.418 before 406.13 near 13.418 fetch 637.05 cache places 7800; used after the log 7800; after the test 7800; pages of the file 24969 wrong 0
+[  178.0] [   179 s]    c_gbifK: 2 methods, 24 s
+[  193.4] [   194 s] gbifK_s     Z:zone:6.476                   bytes 6.473 disk 12.151 pages 4.375 near 0.625 before 4.375 near 0.625 s 14.793 rows:512:Q1; cache places 1391; used after the log 1391; after the test 1391; pages of the file 2769 wrong 0
+[  193.4] [   194 s] gbifK_s     Z:zone:3.618                   bytes 3.615 disk 19.26 pages 5.5 near 1.875 before 5.5 near 1.875 cols:512:Q1; cache places 689; used after the log 689; after the test 689; pages of the file 4389 wrong 0
+[  193.4] [   194 s]    zs_gbifK: 2 methods, 15 s
+[  196.7] [   197 s] gbifK       K:qdtree:6.476                 bytes 6.476 disk 10.949 pages 241.49 near 8.881 before 241.49 near 8.881 s 42.154 leaf=4;pax=1; cache places 14733; used after the log 14733; after the test 14733; pages of the file 24952 wrong 0
+[  197.0] [   198 s] gbifK       K:qdtree:3.618                 bytes 3.618 disk 10.949 pages 590.84 near 11.075 before 590.84 near 11.075 s 0.335 leaf=4;pax=1; cache places 8220; used after the log 8220; after the test 8220; pages of the file 24952 wrong 0
+[  197.1] [   198 s]    k_qdtree_gbifK: 2 methods, 43 s
+[  201.3] [   202 s] gbifK       K:zonemap:6.476                bytes 6.476 disk 10.596 pages 63.933 near 5.294 before 63.933 near 5.294 s 46.697 g=4;order=1;pax=1; cache places 14734; used after the log 14734; after the test 14734; pages of the file 24147 wrong 0
+[  214.7] [   215 s] gbifK       Z:zone:6.476:rows:0:Q1         bytes 6.476 disk 10.75 pages 102.06 near 5.446 before 102.06 near 5.446 s 20.992 rows:512:Q1; cache places 14005; used after the log 14005; after the test 14005; pages of the file 24497 wrong 0
+[  226.9] [   228 s] gbifK       K:zonemap:3.618                bytes 3.618 disk 11.048 pages 880.06 near 13.753 before 880.06 near 13.753 s 25.688 g=2;order=1;pax=1; cache places 8220; used after the log 8220; after the test 8220; pages of the file 25178 wrong 0
+[  227.0] [   228 s]    k_zonemap_gbifK: 2 methods, 73 s
+[  233.2] [   234 s] gbifK       Z:zone:3.618:cols:0:Q1         bytes 3.618 disk 17.478 pages 151.29 near 20.067 before 151.29 near 20.067 s 18.484 cols:512:Q1; cache places 6982; used after the log 6982; after the test 6982; pages of the file 39830 wrong 0
+[  233.2] [   234 s]    z_gbifK: 2 methods, 40 s
+[  251.3] [   252 s] gbifK       K:crtree:6.476                 bytes 6.476 disk 16.69 open 24422 pages 1011.4 near 16.646 before 1011.4 near 16.646 s 96.698 alpha=0;b=8;pack=2; cache places 14697; used after the log 14697; after the test 14697; pages of the file 38034 wrong 0
+[  251.9] [   253 s] gbifK       K:crtree:3.618                 bytes 3.618 disk 16.69 open 24422 pages 1414.9 near 18.105 before 1414.9 near 18.105 s 0.58 alpha=0;b=8;pack=2; cache places 8184; used after the log 8184; after the test 8184; pages of the file 38034 wrong 0
+[  252.0] [   253 s]    k_crtree_gbifK: 2 methods, 98 s
+[  252.1] [   253 s] wrong answers: {'gbifK': 0} answer counts that differ from the loader: {} stopped: [] failed: []
+[  252.1] [   253 s] stages: [['stream:gbifK', 0, 86], ['main:gbifK', 167, 253]]
+[  252.1] [   253 s] done
+[  252.2] end 03:53:28Z
+return code 0 seconds 252.2
+
+##### cell 3
+127844 bytes 1a2ed504a1518622ad1638aec8988c11881fdc0eeadca0ead53ea84bcda9852c
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[170460 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"BOX-S5_known_rivals","archive_sha256":"b4b4b1352605ab0d8fb68312c8455dcbe722b353014194b7a2915b1d41683095","started_utc":"2026-12-26T03:49:16Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":252.2,"out_sha256":"1a2ed504a1518622ad1638aec8988c11881fdc0eeadca0ead53ea84bcda9852c","out_bytes":127844,"files":[["out/per_query.npz",247990],["out/tuning.txt",34026],["out/result.json",7750],["out/compile.log",210]],"result":{"sets":{"gbifK":[{"method":"R:packed:64:6.281","n":9334254,"d":8,"queries":3262,"bits_per_box":50.25,"mem_bytes_per_box":6.467,"dir_bytes_per_box":0.186,"row_bytes_per_box":10.957,"col_bytes_per_box":0.0,"prof_pages":114.657,"prof_joined":51.075,"near":8.829,"packed_pages":114.657,"packed_joined":51.075,"packed_near":8.829,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":288.358,"either_joined":78.439,"either_near":9.593,"open":0.0,"wrong":0,"kept":"cache places 14313; used after the log 14313; after the test 14313; pages of the file 24969","code_build_s":10.123,"order_s":3.12,"price":0,"answers":0.0},{"method":"R:packed:64:3.423","n":9334254,"d":8,"queries":3262,"bits_per_box":27.38,"mem_bytes_per_box":3.609,"dir_bytes_per_box":0.186,"row_bytes_per_box":10.957,"col_bytes_per_box":0.0,"prof_pages":406.128,"prof_joined":118.572,"near":13.418,"packed_pages":406.128,"packed_joined":118.572,"packed_near":13.418,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":637.055,"either_joined":124.5,"either_near":13.854,"open":0.0,"wrong":0,"kept":"cache places 7800; used after the log 7800; after the test 7800; pages of the file 24969","code_build_s":0.0,"order_s":3.12,"price":0,"answers":0.0},{"method":"K:qdtree:6.476","n":9334254,"d":8,"queries":3262,"bits_per_box":51.81,"mem_bytes_per_box":6.476,"dir_bytes_per_box":6.476,"row_bytes_per_box":10.949,"col_bytes_per_box":0.0,"prof_pages":241.49,"prof_joined":65.104,"near":8.881,"packed_pages":241.49,"packed_joined":65.104,"packed_near":8.881,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"leaf=4;pax=1; cache places 14733; used after the log 14733; after the test 14733; pages of the file 24952","code_build_s":42.154,"order_s":0.0,"price":0,"answers":176873.1},{"method":"K:qdtree:3.618","n":9334254,"d":8,"queries":3262,"bits_per_box":28.94,"mem_bytes_per_box":3.618,"dir_bytes_per_box":3.618,"row_bytes_per_box":10.949,"col_bytes_per_box":0.0,"prof_pages":590.838,"prof_joined":80.297,"near":11.075,"packed_pages":590.838,"packed_joined":80.297,"packed_near":11.075,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"leaf=4;pax=1; cache places 8220; used after the log 8220; after the test 8220; pages of the file 24952","code_build_s":0.335,"order_s":0.0,"price":0,"answers":176873.1},{"method":"K:zonemap:6.476","n":9334254,"d":8,"queries":3262,"bits_per_box":51.81,"mem_bytes_per_box":6.476,"dir_bytes_per_box":6.476,"row_bytes_per_box":10.596,"col_bytes_per_box":0.0,"prof_pages":63.933,"prof_joined":24.613,"near":5.294,"packed_pages":63.933,"packed_joined":24.613,"packed_near":5.294,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"g=4;order=1;pax=1; cache places 14734; used after the log 14734; after the test 14734; pages of the file 24147","code_build_s":46.697,"order_s":0.0,"price":0,"answers":176873.1},{"method":"K:zonemap:3.618","n":9334254,"d":8,"queries":3262,"bits_per_box":28.94,"mem_bytes_per_box":3.618,"dir_bytes_per_box":3.618,"row_bytes_per_box":11.048,"col_bytes_per_box":0.0,"prof_pages":880.058,"prof_joined":108.986,"near":13.753,"packed_pages":880.058,"packed_joined":108.986,"packed_near":13.753,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"g=2;order=1;pax=1; cache places 8220; used after the log 8220; after the test 8220; pages of the file 25178","code_build_s":25.688,"order_s":0.0,"price":0,"answers":176873.1},{"method":"Z:zone:6.476:rows:0:Q1","n":9334254,"d":8,"queries":3262,"bits_per_box":51.8,"mem_bytes_per_box":6.476,"dir_bytes_per_box":6.476,"row_bytes_per_box":10.75,"col_bytes_per_box":0.0,"prof_pages":102.064,"prof_joined":22.105,"near":5.446,"packed_pages":102.064,"packed_joined":22.105,"packed_near":5.446,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"rows:512:Q1; cache places 14005; used after the log 14005; after the test 14005; pages of the file 24497","code_build_s":20.992,"order_s":10.08,"price":0,"answers":0.0},{"method":"Z:zone:3.618:cols:0:Q1","n":9334254,"d":8,"queries":3262,"bits_per_box":28.94,"mem_bytes_per_box":3.618,"dir_bytes_per_box":3.618,"row_bytes_per_box":17.478,"col_bytes_per_box":0.0,"prof_pages":151.29,"prof_joined":63.084,"near":20.067,"packed_pages":151.29,"packed_joined":63.084,"packed_near":20.067,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":0.0,"wrong":0,"kept":"cols:512:Q1; cache places 6982; used after the log 6982; after the test 6982; pages of the file 39830","code_build_s":18.484,"order_s":9.85,"price":0,"answers":0.0},{"method":"K:crtree:6.476","n":9334254,"d":8,"queries":3262,"bits_per_box":51.81,"mem_bytes_per_box":6.476,"dir_bytes_per_box":6.476,"row_bytes_per_box":16.69,"col_bytes_per_box":0.0,"prof_pages":1011.406,"prof_joined":172.601,"near":16.646,"packed_pages":1011.406,"packed_joined":172.601,"packed_near":16.646,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":24422.036,"wrong":0,"kept":"alpha=0;b=8;pack=2; cache places 14697; used after the log 14697; after the test 14697; pages of the file 38034","code_build_s":96.698,"order_s":0.0,"price":0,"answers":176873.1},{"method":"K:crtree:3.618","n":9334254,"d":8,"queries":3262,"bits_per_box":28.94,"mem_bytes_per_box":3.618,"dir_bytes_per_box":3.618,"row_bytes_per_box":16.69,"col_bytes_per_box":0.0,"prof_pages":1414.914,"prof_joined":198.497,"near":18.105,"packed_pages":1414.914,"packed_joined":198.497,"packed_near":18.105,"col_pages":0.0,"col_joined":0.0,"col_near":0.0,"either_pages":0.0,"either_joined":0.0,"either_near":0.0,"open":24422.036,"wrong":0,"kept":"alpha=0;b=8;pack=2; cache places 8184; used after the log 8184; after the test 8184; pages of the file 38034","code_build_s":0.58,"order_s":0.0,"price":0,"answers":176873.1}]},"facts":{"gbifK":{"n":9334254,"d":8,"train":1264,"test":2948,"sha256":"475f2f04372f6cd542e2c1787c6c18ebcdd50027a482cc9cb76a0a4f9003c912","sha256_test":"e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12","same_as_before":{"boxes":true,"queries":true,"n":true},"stream":3262,"different":2948,"counted":983,"repeated":314}},"stages":[["stream:gbifK",0,86],["main:gbifK",167,253]],"stopped":[],"failed":[],"from_S":{"gbifK":{"L":92.42,"S4":23,"S2":46,"bare":{"46":{"tree":"R:packed:64:6.281","zone":""},"23":{"tree":"R:packed:64:3.423","zone":""}},"memory":{"46":6.476,"23":3.618},"sha256":"475f2f04372f6cd542e2c1787c6c18ebcdd50027a482cc9cb76a0a4f9003c912","sha256_test":"e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12","n":9334254,"d":8,"test":983,"note":"memory of our index by price on these records, BOX-S4_known_values; checksum of the records from the same run"}},"fill":5,"seconds":253,"wrong":{"gbifK":0}}}
+===RESULT_JSON_END===

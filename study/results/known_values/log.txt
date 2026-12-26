@@ -1,0 +1,196 @@
+##### cell 1
+{
+ "job": "BOX-S4_known_values",
+ "archive_sha256": "fb4f7431bcb21c9a5ae117ed66e552e1cea8419309cae0485292d151f9a205cb",
+ "started_utc": "2026-12-26T03:31:55Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[    0.0] CPU(s):                                  8
+[    0.0] Model name:                              AMD EPYC 7B12
+[    0.0] Mem:              50           1          46           0           3          49
+[    0.0] overlay         226G  440M  226G   1% /
+[    0.0] g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[    0.0] 29f75fe35bd87ee086f62483918ea56a23f97738e9c1fc2342fe180d2614e0ff  boxbits.hpp
+[    0.0] 1aefc6325f29af9944c780dcdaaf0c50a81f21055b4839522a0585d03897eb08  bbcli.cpp
+[    0.0] 0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+[    0.0] fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+[    0.0] 539fbdd842c5a269e3ec2a7b406bbf3796ef4b16d1ecf8cb3cb951f65926d5c1  known.py
+[    0.0] 9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+[    0.0] 57d4c4711ff6d0094388bb06f3670e85df7dcb58d10a86e9dcb0113442f762ce  prep.py
+[    0.0] 9801a6dfa6be2ce03d1c9d8020176f86a68434c07c900e0ed4a46a3609268cc1  runs4.py
+[    0.0] 3d678050789dcb59d1db97f51b456db6fb7c0758c22af7021b8da06e44d50dac  PLAN_S4.md
+[    0.0] 7941d87e11439f18a0a393a27e0dc8a6f644c320bd28d25c7973a03fb7aedb75  goS4.sh
+[    0.0] 8392b71ca2bf9512c07d50c7c02856622f9382abfaa60b505bd283e62c59d646  control.json
+[    0.0] 3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+[    0.0] start 03:31:55Z
+[    0.0] == prep 03:31:55Z
+[    5.0] [    4.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004330
+[    5.0]             18120894 bytes, sha256 c4150c848f3c4211f706bcf71203fcd973016cb11c3548a43abefe9b3f1d2165, 1.4 s
+[    5.1] [    4.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007092
+[    5.1]             17875753 bytes, sha256 fa876934bbfddfb871a2a3fab4ce75ed6914748314d14f80ce544e25da380c81, 1.4 s
+[    5.7] [    5.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001124
+[    5.7]             38339425 bytes, sha256 1879e8f27d3faf3730884637bac5b4074a59bf95ce2949d64cb0a70428d99e06, 2.0 s
+[    5.9] [    5.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000320
+[    5.9]             30765214 bytes, sha256 1281a63f0335fec68e578227183fbbc47bddc50becae82fb96b538e592ac0092, 0.9 s
+[    6.1] [    5.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000276
+[    6.1]             38572101 bytes, sha256 95b83dc89e3c87c5f51ef56bbc64e60cc888f911b8a66dc8f951831450cbdd53, 1.0 s
+[    6.2] [    5.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004961
+[    6.2]             3903503 bytes, sha256 05ac79898d4bbc0d0e33e7080a83857f2447dd00a1e0353d7177bd3905a1e82a, 2.5 s
+[    6.5] [    6.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007732
+[    6.5]             17661613 bytes, sha256 062121f3037c56d93f2454cb8cc0f27156c32a275d78afc3c4f761a91fc0637c, 0.6 s
+[    7.1] [    6.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008806
+[    7.1]             34616586 bytes, sha256 35990bd446096521317fb094d711c2f62f75b13952f68474c6b10ca3504781d1, 1.1 s
+[    7.2] [    6.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003215
+[    7.2]             45215313 bytes, sha256 ae503d5439f9c7a00e26a7316b01eea6bfdca5e93270e087dac198ed9009ef62, 1.5 s
+[    7.6] [    7.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000554
+[    7.6]             40442229 bytes, sha256 70623579d4c96ca26f61b339a7bc2961fba50eed3eb4d85d13077087f61b3c27, 1.1 s
+[    7.6] [    7.3 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000138
+[    7.6]             40699441 bytes, sha256 a0707a108f93030e17a0d9df9b9e487c9c0bd8f8199f0128c592f500a5a4d0e3, 1.5 s
+[    7.8] [    7.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008000
+[    7.8]             16832621 bytes, sha256 f95ea2ee540e4786e3c22c52cccf466d9389f1bf81da4b42beb2931989b2d7f1, 0.6 s
+[    8.3] [    7.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002797
+[    8.3]             41492038 bytes, sha256 c575976cde1e5ed5a1d95e7ea2d1eb13ab2c4daf8693af0e83b0ee9546687b0f, 1.1 s
+[    8.4] [    8.0 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004361
+[    8.4]             26929553 bytes, sha256 e42a351433c6db433841d8738347af330df65074db264be7d9184e92d957cb52, 0.8 s
+[    8.5] [    8.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009227
+[    8.5]             24714901 bytes, sha256 6cf0ef6c976aa62d1843b27a46ec6d08717a0a6403c777084800e1e1e1e1fcbb, 0.9 s
+[    8.8] [    8.5 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007756
+[    8.8]             17647306 bytes, sha256 351445ef570dc9407e1daaa3fb073ae58490b7304c3edc6daa74097e1ed6b51a, 0.5 s
+[    9.1] [    8.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004226
+[    9.1]             4208834 bytes, sha256 ca56ca5a22fdaf85c9d6422cf99db2c7b62b9b081668c8d5315d718e110de4e0, 0.3 s
+[    9.4] [    9.1 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008947
+[    9.4]             48622162 bytes, sha256 ff3bbf0ea64c3403a87e69799b4cb40236c42b94a77770840ec1d25fcf216a28, 1.6 s
+[    9.5] [    9.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002673
+[    9.5]             41665019 bytes, sha256 507cb8b3724fd20bf17166b2043c8c9f0fd347d7b0b3053ae1819652390b688f, 1.2 s
+[    9.7] [    9.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003951
+[    9.7]             22395767 bytes, sha256 77b9ec8ff38db8e7b82f129d03d8978f139eb8b9f40734d17ab6ed7508f98b11, 0.6 s
+[    9.7] [    9.4 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008955
+[    9.7]             1411878 bytes, sha256 3111fdb4f18cb4bdc05f6e2d5effbf93a731957ea83fb45209cd148911b23e4c, 0.2 s
+[   10.0] [    9.6 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004339
+[   10.0]             5158979 bytes, sha256 31aa43a3ba05d4984e9a40ca793c88071b0faae192a4eb2a09c16d09b787da9c, 0.3 s
+[   10.0] [    9.7 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000754
+[   10.0]             43408457 bytes, sha256 d89aa716194d6c915368f570fed54d6ef2b49806144f6b79d12609c0b8998ee2, 1.5 s
+[   10.1] [    9.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007600
+[   10.1]             17718689 bytes, sha256 3fbd20c47c06137c882b5e1be8d3455d514338735a46efe54849304972161cae, 0.7 s
+[   10.2] [    9.9 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009848
+[   10.2]             3431276 bytes, sha256 d366a9c32643d6d7a65f366b69cd99d36540f9fd8ffee78af9b9589bbbd3f016, 0.2 s
+[   10.5] [   10.2 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007182
+[   10.5]             17720213 bytes, sha256 93983d63cc8af18b7479e12570ec98f8c54596d4f59d1126ddb07890e9c7ab81, 0.5 s
+[   11.1] [   10.8 s] https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000571
+[   11.1]             42646407 bytes, sha256 ce737c2203528a520a2ee53b6ff3a01a74f2baf744f9dc28cdff342df5398ed3, 1.4 s
+[   12.6] [   12.3 s]   g_001124.parquet: 538713 records, total 538713
+[   13.1] [   12.8 s]   g_007092.parquet: 148306 records, total 687019
+[   13.5] [   13.2 s]   g_004330.parquet: 425850 records, total 1112869
+[   13.7] [   13.4 s]   g_004961.parquet: 172878 records, total 1285747
+[   14.8] [   14.5 s]   g_000276.parquet: 580434 records, total 1866181
+[   15.7] [   15.4 s]   g_000320.parquet: 429172 records, total 2295353
+[   17.0] [   16.7 s]   g_003215.parquet: 608913 records, total 2904266
+[   17.5] [   17.2 s]   g_007732.parquet: 145365 records, total 3049631
+[   17.8] [   17.4 s]   g_008806.parquet: 390619 records, total 3440250
+[   18.9] [   18.6 s]   g_000138.parquet: 546773 records, total 3987023
+[   20.4] [   20.0 s]   g_000554.parquet: 594697 records, total 4581720
+[   22.8] [   22.5 s]   g_002797.parquet: 579694 records, total 5161414
+[   23.3] [   22.9 s]   g_008000.parquet: 424179 records, total 5585593
+[   23.7] [   23.4 s]   g_004361.parquet: 493995 records, total 6079588
+[   24.1] [   23.8 s]   g_009227.parquet: 376724 records, total 6456312
+[   24.9] [   24.6 s]   g_008947.parquet: 866596 records, total 7322908
+[   25.7] [   25.4 s]   g_007756.parquet: 145232 records, total 7468140
+[   27.9] [   27.6 s]   g_002673.parquet: 562001 records, total 8030141
+[   30.1] [   29.8 s]   g_000754.parquet: 596329 records, total 8626470
+[   30.3] [   29.9 s]   g_004226.parquet: 123065 records, total 8749535
+[   31.7] [   31.4 s]   g_003951.parquet: 350428 records, total 9099963
+[   32.6] [   32.3 s]   g_007600.parquet: 146142 records, total 9246105
+[   32.7] [   32.3 s]   g_008955.parquet: 27059 records, total 9273164
+[   34.8] [   34.5 s]   g_000571.parquet: 594829 records, total 9867993
+[   35.1] [   34.8 s]   g_004339.parquet: 72848 records, total 9940841
+[   35.9] [   35.6 s]   g_007182.parquet: 146066 records, total 10086907
+[   36.1] [   35.7 s]   g_009848.parquet: 100360 records, total 10187267
+[   37.9] frozen list: 4212 requests, 2015-02-10T13:04:13 to 2026-12-23T23:38:45
+[   79.8] gbif8 n 10187267 d 8 train 1264 test 2948 groups in test 47 cold 120 limits of the test part known from training 0.2782 sha256 089a3bb3ffed066155f8b142182496a8262ec719fb93364c56c788c78c2d5560 80 s
+[   79.8]    dimensions: lon, lat, date, month whole x1, elevation, depth, uncertainty, taxon
+[   82.5] gbifK n 9334254 of 10187267 | left out 853013 (8.37 percent) for a gap in lon, lat, date, month, taxon | marks of a gap now {'elevation': -430.0000305175781, 'depth': -1.401298464324817e-45, 'uncertainty': 0.10999999195337296} | sha256 475f2f04372f6cd542e2c1787c6c18ebcdd50027a482cc9cb76a0a4f9003c912
+[   82.7] checks 2118404  failures 0  open boxes 2849254  decided without exact values 1737724
+[   82.7] indexes with sorted blocks: 46
+[   82.7] certificate: open sides 3652775, lower bound 1001613 over all codes, in all runs
+[   82.7] RESULT: PASS
+[   82.7] == count 03:33:18Z
+[   91.2] [    92 s]     control | tuned Hauto64: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 25.857 (start 26.132), 24 choices tried
+[  100.8] [   101 s] control    H:auto:46:b      bits 45.82 bytes 6.505 open 920.06 rows 125.78 cols 72.804 s 7.083 cols; pages per logged query: rows 135.587, columns 64.082 wrong 0
+[  111.1] [   111 s] control    H:auto:23:b      bits 22.99 bytes 3.651 open 5721.8 rows 282.4 cols 194.82 s 0.605 cols; pages per logged query: rows 210.037, columns 131.491 wrong 0
+[  111.1] [   112 s]    control: 2 of 2 rows, 28 s
+[  111.1] [   112 s] CHECK control: same records and requests as in the manuscript: {'n': True, 'sha256': True, 'sha256_train': True, 'sha256_test': True} | stored rows of our index: 18 of 18 arrays equal PASS
+[  124.2] [   125 s]     ours_P | price at 23 bits in the Hilbert order: 2.982e-05
+[  135.8] [   136 s]     ours_P | tuned P2.98158e-05auto23: rule 0 sm 0.02 eps 0.05 prior 0.0001, held-out pages 15.772 (start 39.174), 43 choices tried
+[  147.0] [   147 s] ours_P     P:auto:23:b      bits 22.72 bytes 3.618 open 8792.3 rows 224.85 cols 109.31 s 9.4 cols; pages per logged query: rows 42.732, columns 16.353 wrong 0
+[  148.3] [   149 s]     ours_P | price at 46 bits in the Hilbert order: 6.955e-07
+[  160.9] [   161 s]     ours_P | tuned P6.95474e-07auto46: rule 0 sm 0.002 eps 1 prior 0.0001, held-out pages 2.808 (start 3.435), 52 choices tried
+[  171.3] [   172 s] ours_P     P:auto:46:b      bits 45.58 bytes 6.476 open 1127.4 rows 9.452 cols 4.218 s 10.564 cols; pages per logged query: rows 6.016, columns 1.000 wrong 0
+[  171.3] [   172 s]    ours_P: 2 of 2 rows, 60 s
+[  178.4] [   179 s]     ours_H | tuned Hauto64: rule 0 sm 0.02 eps 1 prior 0.1, held-out pages 5.434 (start 5.435), 29 choices tried
+[  189.5] [   190 s] ours_H     H:auto:23:b      bits 22.76 bytes 3.623 open 9480.9 rows 305.07 cols 203.7 s 7.279 cols; pages per logged query: rows 248.697, columns 138.799 wrong 0
+[  197.2] [   198 s] ours_H     H:auto:46:b      bits 45.87 bytes 6.511 open 3309.3 rows 44.966 cols 31.212 s 0.602 cols; pages per logged query: rows 19.938, columns 9.112 wrong 0
+[  197.3] [   198 s]    ours_H: 2 of 2 rows, 26 s
+[  202.6] [   203 s]     rule_H | tuned Hcol264: rule 2 sm 0.02 eps 0.2 prior 0.1, held-out pages 5.067 (start 6.403), 24 choices tried
+[  212.2] [   213 s] rule_H     H:col2:23:b      bits 22.89 bytes 3.637 open 21993 rows 963.15 cols 476.38 s 5.349 cols; pages per logged query: rows 928.986, columns 395.263 wrong 0
+[  214.7] [   215 s] rule_H     H:rot2:23:b      bits 22.79 bytes 3.625 open 22842 rows 1331.3 cols 536.94 s 0.323 cols; pages per logged query: rows 1335.771, columns 476.256 wrong 0
+[  216.6] [   217 s] rule_H     H:col2:46:b      bits 45.63 bytes 6.48 open 3942.2 rows 153.5 cols 104.8 s 0.456 cols; pages per logged query: rows 129.331, columns 77.290 wrong 0
+[  218.5] [   219 s] rule_H     H:rot2:46:b      bits 45.36 bytes 6.445 open 4333.1 rows 265.6 cols 153.5 s 0.391 cols; pages per logged query: rows 282.411, columns 145.877 wrong 0
+[  218.5] [   219 s]    rule_H: 4 of 4 rows, 21 s
+[  220.0] [   220 s]     rule_P | price at 23 bits in the Hilbert order: 2.982e-05
+[  224.2] [   225 s]     rule_P | tuned P2.98158e-05col223: rule 2 sm 0.02 eps 0.2 prior 0.001, held-out pages 96.744 (start 423.634), 24 choices tried
+[  234.3] [   235 s] rule_P     P:col2:23:b      bits 22.94 bytes 3.643 open 16487 rows 578.63 cols 280.14 s 4.543 cols; pages per logged query: rows 422.974, columns 213.473 wrong 0
+[  235.9] [   236 s]     rule_P | price at 46 bits in the Hilbert order: 6.955e-07
+[  239.8] [   240 s]     rule_P | tuned P6.95474e-07col246: rule 1 sm 0.02 eps 0.2 prior 0.0001, held-out pages 5.358 (start 140.400), 24 choices tried
+[  250.3] [   251 s] rule_P     P:col2:46:b      bits 45.31 bytes 6.44 open 1661 rows 115.13 cols 67.992 s 4.302 cols; pages per logged query: rows 22.166, columns 12.283 wrong 0
+[  250.4] [   251 s]    rule_P: 2 of 2 rows, 32 s
+[  258.8] [   259 s]     rule_B | tuned Bcol264: rule 1 sm 0.02 eps 0.2 prior 0.1, held-out pages 12.852 (start 13.454), 24 choices tried
+[  268.8] [   269 s] rule_B     B:col2:23:b      bits 22.89 bytes 3.638 open 20713 rows 705.12 cols 451.13 s 5.556 cols; pages per logged query: rows 139.872, columns 93.640 wrong 0
+[  271.0] [   271 s] rule_B     B:rot2:23:b      bits 22.69 bytes 3.612 open 30677 rows 737.17 cols 464.89 s 0.324 cols; pages per logged query: rows 134.542, columns 94.571 wrong 0
+[  272.9] [   273 s] rule_B     B:col2:46:b      bits 45.79 bytes 6.5 open 5562.1 rows 327.97 cols 218.17 s 0.564 cols; pages per logged query: rows 68.265, columns 38.659 wrong 0
+[  274.6] [   275 s] rule_B     B:rot2:46:b      bits 45.84 bytes 6.506 open 6170.4 rows 394.69 cols 232.84 s 0.489 cols; pages per logged query: rows 72.433, columns 38.267 wrong 0
+[  274.6] [   275 s]    rule_B: 4 of 4 rows, 24 s
+[  281.6] [   282 s]     rule_R | tuned Rcol264: rule 0 sm 0.02 eps 0.2 prior 0.02, held-out pages 12.856 (start 12.734), 24 choices tried
+[  293.2] [   294 s] rule_R     R:col2:23:b      bits 22.92 bytes 3.641 open 59155 rows 1676.9 cols 1230.3 s 4.876 cols; pages per logged query: rows 301.182, columns 255.234 wrong 0
+[  296.8] [   297 s] rule_R     R:rot2:23:b      bits 22.72 bytes 3.615 open 58589 rows 1673.6 cols 1227 s 0.326 cols; pages per logged query: rows 300.467, columns 254.164 wrong 0
+[  298.8] [   299 s] rule_R     R:col2:46:b      bits 45.61 bytes 6.477 open 4169.9 rows 559.49 cols 358.94 s 0.43 cols; pages per logged query: rows 91.641, columns 54.830 wrong 0
+[  301.0] [   301 s] rule_R     R:rot2:46:b      bits 45.99 bytes 6.524 open 3754.9 rows 515.8 cols 324.45 s 0.563 cols; pages per logged query: rows 82.622, columns 46.853 wrong 0
+[  301.1] [   301 s]    rule_R: 4 of 4 rows, 26 s
+[  301.1] [   301 s] rows 18 of 18 | wrong answers 0 | stopped [] failed []
+[  301.1] [   301 s] done
+[  301.1] end 03:36:56Z
+return code 0 seconds 301.1
+
+##### cell 3
+89312 bytes e3b5ffd8c704feb11e2e122f314e5f90aa894f1afcdb27beddd27831e3d49d4e
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[119084 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"BOX-S4_known_values","archive_sha256":"fb4f7431bcb21c9a5ae117ed66e552e1cea8419309cae0485292d151f9a205cb","started_utc":"2026-12-26T03:31:55Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":301.1,"out_sha256":"e3b5ffd8c704feb11e2e122f314e5f90aa894f1afcdb27beddd27831e3d49d4e","out_bytes":89312,"files":[["out/per_query.npz",95562],["out/result.json",9802],["out/compile.log",210]],"result":{"facts":{"n":9334254,"d":8,"from_n":10187267,"left_out":853013,"left_out_by":["lon","lat","date","month","taxon"],"missing":{"lon":112684,"lat":112684,"date":806372,"month":806372,"elevation":9414521,"depth":10033177,"uncertainty":6903850,"taxon":15767},"mark_before":{"lon":-198.0,"lat":-99.0,"date":-33198.30078125,"month":0.0,"elevation":-1111.5,"depth":-55.0,"uncertainty":-506462.1875,"taxon":-7226.64990234375},"mark_after":{"elevation":-430.0000305175781,"depth":-1.401298464324817e-45,"uncertainty":0.10999999195337296},"sha256":"475f2f04372f6cd542e2c1787c6c18ebcdd50027a482cc9cb76a0a4f9003c912","sha256_train":"a4de2958792cdd5b715add2095154593193ab495010237ea5ae94d09973bb8b5","sha256_test":"e43baa1e12ba3554e272196a6c4e41743dd86dde78a4bd368847a6e74ae95e12","dims":[{"name":"lon","unit":"deg","whole_scale":0.0,"missing":112684},{"name":"lat","unit":"deg","whole_scale":0.0,"missing":112684},{"name":"date","unit":"day since 1700-01-01","whole_scale":0.0,"missing":806372},{"name":"month","unit":"1","whole_scale":1.0,"missing":806372},{"name":"elevation","unit":"m","whole_scale":0.0,"missing":9414521},{"name":"depth","unit":"m","whole_scale":0.0,"missing":10033177},{"name":"uncertainty","unit":"m","whole_scale":0.0,"missing":6903850},{"name":"taxon","unit":"pre-order number","whole_scale":0.0,"missing":15767}]},"rows":[{"method":"P:auto:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.72,"mem_bytes_per_box":3.618,"dir_bytes_per_box":0.543,"row_bytes_per_box":10.319,"answers":90555.76,"open":8792.331,"price":6.055e-06,"prof_pages":572.099,"packed_pages":224.847,"packed_near":6.906,"col_pages":109.314,"col_near":13.041,"wrong":0,"kept":"cols; pages per logged query: rows 42.732, columns 16.353","code_build_s":9.4},{"method":"P:auto:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.58,"mem_bytes_per_box":6.476,"dir_bytes_per_box":0.543,"row_bytes_per_box":9.367,"answers":90555.76,"open":1127.408,"price":1.151e-07,"prof_pages":30.435,"packed_pages":9.452,"packed_near":1.413,"col_pages":4.218,"col_near":1.882,"wrong":0,"kept":"cols; pages per logged query: rows 6.016, columns 1.000","code_build_s":10.564},{"method":"H:auto:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.76,"mem_bytes_per_box":3.623,"dir_bytes_per_box":0.543,"row_bytes_per_box":9.99,"answers":90555.76,"open":9480.943,"price":7.867e-05,"prof_pages":796.576,"packed_pages":305.074,"packed_near":24.233,"col_pages":203.703,"col_near":23.681,"wrong":0,"kept":"cols; pages per logged query: rows 248.697, columns 138.799","code_build_s":7.279},{"method":"H:auto:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.87,"mem_bytes_per_box":6.511,"dir_bytes_per_box":0.543,"row_bytes_per_box":9.876,"answers":90555.76,"open":3309.306,"price":2.354e-06,"prof_pages":119.249,"packed_pages":44.966,"packed_near":4.874,"col_pages":31.212,"col_near":7.592,"wrong":0,"kept":"cols; pages per logged query: rows 19.938, columns 9.112","code_build_s":0.602},{"method":"H:col2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.89,"mem_bytes_per_box":3.637,"dir_bytes_per_box":0.541,"row_bytes_per_box":9.671,"answers":90555.76,"open":21992.581,"price":0,"prof_pages":2043.997,"packed_pages":963.155,"packed_near":48.752,"col_pages":476.38,"col_near":37.335,"wrong":0,"kept":"cols; pages per logged query: rows 928.986, columns 395.263","code_build_s":5.349},{"method":"H:rot2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.79,"mem_bytes_per_box":3.625,"dir_bytes_per_box":0.541,"row_bytes_per_box":9.671,"answers":90555.76,"open":22842.143,"price":0,"prof_pages":2858.084,"packed_pages":1331.26,"packed_near":48.372,"col_pages":536.942,"col_near":34.871,"wrong":0,"kept":"cols; pages per logged query: rows 1335.771, columns 476.256","code_build_s":0.323},{"method":"H:col2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.63,"mem_bytes_per_box":6.48,"dir_bytes_per_box":0.541,"row_bytes_per_box":9.671,"answers":90555.76,"open":3942.172,"price":0,"prof_pages":304.164,"packed_pages":153.505,"packed_near":21.143,"col_pages":104.802,"col_near":18.362,"wrong":0,"kept":"cols; pages per logged query: rows 129.331, columns 77.290","code_build_s":0.456},{"method":"H:rot2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.36,"mem_bytes_per_box":6.445,"dir_bytes_per_box":0.541,"row_bytes_per_box":9.671,"answers":90555.76,"open":4333.056,"price":0,"prof_pages":469.402,"packed_pages":265.597,"packed_near":31.751,"col_pages":153.498,"col_near":18.492,"wrong":0,"kept":"cols; pages per logged query: rows 282.411, columns 145.877","code_build_s":0.391},{"method":"P:col2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.94,"mem_bytes_per_box":3.643,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.254,"answers":90555.76,"open":16486.742,"price":0,"prof_pages":1759.887,"packed_pages":578.634,"packed_near":38.202,"col_pages":280.136,"col_near":34.915,"wrong":0,"kept":"cols; pages per logged query: rows 422.974, columns 213.473","code_build_s":4.543},{"method":"P:col2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.31,"mem_bytes_per_box":6.44,"dir_bytes_per_box":0.541,"row_bytes_per_box":9.402,"answers":90555.76,"open":1661.05,"price":0,"prof_pages":206.413,"packed_pages":115.13,"packed_near":8.034,"col_pages":67.992,"col_near":13.084,"wrong":0,"kept":"cols; pages per logged query: rows 22.166, columns 12.283","code_build_s":4.302},{"method":"B:col2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.89,"mem_bytes_per_box":3.638,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.958,"answers":90555.76,"open":20712.556,"price":0,"prof_pages":1656.106,"packed_pages":705.115,"packed_near":20.784,"col_pages":451.129,"col_near":55.028,"wrong":0,"kept":"cols; pages per logged query: rows 139.872, columns 93.640","code_build_s":5.556},{"method":"B:rot2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.69,"mem_bytes_per_box":3.612,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.958,"answers":90555.76,"open":30677.444,"price":0,"prof_pages":1827.826,"packed_pages":737.17,"packed_near":19.909,"col_pages":464.894,"col_near":55.06,"wrong":0,"kept":"cols; pages per logged query: rows 134.542, columns 94.571","code_build_s":0.324},{"method":"B:col2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.79,"mem_bytes_per_box":6.5,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.958,"answers":90555.76,"open":5562.114,"price":0,"prof_pages":592.63,"packed_pages":327.969,"packed_near":18.761,"col_pages":218.171,"col_near":31.374,"wrong":0,"kept":"cols; pages per logged query: rows 68.265, columns 38.659","code_build_s":0.564},{"method":"B:rot2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.84,"mem_bytes_per_box":6.506,"dir_bytes_per_box":0.541,"row_bytes_per_box":10.958,"answers":90555.76,"open":6170.387,"price":0,"prof_pages":741.94,"packed_pages":394.687,"packed_near":17.513,"col_pages":232.844,"col_near":28.233,"wrong":0,"kept":"cols; pages per logged query: rows 72.433, columns 38.267","code_build_s":0.489},{"method":"R:col2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.92,"mem_bytes_per_box":3.641,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.58,"answers":90555.76,"open":59154.751,"price":0,"prof_pages":5367.808,"packed_pages":1676.905,"packed_near":22.316,"col_pages":1230.292,"col_near":76.428,"wrong":0,"kept":"cols; pages per logged query: rows 301.182, columns 255.234","code_build_s":4.876},{"method":"R:rot2:23:b","n":9334254,"d":8,"queries":983,"bits_per_box":22.72,"mem_bytes_per_box":3.615,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.58,"answers":90555.76,"open":58588.834,"price":0,"prof_pages":5348.249,"packed_pages":1673.649,"packed_near":22.335,"col_pages":1226.952,"col_near":76.225,"wrong":0,"kept":"cols; pages per logged query: rows 300.467, columns 254.164","code_build_s":0.326},{"method":"R:col2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.61,"mem_bytes_per_box":6.477,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.58,"answers":90555.76,"open":4169.891,"price":0,"prof_pages":1137.261,"packed_pages":559.49,"packed_near":21.46,"col_pages":358.938,"col_near":35.61,"wrong":0,"kept":"cols; pages per logged query: rows 91.641, columns 54.830","code_build_s":0.43},{"method":"R:rot2:46:b","n":9334254,"d":8,"queries":983,"bits_per_box":45.99,"mem_bytes_per_box":6.524,"dir_bytes_per_box":0.541,"row_bytes_per_box":11.58,"answers":90555.76,"open":3754.923,"price":0,"prof_pages":1034.828,"packed_pages":515.803,"packed_near":20.086,"col_pages":324.452,"col_near":30.404,"wrong":0,"kept":"cols; pages per logged query: rows 82.622, columns 46.853","code_build_s":0.563}],"checks":{"control":{"same_data":{"n":true,"sha256":true,"sha256_train":true,"sha256_test":true},"rows":2,"arrays":18,"different":[]}},"stages":[["control",2,2,28],["ours_P",2,2,60],["ours_H",2,2,26],["rule_H",4,4,21],["rule_P",2,2,32],["rule_B",4,4,24],["rule_R",4,4,26]],"stopped":[],"failed":[],"seconds":301,"wrong":0}}
+===RESULT_JSON_END===

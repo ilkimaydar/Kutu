@@ -12,16 +12,16 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 **pages per counting query: our index beside other codes, published indexes and an index without codes** (`table_main.csv`)
 
-| Data set | Mem. | Other rules: Equal | Other rules: One weight | Published indexes: CR-tree | Published indexes: Query blocks | Published indexes: Zone maps | No codes | Ours, by: Price | Ours, by: Curve | Ours by price / other, 95% interval: Best other rule | Ours by price / other, 95% interval: No codes |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| GBIF records | 1/4 | 623 | 468 | 1,250 | 528 | 762 | 183 | 171 | 195 | 0.36 [0.28, 0.47] | 0.93 [0.71, 1.28] |
-|  | 1/2 | 519 | 134 | 177 | 245 | 95.7 | 101 | 95.6 | 72.8 | 0.71 [0.56, 0.92] | 0.95 [0.66, 1.43] |
-| Ship tracks | 1/4 | 16.5 | 10.6 | 3.88 | 2.97 | 1.98 | 1.51 | 2.90 | 2.06 | 0.27 [0.24, 0.31] | 1.92 [1.45, 2.59] |
-|  | 1/2 | 10.3 | 0.117 | 2.96 | 1.97 | 0.527 | 0.412 | 0.0264 | 0.0229 | 0.22 [0.15, 0.31] | 0.06 [0.03, 0.12] |
-| Ship windows | 1/4 | 3.07 | 0.105 | 2.77 | 3.74 | 3.81 | 2.74 | 0.119 | 0.176 | 1.14 [0.71, 1.88] | 0.04 [0.03, 0.06] |
-|  | 1/2 | 1.70 | 0.00952 | 2.28 | 2.20 | 2.29 | 1.99 | 0.00952 | 0.0143 | – | <0.01 [0.00, 0.01] |
-| Gull tracks | 1/4 | 6.26 | 4.10 | 7.43 | 10.1 | 12.2 | 9.22 | 1.52 | 2.77 | 0.37 [0.34, 0.41] | 0.17 [0.15, 0.18] |
-|  | 1/2 | 1.14 | 0.411 | 4.46 | 6.44 | 6.02 | 5.11 | 0.189 | 0.192 | 0.46 [0.35, 0.57] | 0.04 [0.03, 0.05] |
+| Data set | Mem. | Other rules: Equal | Other rules: One weight | Published indexes: CR-tree | Published indexes: Qd-tree | Published indexes: Zone maps | No codes | Ours, by: Price | Ours, by: Curve | Ours by price / other: Best other rule | Ours by price / other: No codes | Ours along the curve / other: Best other rule | Ours along the curve / other: No codes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| GBIF records | 1/4 | 623 | 468 | 1,250 | 528 | 762 | 183 | 171 | 195 | 0.36 [0.28, 0.47] | 0.93 [0.71, 1.28] | 0.42 [0.34, 0.49] | 1.06 [0.78, 1.52] |
+|  | 1/2 | 519 | 134 | 177 | 245 | 95.7 | 101 | 95.6 | 72.8 | 0.71 [0.56, 0.92] | 0.95 [0.66, 1.43] | 0.54 [0.50, 0.59] | 0.72 [0.53, 1.06] |
+| Ship tracks | 1/4 | 16.5 | 10.6 | 3.88 | 2.97 | 1.98 | 1.51 | 2.90 | 2.06 | 0.27 [0.24, 0.31] | 1.92 [1.45, 2.59] | 0.19 [0.18, 0.21] | 1.36 [1.08, 1.78] |
+|  | 1/2 | 10.3 | 0.117 | 2.96 | 1.97 | 0.527 | 0.412 | 0.0264 | 0.0229 | 0.22 [0.15, 0.31] | 0.06 [0.03, 0.12] | 0.20 [0.13, 0.27] | 0.06 [0.03, 0.11] |
+| Ship windows | 1/4 | 3.07 | 0.105 | 2.77 | 3.74 | 3.81 | 2.74 | 0.119 | 0.176 | 1.14 [0.71, 1.88] | 0.04 [0.03, 0.06] | 1.68 [0.95, 3.12] | 0.06 [0.03, 0.10] |
+|  | 1/2 | 1.70 | 0.00952 | 2.28 | 2.20 | 2.29 | 1.99 | 0.00952 | 0.0143 | – | <0.01 [0.00, 0.01] | – | 0.01 [0.00, 0.02] |
+| Gull tracks | 1/4 | 6.26 | 4.10 | 7.43 | 10.1 | 12.2 | 9.22 | 1.52 | 2.77 | 0.37 [0.34, 0.41] | 0.17 [0.15, 0.18] | 0.67 [0.64, 0.72] | 0.30 [0.28, 0.32] |
+|  | 1/2 | 1.14 | 0.411 | 4.46 | 6.44 | 6.02 | 5.11 | 0.189 | 0.192 | 0.46 [0.35, 0.57] | 0.04 [0.03, 0.05] | 0.47 [0.39, 0.54] | 0.04 [0.03, 0.05] |
 
 **building the index: seconds and sizes** (`cost.csv`)
 
@@ -107,7 +107,7 @@ Written by `export_kutu_tables.py` from the files in this folder.
 
 **read requests per counting query when small gaps are read along** (`S_requests.csv`)
 
-| Data set | Mem. | Equal bits | One weight | No codes | CR-tree | Query blocks | Zone maps | Ours | Ours, curve | Ours / best other rule | Ours / no codes |
+| Data set | Mem. | Equal bits | One weight | No codes | CR-tree | Qd-tree | Zone maps | Ours | Ours, curve | Ours / best other rule | Ours / no codes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | GBIF records | 1/4 | 23.2 | 22.0 | 14.4 | 19.2 | 12.0 | 16.3 | 23.3 | 23.8 | 1.06 [0.81, 1.34] | 1.62 [1.01, 2.71] |
 |  | 1/2 | 22.3 | 20.0 | 6.26 | 15.4 | 9.42 | 7.11 | 13.8 | 11.7 | 0.69 [0.61, 0.79] | 2.20 [1.76, 2.89] |
@@ -151,6 +151,28 @@ Written by `export_kutu_tables.py` from the files in this folder.
 |  | 1/2 | 0.493 | 0.680 | 0.73 [0.63, 0.83] | 0.0521 | 0.421 | 0.12 [0.09, 0.16] | 0.0271 | 0.117 | 0.23 [0.16, 0.31] |
 | Gull tracks | 1/4 | 3.97 | 4.30 | 0.92 [0.89, 0.95] | 2.11 | 5.30 | 0.40 [0.38, 0.42] | 3.80 | 5.56 | 0.68 [0.66, 0.70] |
 |  | 1/2 | 0.583 | 0.705 | 0.83 [0.79, 0.87] | 0.222 | 0.314 | 0.70 [0.64, 0.76] | 0.234 | 0.411 | 0.57 [0.49, 0.64] |
+
+**a second sample of GBIF requests, drawn at random: pages per counting request, and ratios with intervals** (`S_second.csv`)
+
+| Requests | Mem. | One weight | Published indexes: CR-tree | Published indexes: Qd-tree | Published indexes: Zone maps | No codes | Ours, by: Price | Ours, by: Curve | Ours by price / other: Best other rule | Ours by price / other: No codes | Ours along the curve / other: Best other rule | Ours along the curve / other: No codes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Main test | 1/8 | 426 | 1,610 | 675 | 1,590 | 274 | 262 | 422 | 0.62 [0.53, 0.71] | 0.96 [0.81, 1.15] | 0.99 [0.80, 1.24] | 1.54 [1.25, 1.87] |
+|  | 1/4 | 328 | 1,500 | 488 | 1,320 | 163 | 189 | 207 | 0.58 [0.48, 0.69] | 1.16 [1.01, 1.36] | 0.63 [0.53, 0.75] | 1.27 [1.11, 1.47] |
+|  | 1/2 | 143 | 952 | 183 | 803 | 93.7 | 84.4 | 71.3 | 0.59 [0.50, 0.69] | 0.90 [0.75, 1.08] | 0.50 [0.46, 0.54] | 0.76 [0.62, 0.96] |
+| A year earlier | 1/8 | 301 | 295 | 254 | 444 | 131 | 151 | 323 | 0.50 [0.45, 0.58] | 1.15 [1.02, 1.32] | 1.07 [0.92, 1.27] | 2.46 [2.16, 2.85] |
+|  | 1/4 | 252 | 246 | 200 | 390 | 97.2 | 121 | 160 | 0.48 [0.42, 0.56] | 1.24 [1.08, 1.46] | 0.64 [0.54, 0.75] | 1.65 [1.43, 1.92] |
+|  | 1/2 | 108 | 158 | 107 | 237 | 52.4 | 79.5 | 55.3 | 0.74 [0.65, 0.83] | 1.52 [1.18, 2.00] | 0.51 [0.49, 0.54] | 1.06 [0.88, 1.30] |
+
+**what the marks for a missing value cost on the GBIF records: pages per counting request, and ratios with intervals** (`S_known.csv`)
+
+| Records | Mem. | One weight | Published indexes: CR-tree | Published indexes: Qd-tree | Published indexes: Zone maps | No codes | Ours, by: Price | Ours, by: Curve | Ours by price / other: Best other rule | Ours by price / other: No codes | Ours along the curve / other: Best other rule | Ours along the curve / other: No codes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| All, fractions as marks (main table) | 1/4 | 468 | 1,250 | 528 | 762 | 183 | 171 | 195 | 0.36 [0.28, 0.47] | 0.93 [0.71, 1.28] | 0.42 [0.34, 0.49] | 1.06 [0.78, 1.52] |
+|  | 1/2 | 134 | 177 | 245 | 95.7 | 101 | 95.6 | 72.8 | 0.71 [0.56, 0.92] | 0.95 [0.66, 1.43] | 0.54 [0.50, 0.59] | 0.72 [0.53, 1.06] |
+| All, whole numbers as marks | 1/4 | 433 | 1,220 | 458 | 675 | 156 | 89.1 | 181 | 0.21 [0.17, 0.25] | 0.57 [0.39, 0.81] | 0.42 [0.34, 0.54] | 1.16 [0.85, 1.64] |
+|  | 1/2 | 88.2 | 830 | 181 | 74.1 | 82.8 | 4.74 | 23.0 | 0.05 [0.03, 0.09] | 0.06 [0.03, 0.12] | 0.26 [0.20, 0.31] | 0.28 [0.18, 0.43] |
+| Without records that lack a day, a place or a taxon | 1/4 | 451 | 1,060 | 452 | 705 | 174 | 109 | 204 | 0.24 [0.17, 0.34] | 0.63 [0.42, 1.00] | 0.45 [0.36, 0.60] | 1.17 [0.94, 1.49] |
+|  | 1/2 | 105 | 716 | 191 | 74.0 | 97.4 | 4.22 | 31.2 | 0.04 [0.02, 0.07] | 0.04 [0.02, 0.09] | 0.30 [0.22, 0.37] | 0.32 [0.21, 0.51] |
 
 **milliseconds per counting query from a cold disk, memory about half of the packed size** (`cold_now.csv`)
 
