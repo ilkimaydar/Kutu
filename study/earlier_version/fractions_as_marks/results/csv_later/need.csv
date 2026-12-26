@@ -1,0 +1,13 @@
+set,part,boxes,rule,bits,bits_lo,bits_hi,status
+GBIF records,gbif8,10187267,ours,nan,nan,nan,final
+GBIF records,gbif8,10187267,equal,nan,nan,nan,final
+GBIF records,gbif8,10187267,code,nan,nan,nan,final
+GBIF records,gbif8,10187267,packed,92.42,,,final
+Ship tracks,ais9,7800669,ours,22.030555654327244,21.200771738683844,22.81572706548017,final
+Ship tracks,ais9,7800669,equal,nan,nan,nan,final
+Ship tracks,ais9,7800669,code,58.22002433007565,56.60601464111868,59.654361581371674,final
+Ship tracks,ais9,7800669,packed,146.21,,,final
+Gull tracks,gull_f,89631,ours,66.1554741271544,62.598811506678175,69.88330150659317,final
+Gull tracks,gull_f,89631,equal,122.17772787284412,117.723630082541,126.19419879216214,final
+Gull tracks,gull_f,89631,code,98.6078015422295,95.08644621813359,102.16348526804764,final
+Gull tracks,gull_f,89631,packed,238.36,,,final

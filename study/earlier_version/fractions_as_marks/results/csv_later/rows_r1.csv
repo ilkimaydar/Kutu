@@ -1,0 +1,119 @@
+set,method,memory,disk,pages,operations,pages_as_left,kept,wrong
+gbif8,K:colscan8:22.519,22.519,30.452,28.48,3.565,28.48,default; cache places 55468; used after the log 55468; after the test 55468; pages of the file 75737,0
+gbif8,K:colscan8:19.638,19.638,30.452,93.79,7.868,93.79,default; cache places 48302; used after the log 48302; after the test 48302; pages of the file 75737,0
+gbif8,K:qdtree:6.519,6.519,11.664,304.207,10.103,304.207,leaf=4;pax=1; cache places 16185; used after the log 16185; after the test 16185; pages of the file 29011,0
+gbif8,K:qdtree:3.638,3.638,11.664,687.035,12.84,687.035,leaf=4;pax=1; cache places 9020; used after the log 9020; after the test 9020; pages of the file 29011,0
+gbif8,K:zonemap:6.519,6.519,11.103,82.814,6.619,82.814,g=4;order=1;pax=1; cache places 16186; used after the log 16186; after the test 16186; pages of the file 27615,0
+gbif8,K:zonemap:3.638,3.638,11.404,961.097,16.52,961.097,g=3;order=1;pax=1; cache places 9020; used after the log 9020; after the test 9020; pages of the file 28363,0
+gbif8,R:packed:64:6.324,6.519,11.553,110.825,8.936,110.825,cache places 15728; used after the log 15728; after the test 15728; pages of the file 28735,0
+gbif8,R:packed:64:3.443,3.638,11.553,389.632,15.028,389.632,cache places 8563; used after the log 8563; after the test 8563; pages of the file 28735,0
+gbif8,Z:zone:6.519:rows:0:Q1,6.519,11.455,116.406,6.182,116.406,rows:512:Q1; cache places 15391; used after the log 15391; after the test 15391; pages of the file 28490,0
+gbif8,Z:zone:3.638:cols:0:Q1,3.638,18.703,166.973,20.788,166.973,cols:512:Q1; cache places 7671; used after the log 7671; after the test 7671; pages of the file 46516,0
+gbif8,K:crtree:6.519,6.519,17.18,285.759,16.006,285.759,alpha=0.5;b=8;pack=2; cache places 16145; used after the log 16145; after the test 16145; pages of the file 42728,0
+gbif8,K:crtree:3.638,3.638,17.381,1652.532,19.856,1652.532,alpha=0;b=8;pack=2; cache places 8979; used after the log 8979; after the test 8979; pages of the file 43228,0
+gbif8,P:auto:46:b,6.519,9.767,274.137,47.162,158.678,"cols; pages per logged query: rows 198.164, columns 106.098",0
+gbif8,P:auto:23:b,3.638,10.9,1171.097,55.064,428.204,"cols; pages per logged query: rows 165.093, columns 103.832",0
+gbif8,H:auto:46:b,6.505,10.295,423.428,37.881,191.089,"cols; pages per logged query: rows 135.587, columns 64.082",0
+gbif8,H:auto:23:b,3.651,10.41,976.933,64.71,367.794,"cols; pages per logged query: rows 210.037, columns 131.491",0
+gbif8,R:packed:64:1.577,1.772,11.553,672.926,17.933,672.926,cache places 3922; used after the log 3922; after the test 3922; pages of the file 28735,0
+gbif8,R:packed:64:2.056,2.251,11.553,591.484,16.948,591.484,cache places 5113; used after the log 5113; after the test 5113; pages of the file 28735,0
+gbif8,R:packed:64:4.949,5.144,11.553,223.109,11.576,223.109,cache places 12308; used after the log 12308; after the test 12308; pages of the file 28735,0
+gbif8,R:packed:64:9.179,9.374,11.553,22.035,3.835,22.035,cache places 22829; used after the log 22829; after the test 22829; pages of the file 28735,0
+gbif8,R:packed:64:11.558,11.749,11.553,0.0,0.0,0.606,cache places 28735; used after the log 26524; after the test 28501; pages of the file 28735,0
+gbif8,Z:zone:1.772:rows:0:Q1,1.772,11.455,767.226,15.813,767.226,rows:512:Q1; cache places 3585; used after the log 3585; after the test 3585; pages of the file 28490,0
+gbif8,Z:zone:2.251:rows:0:Q1,2.251,11.455,644.604,14.346,644.604,rows:512:Q1; cache places 4776; used after the log 4776; after the test 4776; pages of the file 28490,0
+gbif8,Z:zone:5.144:rows:0:Q1,5.144,11.455,189.143,8.116,189.143,rows:512:Q1; cache places 11971; used after the log 11971; after the test 11971; pages of the file 28490,0
+gbif8,Z:zone:9.374:rows:0:Q1,9.374,11.455,29.613,2.895,30.014,rows:512:Q1; cache places 22492; used after the log 18501; after the test 22492; pages of the file 28490,0
+gbif8,Z:zone:11.753:rows:0:Q1,11.753,11.455,0.098,0.057,3.034,rows:512:Q1; cache places 28409; used after the log 18501; after the test 28397; pages of the file 28490,0
+gbif8,H:auto:18:k:0.6250,3.425,10.42,338.769,24.345,0.0,,0
+gbif8,H:auto:37:k:1.1250,6.303,10.323,128.293,10.944,0.0,,0
+gbif8,P:auto:18:k:0.6250,3.414,10.978,380.739,20.242,0.0,,0
+gbif8,P:auto:37:k:1.1250,6.294,9.892,127.083,16.55,0.0,,0
+gull_f,R:packed:64:15.173,15.612,29.795,4.898,0.833,4.898,cache places 332; used after the log 332; after the test 332; pages of the file 652,0
+gull_f,R:packed:64:7.764,8.163,29.795,9.315,0.963,9.315,cache places 169; used after the log 169; after the test 169; pages of the file 652,0
+gull_f,K:colscan8:27.613,27.596,49.674,14.597,1.707,14.597,default; cache places 600; used after the log 600; after the test 600; pages of the file 1087,0
+gull_f,K:colscan8:20.204,20.193,49.674,39.807,3.462,39.807,default; cache places 438; used after the log 438; after the test 438; pages of the file 1087,0
+gull_f,K:qdtree:15.613,15.574,34.914,6.182,0.943,6.182,leaf=2;pax=1; cache places 340; used after the log 340; after the test 340; pages of the file 764,0
+gull_f,K:qdtree:8.204,8.171,34.914,9.515,1.147,9.515,leaf=2;pax=1; cache places 178; used after the log 178; after the test 178; pages of the file 764,0
+gull_f,Z:zone:15.613,15.609,29.795,5.287,0.888,5.287,rows:64:B; cache places 307; used after the log 307; after the test 307; pages of the file 652,0
+gull_f,Z:zone:8.204,8.184,32.355,8.55,5.557,8.55,cols:128:B; cache places 158; used after the log 158; after the test 158; pages of the file 708,0
+gull_f,K:zonemap:15.613,15.57,30.801,6.087,0.75,6.087,order=0;pax=1; cache places 340; used after the log 340; after the test 340; pages of the file 674,0
+gull_f,K:zonemap:8.204,8.167,30.801,12.33,1.038,12.33,order=0;pax=1; cache places 178; used after the log 178; after the test 178; pages of the file 674,0
+gull_f,K:crtree:15.613,15.579,42.591,4.508,1.478,4.508,alpha=0;b=8;pack=2; cache places 340; used after the log 340; after the test 340; pages of the file 932,0
+gull_f,K:crtree:8.204,8.176,42.545,7.288,1.597,7.288,alpha=0.5;b=8;pack=2; cache places 178; used after the log 178; after the test 178; pages of the file 931,0
+gull_f,R:packed:64:2.097,2.497,29.795,12.953,0.995,12.953,cache places 45; used after the log 45; after the test 45; pages of the file 652,0
+gull_f,R:packed:64:3.998,4.416,29.795,11.663,0.985,11.663,cache places 87; used after the log 87; after the test 87; pages of the file 652,0
+gull_f,R:packed:64:11.401,11.819,29.795,7.137,0.902,7.137,cache places 249; used after the log 249; after the test 249; pages of the file 652,0
+gull_f,R:packed:64:21.131,21.553,29.795,2.418,0.647,2.418,cache places 462; used after the log 462; after the test 462; pages of the file 652,0
+gull_f,Z:zone:2.537,2.516,32.355,11.55,6.942,11.55,cols:64:B; cache places 17; used after the log 17; after the test 17; pages of the file 708,0
+gull_f,Z:zone:4.438,4.437,32.355,10.578,6.533,10.578,cols:128:B; cache places 76; used after the log 76; after the test 76; pages of the file 708,0
+gull_f,Z:zone:11.841,11.823,33.268,8.055,5.237,8.055,cols:256:Q1; cache places 244; used after the log 244; after the test 244; pages of the file 728,0
+gull_f,Z:zone:21.571,21.55,29.795,2.812,0.672,2.812,rows:64:B; cache places 437; used after the log 437; after the test 437; pages of the file 652,0
+gull_g,R:packed:64:15.177,15.612,29.795,4.653,0.873,4.653,cache places 332; used after the log 332; after the test 332; pages of the file 652,0
+gull_g,R:packed:64:7.752,8.163,29.795,8.69,1.022,8.69,cache places 169; used after the log 169; after the test 169; pages of the file 652,0
+gull_g,K:colscan8:27.617,27.596,49.674,17.068,1.908,17.068,default; cache places 600; used after the log 600; after the test 600; pages of the file 1087,0
+gull_g,K:colscan8:20.192,20.147,49.674,41.123,3.603,41.123,default; cache places 437; used after the log 437; after the test 437; pages of the file 1087,0
+gull_g,K:qdtree:15.617,15.572,33.04,6.593,0.907,6.593,leaf=4;pax=1; cache places 340; used after the log 340; after the test 340; pages of the file 723,0
+gull_g,K:qdtree:8.192,8.171,34.639,9.773,1.158,9.773,leaf=2;pax=1; cache places 178; used after the log 178; after the test 178; pages of the file 758,0
+gull_g,Z:zone:15.617,15.608,29.704,6.137,0.903,6.137,rows:64:Q1; cache places 304; used after the log 304; after the test 304; pages of the file 650,0
+gull_g,Z:zone:8.192,8.174,33.04,9.687,6.185,9.687,cols:256:Q1; cache places 164; used after the log 164; after the test 164; pages of the file 723,0
+gull_g,K:zonemap:15.617,15.616,30.801,6.108,0.745,6.108,order=0;pax=1; cache places 341; used after the log 341; after the test 341; pages of the file 674,0
+gull_g,K:zonemap:8.192,8.167,30.801,11.868,1.005,11.868,order=0;pax=1; cache places 178; used after the log 178; after the test 178; pages of the file 674,0
+gull_g,K:crtree:15.617,15.578,41.403,3.89,1.263,3.89,C=388;alpha=0.5;b=8;pack=2; cache places 340; used after the log 340; after the test 340; pages of the file 906,0
+gull_g,K:crtree:8.192,8.174,41.403,6.732,1.597,6.732,C=388;alpha=0.5;b=8;pack=2; cache places 178; used after the log 178; after the test 178; pages of the file 906,0
+gull_h,R:packed:64:15.177,15.612,29.704,5.77,0.865,5.77,cache places 332; used after the log 332; after the test 332; pages of the file 650,0
+gull_h,R:packed:64:7.644,8.072,29.704,11.402,1.052,11.402,cache places 167; used after the log 167; after the test 167; pages of the file 650,0
+gull_h,K:colscan8:27.617,27.596,49.674,16.85,1.928,16.85,default; cache places 600; used after the log 600; after the test 600; pages of the file 1087,0
+gull_h,K:colscan8:20.084,20.056,49.674,42.62,3.757,42.62,default; cache places 435; used after the log 435; after the test 435; pages of the file 1087,0
+gull_h,K:qdtree:15.617,15.574,34.685,6.558,0.915,6.558,leaf=2;pax=1; cache places 340; used after the log 340; after the test 340; pages of the file 759,0
+gull_h,K:qdtree:8.084,8.079,34.685,11.047,1.17,11.047,leaf=2;pax=1; cache places 176; used after the log 176; after the test 176; pages of the file 759,0
+gull_h,Z:zone:15.617,15.587,32.492,5.605,3.923,5.605,cols:128:R; cache places 320; used after the log 320; after the test 320; pages of the file 711,0
+gull_h,Z:zone:8.084,8.047,32.492,9.41,5.958,9.41,cols:128:R; cache places 155; used after the log 155; after the test 155; pages of the file 711,0
+gull_h,K:zonemap:15.617,15.616,30.801,5.873,0.782,5.873,order=0;pax=1; cache places 341; used after the log 341; after the test 341; pages of the file 674,0
+gull_h,K:zonemap:8.084,8.076,30.801,12.437,1.077,12.437,order=0;pax=1; cache places 176; used after the log 176; after the test 176; pages of the file 674,0
+gull_h,K:crtree:15.617,15.579,42.819,4.997,1.228,4.997,alpha=0;b=8;pack=2; cache places 340; used after the log 340; after the test 340; pages of the file 937,0
+gull_h,K:crtree:8.084,8.083,41.403,8.282,1.5,8.282,C=384;alpha=0;b=8;pack=2; cache places 176; used after the log 176; after the test 176; pages of the file 906,0
+ais9,K:colscan8:27.967,27.967,30.226,0.197,0.185,1.817,default; cache places 52815; used after the log 12733; after the test 14041; pages of the file 57565,0
+ais9,K:colscan8:23.484,23.483,30.226,0.542,0.46,1.817,default; cache places 44277; used after the log 12733; after the test 14041; pages of the file 57565,0
+ais9,K:zonemap:9.967,9.967,18.238,0.507,0.364,0.958,B=256;g=6;order=1;pax=0; cache places 18621; used after the log 4438; after the test 5128; pages of the file 34733,0
+ais9,K:zonemap:5.484,5.484,18.238,0.79,0.491,0.958,B=256;g=6;order=1;pax=0; cache places 10084; used after the log 4438; after the test 5128; pages of the file 34733,0
+ais9,K:qdtree:9.967,9.967,19.191,1.906,0.422,3.765,leaf=1;pax=1; cache places 18946; used after the log 1339; after the test 4050; pages of the file 36549,0
+ais9,K:qdtree:5.484,5.484,19.191,2.882,0.47,3.765,leaf=2;pax=1; cache places 10408; used after the log 1339; after the test 4050; pages of the file 36549,0
+ais9,R:packed:64:9.622,9.967,18.276,1.562,0.435,2.969,cache places 18324; used after the log 2645; after the test 4783; pages of the file 34806,0
+ais9,R:packed:64:5.139,5.484,18.276,2.382,0.498,2.969,cache places 9787; used after the log 2645; after the test 4783; pages of the file 34806,0
+ais9,Z:zone:9.967:rows:0:H,9.967,13.819,0.452,0.191,1.215,rows:512:H; cache places 18403; used after the log 4598; after the test 5473; pages of the file 26317,0
+ais9,Z:zone:5.484:cols:0:Q1,5.484,21.281,2.228,1.51,2.767,cols:256:Q1; cache places 8828; used after the log 247; after the test 2239; pages of the file 40529,0
+ais9,K:crtree:9.967,9.967,24.378,2.586,0.654,3.826,C=598;b=4;g=3;pack=0; cache places 18936; used after the log 3605; after the test 6360; pages of the file 46427,0
+ais9,K:crtree:5.484,5.484,26.484,3.691,0.925,4.164,b=4;g=3;pack=0; cache places 10394; used after the log 3782; after the test 6780; pages of the file 50437,0
+ais9,H:auto:30:k:0.8750,5.196,14.342,0.787,0.668,0.0,,0
+ais9,H:auto:58:k:1.8750,9.665,14.657,0.024,0.024,0.0,,0
+ais9,P:auto:30:k:0.8750,5.239,14.092,0.071,0.069,0.0,,0
+ais9,P:auto:58:k:1.8750,9.743,13.168,0.009,0.009,0.0,,0
+ais9s,K:colscan8:28.092,28.092,30.226,0.252,0.223,2.644,default; cache places 53053; used after the log 12137; after the test 14041; pages of the file 57565,0
+ais9s,K:colscan8:23.459,23.459,30.226,0.766,0.547,2.644,default; cache places 44230; used after the log 12137; after the test 14041; pages of the file 57565,0
+ais9s,K:qdtree:10.092,10.092,19.452,2.031,0.507,3.957,leaf=2;pax=1; cache places 19183; used after the log 1268; after the test 4117; pages of the file 37045,0
+ais9s,K:qdtree:5.459,5.459,19.452,3.062,0.578,3.957,leaf=2;pax=1; cache places 10360; used after the log 1268; after the test 4117; pages of the file 37045,0
+ais9s,K:zonemap:10.092,10.092,14.677,0.548,0.283,1.504,g=6;order=1;pax=1; cache places 19192; used after the log 2387; after the test 3470; pages of the file 27951,0
+ais9s,K:zonemap:5.459,5.459,23.598,3.175,1.082,3.582,B=256;g=3;order=1;pax=0; cache places 10036; used after the log 4166; after the test 6745; pages of the file 44942,0
+ais9s,R:packed:64:9.744,10.092,18.408,1.804,0.488,3.446,cache places 18557; used after the log 2405; after the test 4886; pages of the file 35057,0
+ais9s,R:packed:64:5.111,5.458,18.408,2.768,0.546,3.446,cache places 9733; used after the log 2405; after the test 4886; pages of the file 35057,0
+ais9s,Z:zone:10.092:rows:0:H,10.092,13.819,0.373,0.176,1.015,rows:512:H; cache places 18641; used after the log 4742; after the test 5473; pages of the file 26317,0
+ais9s,Z:zone:5.459:rows:0:H,5.459,13.819,0.791,0.22,1.015,rows:512:H; cache places 9817; used after the log 4742; after the test 5473; pages of the file 26317,0
+ais9s,K:crtree:10.092,10.092,30.59,3.33,1.044,4.517,C=350;b=8;g=4;pack=1; cache places 19163; used after the log 3520; after the test 6772; pages of the file 58258,0
+ais9s,K:crtree:5.459,5.459,30.59,4.063,1.151,4.517,C=350;b=8;g=4;pack=1; cache places 10339; used after the log 3520; after the test 6772; pages of the file 58258,0
+ais9s,H:auto:30:k:0.8750,5.216,14.304,0.53,0.363,0.0,,0
+ais9s,H:auto:59:k:1.8750,9.793,14.659,0.099,0.09,0.0,,0
+ais9s,P:auto:30:k:0.8750,5.244,14.928,1.022,0.648,0.0,,0
+ais9s,P:auto:59:k:1.8750,9.869,13.403,0.0,0.0,0.0,,0
+ais_tw17,K:colscan8:57.782,57.782,96.092,9.955,7.79,21.543,default; cache places 51134; used after the log 9050; after the test 13574; pages of the file 85772,0
+ais_tw17,K:colscan8:46.753,46.752,96.092,12.9,9.436,21.543,default; cache places 41289; used after the log 9050; after the test 13574; pages of the file 85772,0
+ais_tw17,R:packed:64:22.239,23.781,44.32,2.126,1.057,4.21,cache places 19850; used after the log 449; after the test 1333; pages of the file 39560,0
+ais_tw17,R:packed:64:11.210,12.753,44.32,3.2,1.23,4.21,cache places 10006; used after the log 449; after the test 1333; pages of the file 39560,0
+ais_tw17,K:qdtree:23.782,23.781,38.436,2.203,1.045,5.433,leaf=2;pax=1; cache places 21195; used after the log 587; after the test 1728; pages of the file 34308,0
+ais_tw17,K:qdtree:12.753,12.753,38.436,3.736,1.32,5.438,leaf=4;pax=1; cache places 11351; used after the log 593; after the test 1735; pages of the file 34308,0
+ais_tw17,K:zonemap:23.782,23.781,37.141,2.291,0.952,6.181,g=2;order=1;pax=1; cache places 21196; used after the log 1030; after the test 2328; pages of the file 33152,0
+ais_tw17,K:zonemap:12.753,12.753,36.078,3.81,1.292,5.629,g=3;order=1;pax=1; cache places 11353; used after the log 986; after the test 2168; pages of the file 32203,0
+ais_tw17,Z:zone:23.782:rows:0:B,23.782,44.085,1.991,1.028,2.962,rows:32:B; cache places 13357; used after the log 302; after the test 924; pages of the file 39350,0
+ais_tw17,Z:zone:12.753:rows:0:R,12.752,44.29,2.741,1.151,2.971,rows:32:R; cache places 3512; used after the log 312; after the test 936; pages of the file 39533,0
+ais_tw17,K:crtree:23.782,23.782,75.079,2.281,1.396,3.295,alpha=0;b=8;pack=2; cache places 21161; used after the log 414; after the test 1106; pages of the file 67016,0
+ais_tw17,K:crtree:12.753,12.752,75.079,2.768,1.578,3.295,alpha=0;b=8;pack=2; cache places 11316; used after the log 414; after the test 1106; pages of the file 67016,0

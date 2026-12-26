@@ -1,15 +1,15 @@
 comparison,criterion,gbif,ships,windows,gulls,outcome,status
-"Pages, a quarter: ours / best other code",at most 0.80 on GBIF and on both ship sets,"0.36 [0.28, 0.47]","0.27 [0.24, 0.31]","1.14 [0.71, 1.88]","0.37 [0.34, 0.41]",not reached,final
-"Pages, a quarter: ours / better index without codes",at most 0.50 on GBIF and on the ship tracks,"0.93 [0.71, 1.28]","1.92 [1.45, 2.59]","0.04 [0.03, 0.06]","0.17 [0.15, 0.18]",failed,final
-"Pages, a quarter: ours / best published index",at most 0.50 on GBIF and on the ship tracks,"0.32 [0.20, 0.61]","1.46 [1.13, 1.98]","0.04 [0.03, 0.06]","0.21 [0.19, 0.23]",failed,final
-"Pages, half: ours / best other code",at most 0.80 on GBIF and on both ship sets,"0.71 [0.56, 0.92]","0.22 [0.15, 0.31]","1.00 [0.00, 1.00]","0.46 [0.35, 0.57]",not reached,final
-"Pages, half: ours / better index without codes",at most 0.50 on GBIF and on the ship tracks,"0.95 [0.66, 1.43]","0.06 [0.03, 0.12]","0.00 [0.00, 0.01]","0.04 [0.03, 0.05]",failed,final
-"Pages, half: ours / best published index",at most 0.50 on GBIF and on the ship tracks,"1.00 [0.73, 1.42]","0.05 [0.03, 0.08]","0.00 [0.00, 0.01]","0.04 [0.03, 0.06]",failed,final
-"Time from a cold disk, half: ours / best other code",at most 0.80,"0.92 [0.64, 1.57]","0.50 [0.27, 0.86]",,,not reached,final
-"Time from a cold disk, half: ours / better index without codes",at most 0.50,"2.45 [1.82, 3.79]","0.10 [0.07, 0.16]",,,not reached,final
-"Pages, a quarter: old requests in the log / requests of the test years",at most 1.25,"1.12 [1.01, 1.26]",,,,reached,final
+"Pages, a quarter: ours / best other code",at most 0.80 on GBIF and on both ship sets,"0.21 [0.17, 0.26]","0.27 [0.24, 0.31]","1.14 [0.71, 1.88]","0.37 [0.34, 0.41]",not reached,final
+"Pages, a quarter: ours / better index without codes",at most 0.50 on GBIF and on the ship tracks,"0.58 [0.39, 0.82]","1.92 [1.45, 2.59]","0.04 [0.03, 0.06]","0.17 [0.15, 0.18]",failed,final
+"Pages, a quarter: ours / best published index",at most 0.50 on GBIF and on the ship tracks,"0.20 [0.12, 0.36]","1.46 [1.13, 1.98]","0.04 [0.03, 0.06]","0.21 [0.19, 0.23]",failed,final
+"Pages, half: ours / best other code",at most 0.80 on GBIF and on both ship sets,"0.12 [0.08, 0.17]","0.22 [0.15, 0.31]","1.00 [0.00, 1.00]","0.46 [0.35, 0.57]",not reached,final
+"Pages, half: ours / better index without codes",at most 0.50 on GBIF and on the ship tracks,"0.15 [0.08, 0.27]","0.06 [0.03, 0.12]","0.00 [0.00, 0.01]","0.04 [0.03, 0.05]",reached,final
+"Pages, half: ours / best published index",at most 0.50 on GBIF and on the ship tracks,"0.16 [0.09, 0.28]","0.05 [0.03, 0.08]","0.00 [0.00, 0.01]","0.04 [0.03, 0.06]",reached,final
+"Time from a cold disk, half: ours / best other code",at most 0.80,"0.79 [0.48, 1.61]","0.50 [0.27, 0.86]",,,reached,final
+"Time from a cold disk, half: ours / better index without codes",at most 0.50,"1.60 [0.97, 3.06]","0.10 [0.07, 0.16]",,,not reached,final
+"Pages, a quarter: old requests in the log / requests of the test years",at most 1.25,"1.28 [0.94, 1.92]",,,,not reached,final
 "Pages, a quarter: log of one kind of query, ours / equal bits on a Hilbert curve",at most 1.25,,"0.45 [0.41, 0.50]",,,reached,final
-"Pages, half: old requests in the log / requests of the test years",at most 1.25,"1.11 [1.02, 1.22]",,,,reached,final
+"Pages, half: old requests in the log / requests of the test years",at most 1.25,"2.84 [1.98, 4.85]",,,,failed,final
 "Pages, half: log of one kind of query, ours / equal bits on a Hilbert curve",at most 1.25,,"0.10 [0.09, 0.11]",,,reached,final
 Bits for one page per query: ours / equal bits,at most 0.85,,,,"0.54 [0.52, 0.56]","reached, decided on the gull tracks only (GBIF: no index reaches one page within the packed size; ship tracks: the run ended before all budgets were counted)",final
 Bits for one page per query: ours / one weight per dimension,below 1,,,,"0.67 [0.64, 0.70]","reached, decided on the gull tracks only (GBIF: no index reaches one page within the packed size; ship tracks: the run ended before all budgets were counted)",final

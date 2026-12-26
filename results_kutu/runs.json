@@ -4,7 +4,7 @@
  "runs": [
   {
    "name": "S1a",
-   "what": "pages per query, GBIF records and requests",
+   "what": "pages per query, GBIF records and requests; first marks, its rows on the species records were replaced by those of repeat_first_sample",
    "command": "cd code; bash goS.sh gbif \"thin:gbif8:3,main:gbif8,parts:gbif8,years:gbif8,older:gbif8,curve:gbif8,floors:gbif8\" 26.5",
    "minutes": 27.6
   },
@@ -22,13 +22,13 @@
   },
   {
    "name": "S2",
-   "what": "milliseconds per query from a cold disk",
+   "what": "milliseconds per query from a cold disk; first marks, its rows on the species records were replaced by those of repeat_cold_disk",
    "command": "cd code; bash goS2.sh",
    "minutes": 16.4
   },
   {
    "name": "R1a",
-   "what": "GBIF with packed pages and filled caches for the rivals, the whole stream of requests",
+   "what": "GBIF with packed pages and filled caches for the rivals, the whole stream of requests; first marks, its rows on the species records were replaced by those of repeat_first_sample",
    "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR.sh gbif \"stream:gbif8,main:gbif8,own:gbif8,curve:gbif8,split:gbif8\" 23",
    "minutes": 7.5
   },
@@ -40,13 +40,13 @@
   },
   {
    "name": "R2x",
-   "what": "cold disk once more, with blocks along the Hilbert curve",
+   "what": "cold disk once more, with blocks along the Hilbert curve; first marks, its rows on the species records were replaced by those of repeat_cold_disk",
    "command": "cp -r code work; cp -r code/later_runs/* work/; cd work; bash goR2.sh",
    "minutes": 15.3
   },
   {
    "name": "R5a",
-   "what": "the codes of the rivals in all three orders of the boxes at every size of the memory, GBIF and gull tracks",
+   "what": "the codes of the rivals in all three orders of the boxes at every size of the memory, GBIF and gull tracks; first marks, its rows on the species records were replaced by those of repeat_first_sample",
    "command": "cp -r code work; cp code/later_runs/runs_r5a.py work/runs.py; cd work; bash goS.sh gulls,gbif \"codes:gull_f,orders:gull_f,thin:gbif8:3,codes:gbif8,orders:gbif8\" 23",
    "minutes": 8.6
   },
@@ -64,13 +64,13 @@
   },
   {
    "name": "S2c",
-   "what": "blocks along a curve with the count per block alone, without the sorted side (engine of the first runs)",
+   "what": "blocks along a curve with the count per block alone, without the sorted side (engine of the first runs); first marks, its rows on the species records were replaced by those of repeat_first_sample",
    "command": "cp -r code work; cp code/later_runs/same_index/runs_s2c.py work/runs.py; cp code/later_runs/same_index/before_s2c.json work/before.json; cd work; bash goS.sh gulls,ais,gbif \"hilbert:gull_f,hilbert:gull_g,hilbert:gull_h,hilbert:ais9,hilbert:ais9s,thin:gbif8:3,hilbert:gbif8,hilbert:ais_tw17\" 40",
    "minutes": 10.8
   },
   {
    "name": "S2x",
-   "what": "the counts again with an engine that builds the same index in every run",
+   "what": "the counts again with an engine that builds the same index in every run; first marks, its rows on the species records were replaced by those of repeat_first_sample",
    "command": "cp -r code work; cp code/later_runs/same_index/boxbits.hpp code/later_runs/same_index/bbcli_r.cpp code/later_runs/same_index/goX.sh work/; cp code/later_runs/same_index/runs_s2x.py work/runs.py; cp code/later_runs/same_index/before_s2x.json work/before.json; cd work; bash goX.sh gulls,ais,gbif \"again:gull_f,rest:gull_f,again:gull_g,again:gull_h,again:ais9,again:ais9s,again:ais_tw17,dims2:ais9,cache:ais9,cache:ais9s,thin:gbif8:3,again:gbif8,growth2:gull_f,threads:gull_f,threads:ais9,rest:ais9,rest:ais9s,rest:ais_tw17,rest:gull_g,rest:gull_h\" 38",
    "minutes": 31.7
   },
@@ -82,13 +82,13 @@
   },
   {
    "name": "second_sample",
-   "what": "a second sample of GBIF requests, drawn at random from all downloads",
+   "what": "a second sample of GBIF requests, drawn at random from all downloads; first marks, its rows on the species records were replaced by those of repeat_second_sample",
    "command": "bash code/later_runs/last_runs/go.sh second_sample",
    "minutes": 70.1
   },
   {
    "name": "second_sample_b",
-   "what": "the last part of the same, which the first notebook did not end",
+   "what": "the last part of the same, which the first notebook did not end; first marks, its rows on the species records were replaced by those of repeat_second_sample",
    "command": "bash code/later_runs/last_runs/go.sh second_sample_b",
    "minutes": 13.4
   },
@@ -109,6 +109,24 @@
    "what": "all species records with whole numbers as marks for a missing value, all methods",
    "command": "bash code/later_runs/last_runs/go.sh whole_marks",
    "minutes": 8.5
+  },
+  {
+   "name": "repeat_first_sample",
+   "what": "S1a, R1a and the rows on species records of R5a and S2y again, with whole numbers as marks for a missing value",
+   "command": "bash code/later_runs/last_runs/go.sh repeat_first_sample",
+   "minutes": 37.2
+  },
+  {
+   "name": "repeat_second_sample",
+   "what": "the second sample of GBIF requests and the year before it again, with whole numbers as marks",
+   "command": "bash code/later_runs/last_runs/go.sh repeat_second_sample",
+   "minutes": 60.1
+  },
+  {
+   "name": "repeat_cold_disk",
+   "what": "50 million species records from a cold disk again, with whole numbers as marks (the machine must be alone)",
+   "command": "bash code/later_runs/last_runs/go.sh repeat_cold_disk",
+   "minutes": 18.9
   }
  ]
 }

@@ -1,24 +1,24 @@
 {
 "main.gbif.equal_quarter": {
-"value": 0.273930800143758,
+"value": 0.17163139794849702,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, equal bits (B:eqv columns)",
 "status": "final"
 },
 "main.gbif.equal_quarter_ci_lo": {
-"value": 0.22213253450033707,
+"value": 0.14011958682515896,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, equal bits (B:eqv columns)",
 "status": "final"
 },
 "main.gbif.equal_quarter_ci_hi": {
-"value": 0.357305724969469,
+"value": 0.21318753545924396,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, equal bits (B:eqv columns)",
 "status": "final"
 },
 "main.gbif.equal_quarter_pages": {
-"value": 622.7263479145473,
+"value": 547.8453713123092,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, equal bits (B:eqv columns)",
 "status": "final"
@@ -102,33 +102,33 @@
 "status": "final"
 },
 "main.equal_quarter_hi": {
-"value": 0.273930800143758,
+"value": 0.24339187511087457,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/4, equal bits",
 "status": "final"
 },
 "main.gbif.code_quarter": {
-"value": 0.3646969268579134,
+"value": 0.2117818231810006,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (B:col2 columns)",
 "status": "final"
 },
 "main.gbif.code_quarter_ci_lo": {
-"value": 0.28480049915166317,
+"value": 0.17413429616840662,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (B:col2 columns)",
 "status": "final"
 },
 "main.gbif.code_quarter_ci_hi": {
-"value": 0.4660871379247544,
+"value": 0.26040284455047136,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (B:col2 columns)",
 "status": "final"
 },
 "main.gbif.code_quarter_pages": {
-"value": 467.7416073245168,
+"value": 443.9827060020346,
 "unit": "pages",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, one weight per dimension (B:col2 columns)",
 "status": "final"
 },
 "main.ships.code_quarter": {
@@ -204,7 +204,7 @@
 "status": "final"
 },
 "main.code_quarter_lo": {
-"value": 0.27415006247123036,
+"value": 0.2117818231810006,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: smallest over 4 sets, L/4, one weight per dimension",
 "status": "final"
@@ -216,27 +216,27 @@
 "status": "final"
 },
 "main.gbif.other_quarter": {
-"value": 0.3646969268579134,
+"value": 0.2117818231810006,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (B:col2 columns)",
 "status": "final"
 },
 "main.gbif.other_quarter_ci_lo": {
-"value": 0.28480049915166317,
+"value": 0.17413429616840662,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (B:col2 columns)",
 "status": "final"
 },
 "main.gbif.other_quarter_ci_hi": {
-"value": 0.4660871379247544,
+"value": 0.26040284455047136,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (B:col2 columns)",
 "status": "final"
 },
 "main.gbif.other_quarter_pages": {
-"value": 467.7416073245168,
+"value": 443.9827060020346,
 "unit": "pages",
-"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (H:col2 columns)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best other code (B:col2 columns)",
 "status": "final"
 },
 "main.ships.other_quarter": {
@@ -312,7 +312,7 @@
 "status": "final"
 },
 "main.other_quarter_lo": {
-"value": 0.27415006247123036,
+"value": 0.2117818231810006,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: smallest over 4 sets, L/4, best other code",
 "status": "final"
@@ -324,25 +324,25 @@
 "status": "final"
 },
 "main.gbif.bare_quarter": {
-"value": 0.9300999522980153,
+"value": 0.5754406280545128,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.gbif.bare_quarter_ci_lo": {
-"value": 0.7055935310306508,
+"value": 0.39498038165552457,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.gbif.bare_quarter_ci_hi": {
-"value": 1.2826898577941641,
+"value": 0.8239435588135747,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.gbif.bare_quarter_pages": {
-"value": 183.40386571719228,
+"value": 163.40081383519836,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, no codes (block index by column, page cache)",
 "status": "final"
@@ -432,25 +432,25 @@
 "status": "final"
 },
 "main.gbif.published_quarter": {
-"value": 0.32317026164449036,
+"value": 0.2002474142824336,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best published method (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.published_quarter_ci_lo": {
-"value": 0.19731555779605314,
+"value": 0.12238819289768936,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best published method (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.published_quarter_ci_hi": {
-"value": 0.6061577312977773,
+"value": 0.3646438562520688,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best published method (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.published_quarter_pages": {
-"value": 527.8453713123092,
+"value": 469.55645981688707,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, best published method (query-driven blocks)",
 "status": "final"
@@ -540,25 +540,25 @@
 "status": "final"
 },
 "main.gbif.crtree_quarter": {
-"value": 0.1370143065736373,
+"value": 0.07676871875500937,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, CR-tree (CR-tree)",
 "status": "final"
 },
 "main.gbif.crtree_quarter_ci_lo": {
-"value": 0.08899321351513632,
+"value": 0.04965975002638143,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, CR-tree (CR-tree)",
 "status": "final"
 },
 "main.gbif.crtree_quarter_ci_hi": {
-"value": 0.2734423517212496,
+"value": 0.1454854668061554,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, CR-tree (CR-tree)",
 "status": "final"
 },
 "main.gbif.crtree_quarter_pages": {
-"value": 1245.0081383519837,
+"value": 1224.8148524923704,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, CR-tree (CR-tree)",
 "status": "final"
@@ -648,25 +648,25 @@
 "status": "final"
 },
 "main.gbif.blocks_quarter": {
-"value": 0.32317026164449036,
+"value": 0.2002474142824336,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.blocks_quarter_ci_lo": {
-"value": 0.19731555779605314,
+"value": 0.12238819289768936,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.blocks_quarter_ci_hi": {
-"value": 0.6061577312977773,
+"value": 0.3646438562520688,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.blocks_quarter_pages": {
-"value": 527.8453713123092,
+"value": 469.55645981688707,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
@@ -756,25 +756,25 @@
 "status": "final"
 },
 "main.gbif.zonemaps_quarter": {
-"value": 0.22373647546069161,
+"value": 0.13619839825532135,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, zone maps (zone maps)",
 "status": "final"
 },
 "main.gbif.zonemaps_quarter_ci_lo": {
-"value": 0.13749667963202905,
+"value": 0.08275828262036464,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, zone maps (zone maps)",
 "status": "final"
 },
 "main.gbif.zonemaps_quarter_ci_hi": {
-"value": 0.4135942149931481,
+"value": 0.24958860669904484,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, zone maps (zone maps)",
 "status": "final"
 },
 "main.gbif.zonemaps_quarter_pages": {
-"value": 762.4323499491353,
+"value": 690.3713123092574,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, zone maps (zone maps)",
 "status": "final"
@@ -864,25 +864,25 @@
 "status": "final"
 },
 "main.gbif.scan_quarter": {
-"value": 1.2889151940475183,
+"value": 1.295721535312754,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, byte scan (byte scan)",
 "status": "final"
 },
 "main.gbif.scan_quarter_ci_lo": {
-"value": 0.9157451391873017,
+"value": 0.8356464690034158,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, byte scan (byte scan)",
 "status": "final"
 },
 "main.gbif.scan_quarter_ci_hi": {
-"value": 1.8442634376249782,
+"value": 1.9183704624766273,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, byte scan (byte scan)",
 "status": "final"
 },
 "main.gbif.scan_quarter_pages": {
-"value": 132.3468972533062,
+"value": 72.5676500508647,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, pages, byte scan (byte scan)",
 "status": "final"
@@ -972,7 +972,7 @@
 "status": "final"
 },
 "main.gbif.ours_quarter_pages": {
-"value": 170.58392675483213,
+"value": 94.02746693794506,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/4, ours",
 "status": "final"
@@ -996,19 +996,19 @@
 "status": "final"
 },
 "few.gbif.equal_quarter": {
-"value": 0.25112062474829716,
+"value": 0.14263818396974923,
 "unit": "ratio",
 "source": "results/csv_later/selective.csv: GBIF records, L/4, equal bits",
 "status": "final"
 },
 "few.gbif.other_quarter": {
-"value": 0.2937543845275464,
+"value": 0.17891186481474053,
 "unit": "ratio",
 "source": "results/csv_later/selective.csv: GBIF records, L/4, best other code",
 "status": "final"
 },
 "few.gbif.bare_quarter": {
-"value": 1.0392007680741988,
+"value": 0.5584742089293455,
 "unit": "ratio",
 "source": "results/csv_later/selective.csv: GBIF records, L/4, no codes",
 "status": "final"
@@ -1080,43 +1080,43 @@
 "status": "final"
 },
 "parts.gbif.sides_quarter": {
-"value": 69.11120085591911,
+"value": 73.49914400640291,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/4, sides",
 "status": "final"
 },
 "parts.gbif.corner_quarter": {
-"value": 55.88074850689275,
+"value": 50.014188957707105,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/4, corner",
 "status": "final"
 },
 "parts.gbif.sorted_quarter": {
-"value": 42.69459665867762,
+"value": 44.99762047013237,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/4, sorted",
 "status": "final"
 },
 "parts.gbif.blocks_quarter": {
-"value": 7.3768472472979765,
+"value": 4.530124946148127,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/4, blocks",
 "status": "final"
 },
 "floor.gbif.ours_quarter": {
-"value": 16.39111629440959,
+"value": 4.375408890454866,
 "unit": "ratio",
 "source": "results/csv_later/floor.csv: GBIF records, 1/4, ours, open_tests / floor",
 "status": "final"
 },
 "floor.gbif.equal_quarter": {
-"value": 332.1369672769604,
+"value": 47.462435990220044,
 "unit": "ratio",
 "source": "results/csv_later/floor.csv: GBIF records, 1/4, equal, open_tests / floor",
 "status": "final"
 },
 "floor.gbif.code_quarter": {
-"value": 52.128749050493745,
+"value": 10.116495647921761,
 "unit": "ratio",
 "source": "results/csv_later/floor.csv: GBIF records, 1/4, code, open_tests / floor",
 "status": "final"
@@ -1176,37 +1176,37 @@
 "status": "final"
 },
 "change.gbif_quarter": {
-"value": 1.1188331531820062,
+"value": 1.2813691375653307,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/4, log of 2015 to 2022 / requests of the test years, ours",
 "status": "final"
 },
 "change.gbif_quarter_ci_lo": {
-"value": 1.0098332262239398,
+"value": 0.9361513392190334,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/4, log of 2015 to 2022 / requests of the test years, ours",
 "status": "final"
 },
 "change.gbif_quarter_ci_hi": {
-"value": 1.2556611199210257,
+"value": 1.9151783173919668,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/4, log of 2015 to 2022 / requests of the test years, ours",
 "status": "final"
 },
 "change.gbif_hilbert_quarter": {
-"value": 0.8615148611504739,
+"value": 0.9790962263417667,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/4, log of 2015 to 2022 / requests of the test years, ours on a Hilbert curve",
 "status": "final"
 },
 "change.gbif_hilbert_quarter_ci_lo": {
-"value": 0.7575174879222781,
+"value": 0.9021023564510854,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/4, log of 2015 to 2022 / requests of the test years, ours on a Hilbert curve",
 "status": "final"
 },
 "change.gbif_hilbert_quarter_ci_hi": {
-"value": 0.9646171714560022,
+"value": 1.055787370007389,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/4, log of 2015 to 2022 / requests of the test years, ours on a Hilbert curve",
 "status": "final"
@@ -1266,51 +1266,51 @@
 "status": "final"
 },
 "fetch.gbif.ours_quarter": {
-"value": 724.011,
+"value": 700.052,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.255",
 "status": "final"
 },
 "fetch.gbif.ours_quarter_requests": {
-"value": 180.2,
+"value": 157.391,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.255",
 "status": "final"
 },
 "fetch.gbif.code_quarter": {
-"value": 985.157,
+"value": 940.108,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.255",
 "status": "final"
 },
 "fetch.gbif.code_quarter_requests": {
-"value": 182.263,
+"value": 175.173,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.255",
 "status": "final"
 },
 "fetch.gbif.equal_quarter": {
-"value": 1103.182,
+"value": 1061.615,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.255",
 "status": "final"
 },
 "fetch.gbif.equal_quarter_requests": {
-"value": 167.914,
+"value": 159.025,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.255",
 "status": "final"
 },
 "fetch.gbif.bare_quarter": {
-"value": 424.93896484375,
+"value": 400.80059814453125,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.255",
 "status": "final"
 },
 "fetch.gbif.bare_quarter_requests": {
-"value": 14.527976036071777,
+"value": 14.281790733337402,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.255",
 "status": "final"
 },
 "fetch.ships.ours_quarter": {
@@ -1410,25 +1410,25 @@
 "status": "final"
 },
 "main.gbif.equal_half": {
-"value": 0.18428107747673542,
+"value": 0.031153330470673805,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, equal bits (B:eqv columns)",
 "status": "final"
 },
 "main.gbif.equal_half_ci_lo": {
-"value": 0.12999853773328138,
+"value": 0.020838864375242388,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, equal bits (B:eqv columns)",
 "status": "final"
 },
 "main.gbif.equal_half_ci_hi": {
-"value": 0.27605495761873267,
+"value": 0.04719500258364618,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, equal bits (B:eqv columns)",
 "status": "final"
 },
 "main.gbif.equal_half_pages": {
-"value": 518.7131230925737,
+"value": 464.34587995930826,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, equal bits (B:eqv columns)",
 "status": "final"
@@ -1512,31 +1512,31 @@
 "status": "final"
 },
 "main.equal_half_hi": {
-"value": 0.18428107747673542,
+"value": 0.1655306718597858,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, equal bits",
 "status": "final"
 },
 "main.gbif.code_half": {
-"value": 0.7149520266003181,
+"value": 0.12098009188361408,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, one weight per dimension (H:col2 columns)",
 "status": "final"
 },
 "main.gbif.code_half_ci_lo": {
-"value": 0.5569130408602927,
+"value": 0.07866997509614292,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, one weight per dimension (H:col2 columns)",
 "status": "final"
 },
 "main.gbif.code_half_ci_hi": {
-"value": 0.9187892305541864,
+"value": 0.17046907763165928,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, one weight per dimension (H:col2 columns)",
 "status": "final"
 },
 "main.gbif.code_half_pages": {
-"value": 133.69989827060022,
+"value": 119.57273652085453,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, one weight per dimension (H:col2 columns)",
 "status": "final"
@@ -1614,7 +1614,7 @@
 "status": "final"
 },
 "main.code_half_lo": {
-"value": 0.22485207100591717,
+"value": 0.12098009188361408,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: smallest over 4 sets, L/2, one weight per dimension",
 "status": "final"
@@ -1626,25 +1626,25 @@
 "status": "final"
 },
 "main.gbif.other_half": {
-"value": 0.7149520266003181,
+"value": 0.12098009188361408,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best other code (H:col2 columns)",
 "status": "final"
 },
 "main.gbif.other_half_ci_lo": {
-"value": 0.5569130408602927,
+"value": 0.07866997509614292,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best other code (H:col2 columns)",
 "status": "final"
 },
 "main.gbif.other_half_ci_hi": {
-"value": 0.9187892305541864,
+"value": 0.17046907763165928,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best other code (H:col2 columns)",
 "status": "final"
 },
 "main.gbif.other_half_pages": {
-"value": 133.69989827060022,
+"value": 119.57273652085453,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best other code (H:col2 columns)",
 "status": "final"
@@ -1722,7 +1722,7 @@
 "status": "final"
 },
 "main.other_half_lo": {
-"value": 0.22485207100591717,
+"value": 0.12098009188361408,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: smallest over 4 sets, L/2, best other code",
 "status": "final"
@@ -1734,27 +1734,27 @@
 "status": "final"
 },
 "main.gbif.bare_half": {
-"value": 0.9469600008062322,
+"value": 0.1544342839766285,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (R-tree, page cache)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.gbif.bare_half_ci_lo": {
-"value": 0.6621936135801754,
+"value": 0.08433231340171046,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (R-tree, page cache)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.gbif.bare_half_ci_hi": {
-"value": 1.4280424414809827,
+"value": 0.2740197868709209,
 "unit": "ratio",
-"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (R-tree, page cache)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.gbif.bare_half_pages": {
-"value": 100.94303153611393,
+"value": 93.6703967446592,
 "unit": "pages",
-"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (R-tree, page cache)",
+"source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, no codes (block index by column, page cache)",
 "status": "final"
 },
 "main.ships.bare_half": {
@@ -1836,31 +1836,31 @@
 "status": "final"
 },
 "main.bare_half_hi": {
-"value": 0.9469600008062322,
+"value": 0.1544342839766285,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, no codes",
 "status": "final"
 },
 "main.gbif.published_half": {
-"value": 0.9984592334420724,
+"value": 0.1646786334684424,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best published method (zone maps)",
 "status": "final"
 },
 "main.gbif.published_half_ci_lo": {
-"value": 0.7318495381506628,
+"value": 0.08664508407103533,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best published method (zone maps)",
 "status": "final"
 },
 "main.gbif.published_half_ci_hi": {
-"value": 1.4202404374020394,
+"value": 0.28378941881339353,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best published method (zone maps)",
 "status": "final"
 },
 "main.gbif.published_half_pages": {
-"value": 95.73652085452696,
+"value": 87.84333672431333,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, best published method (zone maps)",
 "status": "final"
@@ -1944,31 +1944,31 @@
 "status": "final"
 },
 "main.published_half_hi": {
-"value": 0.9984592334420724,
+"value": 0.1646786334684424,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, best published method",
 "status": "final"
 },
 "main.gbif.crtree_half": {
-"value": 0.540280708613879,
+"value": 0.07463117399770124,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, CR-tree (CR-tree)",
 "status": "final"
 },
 "main.gbif.crtree_half_ci_lo": {
-"value": 0.37352099638447045,
+"value": 0.04252827773957947,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, CR-tree (CR-tree)",
 "status": "final"
 },
 "main.gbif.crtree_half_ci_hi": {
-"value": 0.8588571120402543,
+"value": 0.13681314341042233,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, CR-tree (CR-tree)",
 "status": "final"
 },
 "main.gbif.crtree_half_pages": {
-"value": 176.92472024415056,
+"value": 193.8321464903357,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, CR-tree (CR-tree)",
 "status": "final"
@@ -2052,31 +2052,31 @@
 "status": "final"
 },
 "main.crtree_half_hi": {
-"value": 0.540280708613879,
+"value": 0.07463117399770124,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, CR-tree",
 "status": "final"
 },
 "main.gbif.blocks_half": {
-"value": 0.389483239586658,
+"value": 0.06368057608082328,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.blocks_half_ci_lo": {
-"value": 0.23567120480120812,
+"value": 0.03345483318930777,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.blocks_half_ci_hi": {
-"value": 0.6813520253018999,
+"value": 0.13911443051457434,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
 },
 "main.gbif.blocks_half_pages": {
-"value": 245.42522889114954,
+"value": 227.16378433367242,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, query-driven blocks (query-driven blocks)",
 "status": "final"
@@ -2160,31 +2160,31 @@
 "status": "final"
 },
 "main.blocks_half_hi": {
-"value": 0.389483239586658,
+"value": 0.06368057608082328,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, query-driven blocks",
 "status": "final"
 },
 "main.gbif.zonemaps_half": {
-"value": 0.9984592334420724,
+"value": 0.1646786334684424,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, zone maps (zone maps)",
 "status": "final"
 },
 "main.gbif.zonemaps_half_ci_lo": {
-"value": 0.7318495381506628,
+"value": 0.08664508407103533,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, zone maps (zone maps)",
 "status": "final"
 },
 "main.gbif.zonemaps_half_ci_hi": {
-"value": 1.4202404374020394,
+"value": 0.28378941881339353,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, zone maps (zone maps)",
 "status": "final"
 },
 "main.gbif.zonemaps_half_pages": {
-"value": 95.73652085452696,
+"value": 87.84333672431333,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, zone maps (zone maps)",
 "status": "final"
@@ -2268,31 +2268,31 @@
 "status": "final"
 },
 "main.zonemaps_half_hi": {
-"value": 0.9984592334420724,
+"value": 0.1646786334684424,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, zone maps",
 "status": "final"
 },
 "main.gbif.scan_half": {
-"value": 2.4175156941442832,
+"value": 0.6886532035449658,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, byte scan (byte scan)",
 "status": "final"
 },
 "main.gbif.scan_half_ci_lo": {
-"value": 1.6132819374947622,
+"value": 0.413521730541874,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, byte scan (byte scan)",
 "status": "final"
 },
 "main.gbif.scan_half_ci_hi": {
-"value": 3.9488782974106504,
+"value": 1.170516483971461,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, byte scan (byte scan)",
 "status": "final"
 },
 "main.gbif.scan_half_pages": {
-"value": 39.540183112919635,
+"value": 21.00610376398779,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, pages, byte scan (byte scan)",
 "status": "final"
@@ -2376,13 +2376,13 @@
 "status": "final"
 },
 "main.scan_half_hi": {
-"value": 2.4175156941442832,
+"value": 0.6886532035449658,
 "unit": "ratio",
 "source": "results/csv_later/ratios.csv: largest over 4 sets, L/2, byte scan",
 "status": "final"
 },
 "main.gbif.ours_half_pages": {
-"value": 95.58901322482197,
+"value": 14.465920651068158,
 "unit": "pages",
 "source": "results/csv_later/ratios.csv: GBIF records, L/2, ours",
 "status": "final"
@@ -2406,19 +2406,19 @@
 "status": "final"
 },
 "few.gbif.equal_half": {
-"value": 0.19434856705245332,
+"value": 0.026835076094833835,
 "unit": "ratio",
 "source": "results/csv_later/selective.csv: GBIF records, L/2, equal bits",
 "status": "final"
 },
 "few.gbif.other_half": {
-"value": 0.7008333414366145,
+"value": 0.10050073115611291,
 "unit": "ratio",
 "source": "results/csv_later/selective.csv: GBIF records, L/2, best other code",
 "status": "final"
 },
 "few.gbif.bare_half": {
-"value": 1.6683178630124302,
+"value": 0.15496301863587447,
 "unit": "ratio",
 "source": "results/csv_later/selective.csv: GBIF records, L/2, no codes",
 "status": "final"
@@ -2490,43 +2490,43 @@
 "status": "final"
 },
 "parts.gbif.sides_half": {
-"value": 64.09446480768338,
+"value": 58.92075068265097,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/2, sides",
 "status": "final"
 },
 "parts.gbif.corner_half": {
-"value": 25.80738953587281,
+"value": 19.39675549293219,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/2, corner",
 "status": "final"
 },
 "parts.gbif.sorted_half": {
-"value": 17.794398304953678,
+"value": 17.81112479444858,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/2, sorted",
 "status": "final"
 },
 "parts.gbif.blocks_half": {
-"value": 5.812895343262346,
+"value": 0.9349671808109493,
 "unit": "percent",
 "source": "results/csv_later/parts.csv: GBIF records, 1/2, blocks",
 "status": "final"
 },
 "floor.gbif.ours_half": {
-"value": 1.1551105881844972,
+"value": 1.1509631882300966,
 "unit": "ratio",
 "source": "results/csv_later/floor.csv: GBIF records, 1/2, ours, open_tests / floor",
 "status": "final"
 },
 "floor.gbif.equal_half": {
-"value": 172.88332888183632,
+"value": 19.03883415390176,
 "unit": "ratio",
 "source": "results/csv_later/floor.csv: GBIF records, 1/2, equal, open_tests / floor",
 "status": "final"
 },
 "floor.gbif.code_half": {
-"value": 3.562554385659589,
+"value": 1.3715422446885333,
 "unit": "ratio",
 "source": "results/csv_later/floor.csv: GBIF records, 1/2, code, open_tests / floor",
 "status": "final"
@@ -2586,37 +2586,37 @@
 "status": "final"
 },
 "change.gbif_half": {
-"value": 1.1086020363619202,
+"value": 2.838323353293413,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/2, log of 2015 to 2022 / requests of the test years, ours",
 "status": "final"
 },
 "change.gbif_half_ci_lo": {
-"value": 1.0197883542651625,
+"value": 1.983756278665858,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/2, log of 2015 to 2022 / requests of the test years, ours",
 "status": "final"
 },
 "change.gbif_half_ci_hi": {
-"value": 1.2221988270047484,
+"value": 4.849209823597096,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/2, log of 2015 to 2022 / requests of the test years, ours",
 "status": "final"
 },
 "change.gbif_hilbert_half": {
-"value": 1.1701630177079416,
+"value": 1.6112602935911207,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/2, log of 2015 to 2022 / requests of the test years, ours on a Hilbert curve",
 "status": "final"
 },
 "change.gbif_hilbert_half_ci_lo": {
-"value": 1.089941028943673,
+"value": 1.335596048200542,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/2, log of 2015 to 2022 / requests of the test years, ours on a Hilbert curve",
 "status": "final"
 },
 "change.gbif_hilbert_half_ci_hi": {
-"value": 1.2676869256094518,
+"value": 2.058037190356119,
 "unit": "ratio",
 "source": "results/csv_later/change.csv: 1/2, log of 2015 to 2022 / requests of the test years, ours on a Hilbert curve",
 "status": "final"
@@ -2676,51 +2676,51 @@
 "status": "final"
 },
 "fetch.gbif.ours_half": {
-"value": 723.497,
+"value": 711.257,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.497",
 "status": "final"
 },
 "fetch.gbif.ours_half_requests": {
-"value": 156.365,
+"value": 144.223,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, share 0.497",
 "status": "final"
 },
 "fetch.gbif.code_half": {
-"value": 587.078,
+"value": 551.798,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.497",
 "status": "final"
 },
 "fetch.gbif.code_half_requests": {
-"value": 133.8,
+"value": 123.718,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, share 0.497",
 "status": "final"
 },
 "fetch.gbif.equal_half": {
-"value": 998.16,
+"value": 972.943,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.497",
 "status": "final"
 },
 "fetch.gbif.equal_half_requests": {
-"value": 180.682,
+"value": 170.997,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, share 0.497",
 "status": "final"
 },
 "fetch.gbif.bare_half": {
-"value": 215.0010223388672,
+"value": 207.10885620117188,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.497",
 "status": "final"
 },
 "fetch.gbif.bare_half_requests": {
-"value": 8.807731628417969,
+"value": 8.945066452026367,
 "unit": "requests",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, share 0.497",
 "status": "final"
 },
 "fetch.ships.ours_half": {
@@ -2819,26 +2819,56 @@
 "source": "results/csv_later/memory.csv: Gull tracks, fetching, bare, share 0.499",
 "status": "final"
 },
+"need.gbif.ours": {
+"value": 60.454851822477224,
+"unit": "bits",
+"source": "results/csv_later/need.csv: GBIF records, ours",
+"status": "final"
+},
+"need.gbif.ours_ci_lo": {
+"value": 56.07659413416151,
+"unit": "bits",
+"source": "results/csv_later/need.csv: GBIF records, ours",
+"status": "final"
+},
+"need.gbif.ours_ci_hi": {
+"value": 63.841966356096606,
+"unit": "bits",
+"source": "results/csv_later/need.csv: GBIF records, ours",
+"status": "final"
+},
+"need.gbif.code_ci_lo": {
+"value": 73.75739843692114,
+"unit": "bits",
+"source": "results/csv_later/need.csv: GBIF records, code",
+"status": "final"
+},
+"need.gbif.code_ci_hi": {
+"value": 85.73324944685241,
+"unit": "bits",
+"source": "results/csv_later/need.csv: GBIF records, code",
+"status": "final"
+},
 "need.gbif.packed": {
-"value": 92.42,
+"value": 86.44,
 "unit": "bits",
 "source": "results/csv_later/need.csv: GBIF records, packed",
 "status": "final"
 },
 "sets.gbif.packed_bits": {
-"value": 92.42,
+"value": 86.44,
 "unit": "bits",
 "source": "results/csv_later/sets.csv: GBIF records",
 "status": "final"
 },
 "sets.gbif.quarter": {
-"value": 23.0,
+"value": 22.0,
 "unit": "bits",
 "source": "results/csv_later/sets.csv: GBIF records",
 "status": "final"
 },
 "sets.gbif.half": {
-"value": 46.0,
+"value": 43.0,
 "unit": "bits",
 "source": "results/csv_later/sets.csv: GBIF records",
 "status": "final"
@@ -3174,37 +3204,37 @@
 "status": "final"
 },
 "cold.scale50.v11.ours_half_ms": {
-"value": 34.478551413574216,
+"value": 17.686438876342773,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_ms_ci_lo": {
-"value": 28.089264259613067,
+"value": 15.573409061405725,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_ms_ci_hi": {
-"value": 41.56070258486601,
+"value": 20.27287782539545,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_ms_median": {
-"value": 18.063758789062497,
+"value": 21.56013671875,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_requests": {
-"value": 36.01,
+"value": 2.02,
 "unit": "requests",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_pages": {
-"value": 219.697,
+"value": 3.25,
 "unit": "pages",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
@@ -3228,79 +3258,79 @@
 "status": "final"
 },
 "cold.scale50.v11.ours_half_build": {
-"value": 57.0,
+"value": 65.3,
 "unit": "s",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_memory": {
-"value": 7.35,
+"value": 7.363,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.ours_half_disk": {
-"value": 14.313,
+"value": 12.827,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, ours (P:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ms": {
-"value": 24.877533122558596,
+"value": 7.650052195485432,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ms_ci_lo": {
-"value": 18.57465545045453,
+"value": 5.522050630457981,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ms_ci_hi": {
-"value": 32.56752325963431,
+"value": 10.29568304212637,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ms_median": {
-"value": 7.775527099609375,
+"value": 4.1903447265625005,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_requests": {
-"value": 22.377,
+"value": 3.927,
 "unit": "requests",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_pages": {
-"value": 126.897,
+"value": 6.96,
 "unit": "pages",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ratio": {
-"value": 1.385931283609047,
+"value": 2.3119370200872837,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ratio_ci_lo": {
-"value": 1.1988298427408086,
+"value": 1.6712717152146626,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_ratio_ci_hi": {
-"value": 1.6298936025666195,
+"value": 3.2166483307625127,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.curve_half_build": {
-"value": 19.9,
+"value": 21.0,
 "unit": "s",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
@@ -3312,435 +3342,435 @@
 "status": "final"
 },
 "cold.scale50.v11.curve_half_disk": {
-"value": 14.549,
+"value": 13.817,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, curve (H:auto:53:c)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ms": {
-"value": 38.18768834182421,
+"value": 22.377684844001134,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ms_ci_lo": {
-"value": 20.882371497956985,
+"value": 11.240455841431976,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ms_ci_hi": {
-"value": 58.50488467959025,
+"value": 35.6520363543775,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ms_median": {
-"value": 1.4440040283203124,
+"value": 0.04889500045776367,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_requests": {
-"value": 37.997,
+"value": 32.58,
 "unit": "requests",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_pages": {
-"value": 343.373,
+"value": 217.457,
 "unit": "pages",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ratio": {
-"value": 0.9028708704478546,
+"value": 0.7903605310217798,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ratio_ci_lo": {
-"value": 0.6640581365993549,
+"value": 0.47558071312133254,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_ratio_ci_hi": {
-"value": 1.4377172712549737,
+"value": 1.6075892480557967,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_build": {
-"value": 61.6,
+"value": 63.5,
 "unit": "s",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_memory": {
-"value": 7.113,
+"value": 7.154,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.code_half_disk": {
-"value": 11.298,
+"value": 10.572,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ms": {
-"value": 37.278266612777706,
+"value": 25.32212053344726,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ms_ci_lo": {
-"value": 19.282033437838876,
+"value": 12.58364893295483,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ms_ci_hi": {
-"value": 60.42261192988753,
+"value": 41.76616285427699,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ms_median": {
-"value": 1.0825399780273437,
+"value": 1.0045950012207032,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_requests": {
-"value": 46.54,
+"value": 45.243,
 "unit": "requests",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_pages": {
-"value": 1002.04,
+"value": 974.81,
 "unit": "pages",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ratio": {
-"value": 0.9248968513400823,
+"value": 0.6984580478945774,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ratio_ci_lo": {
-"value": 0.6423690630076764,
+"value": 0.4090205223640505,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_ratio_ci_hi": {
-"value": 1.5672020280219898,
+"value": 1.4418423962961346,
 "unit": "ratio",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_build": {
-"value": 4.0,
+"value": 4.5,
 "unit": "s",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_memory": {
-"value": 7.161,
+"value": 7.143,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.equal_half_disk": {
-"value": 11.298,
+"value": 10.572,
 "unit": "bytes",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, equal (B:eqv:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ms": {
-"value": 14.094624732233685,
+"value": 11.043507635803223,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ms_ci_lo": {
-"value": 8.069754295628186,
+"value": 5.916931015160055,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ms_ci_hi": {
-"value": 21.356235826799658,
+"value": 17.336179391471802,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ms_median": {
-"value": 0.5958550109863281,
+"value": 0.5274754943847656,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_requests": {
-"value": 23.193,
+"value": 22.983,
 "unit": "requests",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_pages": {
-"value": 192.857,
+"value": 167.823,
 "unit": "pages",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ratio": {
-"value": 2.446219893653751,
+"value": 1.6015236697988113,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ratio_ci_lo": {
-"value": 1.8214761150725451,
+"value": 0.9728314106810526,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_ratio_ci_hi": {
-"value": 3.791672001571958,
+"value": 3.0564694057101565,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_build": {
-"value": 57.1,
+"value": 59.4,
 "unit": "s",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_memory": {
-"value": 7.36,
+"value": 7.334,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.tree_half_disk": {
-"value": 11.299,
+"value": 10.572,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, tree (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ms": {
-"value": 26.370934578552244,
+"value": 26.87029012207031,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ms_ci_lo": {
-"value": 17.84299687938395,
+"value": 20.06360699317795,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ms_ci_hi": {
-"value": 40.543855223571676,
+"value": 36.117623776786814,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ms_median": {
-"value": 13.160548828125,
+"value": 11.73042236328125,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_requests": {
-"value": 27.843,
+"value": 29.26,
 "unit": "requests",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_pages": {
-"value": 136.63,
+"value": 147.707,
 "unit": "pages",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ratio": {
-"value": 1.3074451840480459,
+"value": 0.6582154042994778,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ratio_ci_lo": {
-"value": 0.9234385992640411,
+"value": 0.463285372125609,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_ratio_ci_hi": {
-"value": 1.87286878107071,
+"value": 0.9390271118350952,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_memory": {
-"value": 7.417,
+"value": 7.391,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.zone_half_disk": {
-"value": 14.549,
+"value": 13.817,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.417:cols:256:H)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, zone (Z:zone:7.391:cols:256:H)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ms": {
-"value": 14.094624732233685,
+"value": 11.043507635803223,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ms_ci_lo": {
-"value": 8.069754295628186,
+"value": 5.916931015160055,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ms_ci_hi": {
-"value": 21.356235826799658,
+"value": 17.336179391471802,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ms_median": {
-"value": 0.5958550109863281,
+"value": 0.5274754943847656,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_requests": {
-"value": 23.193,
+"value": 22.983,
 "unit": "requests",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_pages": {
-"value": 192.857,
+"value": 167.823,
 "unit": "pages",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ratio": {
-"value": 2.446219893653751,
+"value": 1.6015236697988113,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ratio_ci_lo": {
-"value": 1.8214761150725451,
+"value": 0.9728314106810526,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_ratio_ci_hi": {
-"value": 3.791672001571958,
+"value": 3.0564694057101565,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_build": {
-"value": 57.1,
+"value": 59.4,
 "unit": "s",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_memory": {
-"value": 7.36,
+"value": 7.334,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.bare_half_disk": {
-"value": 11.299,
+"value": 10.572,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.169)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, bare (R:packed:64:7.156)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ms": {
-"value": 37.278266612777706,
+"value": 22.377684844001134,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ms_ci_lo": {
-"value": 19.282033437838876,
+"value": 11.240455841431976,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ms_ci_hi": {
-"value": 60.42261192988753,
+"value": 35.6520363543775,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ms_median": {
-"value": 1.0825399780273437,
+"value": 0.04889500045776367,
 "unit": "ms",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_requests": {
-"value": 46.54,
+"value": 32.58,
 "unit": "requests",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_pages": {
-"value": 1002.04,
+"value": 217.457,
 "unit": "pages",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ratio": {
-"value": 0.9248968513400823,
+"value": 0.7903605310217798,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ratio_ci_lo": {
-"value": 0.6423690630076764,
+"value": 0.47558071312133254,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_ratio_ci_hi": {
-"value": 1.5672020280219898,
+"value": 1.6075892480557967,
 "unit": "ratio",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_build": {
-"value": 4.0,
+"value": 63.5,
 "unit": "s",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_memory": {
-"value": 7.161,
+"value": 7.154,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.v11.best_other_code_half_disk": {
-"value": 11.298,
+"value": 10.572,
 "unit": "bytes",
-"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:eqv:53:p)",
+"source": "results/csv_later/cold.csv: GBIF, 50 million, engine 11, 1/2, best other code (B:col2:53:p)",
 "status": "final"
 },
 "cold.scale50.queries": {
@@ -3750,7 +3780,7 @@
 "status": "final"
 },
 "cold.scale50.control_ms": {
-"value": 0.6862,
+"value": 0.7167,
 "unit": "ms",
 "source": "results/csv_later/cold.csv: GBIF, 50 million, control read after the filler",
 "status": "final"
@@ -5340,13 +5370,13 @@
 "status": "final"
 },
 "memory.most_above_percent": {
-"value": 0.8939073159256683,
+"value": 1.1988832320577902,
 "unit": "percent",
 "source": "results/memory per box of every index of the main tables against ours, largest excess",
 "status": "final"
 },
 "memory.most_below_percent": {
-"value": 26.55315232397607,
+"value": 21.366398423386435,
 "unit": "percent",
 "source": "results/the same, largest shortfall (codes that end before the budget is used)",
 "status": "final"
@@ -5358,13 +5388,13 @@
 "status": "final"
 },
 "main.clear_wins_bare": {
-"value": 5.0,
+"value": 7.0,
 "unit": "count",
 "source": "results/csv_later/ratios.csv: combinations of set and memory whose 95 percent interval lies below 1, against bare",
 "status": "final"
 },
 "main.clear_wins_published": {
-"value": 6.0,
+"value": 7.0,
 "unit": "count",
 "source": "results/csv_later/ratios.csv: combinations of set and memory whose 95 percent interval lies below 1, against published",
 "status": "final"
@@ -5376,265 +5406,265 @@
 "status": "final"
 },
 "orders.gbif.rtree_quarter_pages": {
-"value": 987.2797558494404,
+"value": 933.9725330620549,
 "unit": "pages",
 "source": "results/S1a/result.json: R:auto, L/4",
 "status": "final"
 },
 "orders.gbif.rtree_over_price_quarter": {
-"value": 5.787648195415185,
+"value": 9.932975581256965,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.rtree_over_price_quarter_ci_lo": {
-"value": 3.9304868919004936,
+"value": 7.080931587963138,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.rtree_over_price_quarter_ci_hi": {
-"value": 7.738327878351755,
+"value": 13.180219132151885,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.hilbert_quarter_pages": {
-"value": 194.81892166836215,
+"value": 205.03051881993898,
 "unit": "pages",
 "source": "results/S1a/result.json: H:auto, L/4",
 "status": "final"
 },
 "orders.gbif.hilbert_over_price_quarter": {
-"value": 1.1420707998377901,
+"value": 2.1805385755552913,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.hilbert_over_price_quarter_ci_lo": {
-"value": 0.8861237804508625,
+"value": 1.6182382306956637,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.hilbert_over_price_quarter_ci_hi": {
-"value": 1.4462052727046257,
+"value": 2.9762041067146496,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "spread.gbif.ours_quarter_median": {
-"value": 19.0,
+"value": 0.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, ours",
 "status": "final"
 },
 "spread.gbif.ours_quarter_no_page": {
-"value": 6.612410986775178,
+"value": 60.42726347914547,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, ours",
 "status": "final"
 },
 "spread.gbif.ours_quarter_top_share": {
-"value": 20.15040194651845,
+"value": 24.836360882407035,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, ours",
 "status": "final"
 },
 "spread.gbif.ours_quarter_total": {
-"value": 167684.0,
+"value": 92429.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, ours",
 "status": "final"
 },
 "spread.gbif.other_quarter_median": {
-"value": 355.0,
+"value": 6.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, other",
 "status": "final"
 },
 "spread.gbif.other_quarter_no_page": {
-"value": 0.7121057985757884,
+"value": 2.238046795523906,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, other",
 "status": "final"
 },
 "spread.gbif.other_quarter_top_share": {
-"value": 4.8311185541225345,
+"value": 12.051508242922772,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, other",
 "status": "final"
 },
 "spread.gbif.other_quarter_total": {
-"value": 459790.0,
+"value": 436435.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, other",
 "status": "final"
 },
 "spread.gbif.bare_quarter_median": {
-"value": 5.0,
+"value": 4.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, bare",
 "status": "final"
 },
 "spread.gbif.bare_quarter_no_page": {
-"value": 26.14445574771109,
+"value": 29.196337741607326,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, bare",
 "status": "final"
 },
 "spread.gbif.bare_quarter_top_share": {
-"value": 31.562073594178138,
+"value": 32.123045890065555,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, bare",
 "status": "final"
 },
 "spread.gbif.bare_quarter_total": {
-"value": 180286.0,
+"value": 160623.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/4, bare",
 "status": "final"
 },
 "spread.gbif.fewer_than_bare_quarter": {
-"value": 30.620549338758902,
+"value": 58.79959308240081,
 "unit": "percent",
 "source": "results/S1a/result.json: share of the queries with fewer pages than the index without codes, L/4",
 "status": "final"
 },
 "spread.gbif.more_than_bare_quarter": {
-"value": 64.9033570701933,
+"value": 19.430315361139368,
 "unit": "percent",
 "source": "results/S1a/result.json: share of the queries with more pages than the index without codes, L/4",
 "status": "final"
 },
 "orders.gbif.rtree_half_pages": {
-"value": 292.61648016276706,
+"value": 275.57578840284845,
 "unit": "pages",
 "source": "results/S1a/result.json: R:auto, L/2",
 "status": "final"
 },
 "orders.gbif.rtree_over_price_half": {
-"value": 3.0611936486313907,
+"value": 19.05,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.rtree_over_price_half_ci_lo": {
-"value": 2.0218359000586332,
+"value": 11.8258434621845,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.rtree_over_price_half_ci_hi": {
-"value": 3.958285204059498,
+"value": 32.888238558738806,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.hilbert_half_pages": {
-"value": 72.80366225839268,
+"value": 36.624618514750765,
 "unit": "pages",
 "source": "results/S1a/result.json: H:auto, L/2",
 "status": "final"
 },
 "orders.gbif.hilbert_over_price_half": {
-"value": 0.7616321144268018,
+"value": 2.5317862165963434,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.hilbert_over_price_half_ci_lo": {
-"value": 0.6246809866376679,
+"value": 1.7523347610811506,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "orders.gbif.hilbert_over_price_half_ci_hi": {
-"value": 0.9533690002515248,
+"value": 3.501512294382457,
 "unit": "ratio",
 "source": "results/csv_later/orders.csv",
 "status": "final"
 },
 "spread.gbif.ours_half_median": {
-"value": 8.0,
+"value": 0.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, ours",
 "status": "final"
 },
 "spread.gbif.ours_half_no_page": {
-"value": 11.291963377416073,
+"value": 76.2970498474059,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, ours",
 "status": "final"
 },
 "spread.gbif.ours_half_top_share": {
-"value": 17.86003150142608,
+"value": 31.09001406469761,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, ours",
 "status": "final"
 },
 "spread.gbif.ours_half_total": {
-"value": 93964.0,
+"value": 14220.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, ours",
 "status": "final"
 },
 "spread.gbif.other_half_median": {
-"value": 46.0,
+"value": 31.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, other",
 "status": "final"
 },
 "spread.gbif.other_half_no_page": {
-"value": 5.0864699898270604,
+"value": 7.527975584944049,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, other",
 "status": "final"
 },
 "spread.gbif.other_half_top_share": {
-"value": 7.862920100131632,
+"value": 11.062616981453122,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, other",
 "status": "final"
 },
 "spread.gbif.other_half_total": {
-"value": 131427.0,
+"value": 117540.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, other",
 "status": "final"
 },
 "spread.gbif.bare_half_median": {
-"value": 2.0,
+"value": 1.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, bare",
 "status": "final"
 },
 "spread.gbif.bare_half_no_page": {
-"value": 39.67446592065107,
+"value": 40.590030518819944,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, bare",
 "status": "final"
 },
 "spread.gbif.bare_half_top_share": {
-"value": 42.88248158263376,
+"value": 40.201785442776774,
 "unit": "percent",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, bare",
 "status": "final"
 },
 "spread.gbif.bare_half_total": {
-"value": 99227.0,
+"value": 92078.0,
 "unit": "pages",
 "source": "results/csv_later/spread.csv: GBIF records, L/2, bare",
 "status": "final"
 },
 "spread.gbif.fewer_than_bare_half": {
-"value": 28.179043743641913,
+"value": 54.83214649033571,
 "unit": "percent",
 "source": "results/S1a/result.json: share of the queries with fewer pages than the index without codes, L/2",
 "status": "final"
 },
 "spread.gbif.more_than_bare_half": {
-"value": 62.66531027466938,
+"value": 11.088504577822992,
 "unit": "percent",
 "source": "results/S1a/result.json: share of the queries with more pages than the index without codes, L/2",
 "status": "final"
@@ -6660,507 +6690,507 @@
 "status": "final"
 },
 "curve.gbif.counting.ours_1_12": {
-"value": 393.1597151576806,
+"value": 307.0701932858596,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.counting.equal_1_12": {
-"value": 670.8372329603255,
+"value": 590.8240081383519,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.counting.code_1_12": {
-"value": 645.237029501526,
+"value": 567.3265513733469,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.counting.tree_1_12": {
-"value": 529.1261596679688,
+"value": 502.41912841796875,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.counting.zone_1_12": {
-"value": 685.4649047851562,
+"value": 511.48931884765625,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.counting.bare_1_12": {
-"value": 529.1261596679688,
+"value": 502.41912841796875,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_1_12": {
-"value": 0.7430358676735841,
+"value": 0.6111833246731085,
 "unit": "ratio",
 "source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 8 bits",
 "status": "final"
 },
 "curve.gbif.counting.ours_1_8": {
-"value": 272.911495422177,
+"value": 239.4181078331638,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.counting.equal_1_8": {
-"value": 660.1139369277721,
+"value": 582.8789420142422,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.counting.code_1_8": {
-"value": 606.4872838250254,
+"value": 537.6073245167853,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.counting.tree_1_8": {
-"value": 460.79248046875,
+"value": 459.2980651855469,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.counting.zone_1_8": {
-"value": 571.677490234375,
+"value": 443.40692138671875,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.counting.bare_1_8": {
-"value": 460.79248046875,
+"value": 443.40692138671875,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_1_8": {
-"value": 0.5922655142821613,
+"value": 0.5399512192646956,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 12 bits",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 11 bits",
 "status": "final"
 },
 "curve.gbif.counting.ours_1_4": {
-"value": 170.58392675483213,
+"value": 94.02746693794506,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.counting.equal_1_4": {
-"value": 622.7263479145473,
+"value": 547.8453713123092,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.counting.code_1_4": {
-"value": 467.7416073245168,
+"value": 443.9827060020346,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.counting.tree_1_4": {
-"value": 293.74871826171875,
+"value": 282.3591003417969,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.counting.zone_1_4": {
-"value": 183.40386962890625,
+"value": 163.40081787109375,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.counting.bare_1_4": {
-"value": 183.40386962890625,
+"value": 163.40081787109375,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_1_4": {
-"value": 0.9300999324604569,
+"value": 0.5754406138414984,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 23 bits",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 22 bits",
 "status": "final"
 },
 "curve.gbif.counting.ours_3_8": {
-"value": 138.35808748728383,
+"value": 41.375381485249235,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.counting.equal_3_8": {
-"value": 572.1261444557477,
+"value": 513.8657171922686,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.counting.code_3_8": {
-"value": 261.16581892166835,
+"value": 274.75178026449646,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.counting.tree_3_8": {
-"value": 175.15158081054688,
+"value": 179.1505584716797,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.counting.zone_3_8": {
-"value": 187.55747985839844,
+"value": 117.5340805053711,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.counting.bare_3_8": {
-"value": 175.15158081054688,
+"value": 117.5340805053711,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_3_8": {
-"value": 0.7899334213656866,
+"value": 0.35202880141099546,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 35 bits",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 32 bits",
 "status": "final"
 },
 "curve.gbif.counting.ours_1_2": {
-"value": 95.58901322482197,
+"value": 14.465920651068158,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.counting.equal_1_2": {
-"value": 518.7131230925737,
+"value": 464.34587995930826,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.counting.code_1_2": {
-"value": 133.69989827060022,
+"value": 119.57273652085453,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.counting.tree_1_2": {
-"value": 100.94303131103516,
+"value": 99.78331756591797,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.counting.zone_1_2": {
-"value": 114.28484344482422,
+"value": 93.67039489746094,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.counting.bare_1_2": {
-"value": 100.94303131103516,
+"value": 93.67039489746094,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_1_2": {
-"value": 0.9469600029177261,
+"value": 0.1544342870221024,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 46 bits",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 43 bits",
 "status": "final"
 },
 "curve.gbif.counting.ours_3_4": {
-"value": 67.56256358087488,
+"value": 0.5147507629704985,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.counting.equal_3_4": {
-"value": 370.3255340793489,
+"value": 337.02034587995934,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.counting.code_3_4": {
-"value": 49.13428280773143,
+"value": 3.8677517802644963,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.counting.tree_3_4": {
-"value": 24.48626708984375,
+"value": 22.49745750427246,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.counting.zone_3_4": {
-"value": 32.58189392089844,
+"value": 56.51861572265625,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.counting.bare_3_4": {
-"value": 24.48626708984375,
+"value": 22.49745750427246,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_3_4": {
-"value": 2.759202263578103,
+"value": 0.022880397168113013,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 69 bits",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 65 bits",
 "status": "final"
 },
 "curve.gbif.counting.ours_1_1": {
-"value": 64.40996948118006,
+"value": 0.3285859613428281,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.counting.equal_1_1": {
-"value": 219.59816887080368,
+"value": 221.65717192268565,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, counting, equal, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.counting.code_1_1": {
-"value": 45.289928789420145,
+"value": 1.4069175991861649,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, code, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, counting, code, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.counting.tree_1_1": {
-"value": 0.0,
+"value": 3.634791374206543,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, counting, tree, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.counting.zone_1_1": {
-"value": 0.08402848243713379,
+"value": 40.764190673828125,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, counting, zone, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.counting.bare_1_1": {
-"value": 0.0,
+"value": 3.634791374206543,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, counting, bare, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.counting.over_bare_1_1": {
-"value": 64409969481.18005,
+"value": 0.09040022590417772,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 92 bits",
+"source": "results/csv_later/memory.csv: GBIF records, counting, ours / better index without codes, 86 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_1_12": {
-"value": 917.729,
+"value": 845.818,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.fetching.equal_1_12": {
-"value": 1183.225,
+"value": 1122.788,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.fetching.code_1_12": {
-"value": 1135.841,
+"value": 1078.338,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.fetching.bare_1_12": {
-"value": 705.592041015625,
+"value": 663.0569458007812,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 8 bits, share 0.087",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 8 bits, share 0.093",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_1_12": {
-"value": 1.30065100887338,
+"value": 1.2756340241312096,
 "unit": "ratio",
 "source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 8 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_1_8": {
-"value": 799.609,
+"value": 767.236,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.fetching.equal_1_8": {
-"value": 1157.745,
+"value": 1103.038,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.fetching.code_1_8": {
-"value": 1089.255,
+"value": 1046.112,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.fetching.bare_1_8": {
-"value": 624.25537109375,
+"value": 607.3794555664062,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 12 bits, share 0.130",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 11 bits, share 0.127",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_1_8": {
-"value": 1.2809004728289564,
+"value": 1.2631905688751375,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 12 bits",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 11 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_1_4": {
-"value": 724.011,
+"value": 700.052,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.fetching.equal_1_4": {
-"value": 1103.182,
+"value": 1061.615,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.fetching.code_1_4": {
-"value": 985.157,
+"value": 940.108,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.fetching.bare_1_4": {
-"value": 424.93896484375,
+"value": 400.80059814453125,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 23 bits, share 0.249",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 22 bits, share 0.255",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_1_4": {
-"value": 1.7037999804659445,
+"value": 1.7466341199110607,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 23 bits",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 22 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_3_8": {
-"value": 742.516,
+"value": 720.146,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.fetching.equal_3_8": {
-"value": 1051.972,
+"value": 1022.034,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.fetching.code_3_8": {
-"value": 725.604,
+"value": 754.955,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.fetching.bare_3_8": {
-"value": 287.2675476074219,
+"value": 281.8850402832031,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 35 bits, share 0.379",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 32 bits, share 0.370",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_3_8": {
-"value": 2.5847541992968797,
+"value": 2.5547506858699793,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 35 bits",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 32 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_1_2": {
-"value": 723.497,
+"value": 711.257,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.fetching.equal_1_2": {
-"value": 998.16,
+"value": 972.943,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.fetching.code_1_2": {
-"value": 587.078,
+"value": 551.798,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.fetching.bare_1_2": {
-"value": 215.0010223388672,
+"value": 207.10885620117188,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 46 bits, share 0.498",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 43 bits, share 0.497",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_1_2": {
-"value": 3.3650863243788796,
+"value": 3.434218183838222,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 46 bits",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 43 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_3_4": {
-"value": 560.02,
+"value": 706.981,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.fetching.equal_3_4": {
-"value": 855.286,
+"value": 851.92,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.fetching.code_3_4": {
-"value": 522.201,
+"value": 494.004,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.fetching.bare_3_4": {
-"value": 78.60935974121094,
+"value": 71.21566772460938,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 69 bits, share 0.747",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 65 bits, share 0.752",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_3_4": {
-"value": 7.124088045541091,
+"value": 9.927323896391618,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 69 bits",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 65 bits",
 "status": "final"
 },
 "curve.gbif.fetching.ours_1_1": {
-"value": 589.299,
+"value": 778.983,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.fetching.equal_1_1": {
-"value": 728.799,
+"value": 739.21,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, equal, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.fetching.code_1_1": {
-"value": 521.218,
+"value": 493.588,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, code, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.fetching.bare_1_1": {
-"value": 0.0,
+"value": 24.66530990600586,
 "unit": "pages",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 92 bits, share 0.995",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, bare, 86 bits, share 0.995",
 "status": "final"
 },
 "curve.gbif.fetching.over_bare_1_1": {
-"value": 589299000000.0,
+"value": 31.58212902933452,
 "unit": "ratio",
-"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 92 bits",
+"source": "results/csv_later/memory.csv: GBIF records, fetching, ours / better index without codes, 86 bits",
 "status": "final"
 },
 "curve.ships.counting.ours_1_16": {
@@ -7848,7 +7878,7 @@
 "status": "final"
 },
 "looks.gbif.price": {
-"value": 3822.0,
+"value": 4282.0,
 "unit": "blocks",
 "source": "results/S1a/result.json: P:auto, blocks whose codes a request compares",
 "status": "final"
@@ -7860,7 +7890,7 @@
 "status": "final"
 },
 "looks.gbif.log": {
-"value": 489.0,
+"value": 494.0,
 "unit": "blocks",
 "source": "results/S1a/result.json: B:col2, blocks whose codes a request compares",
 "status": "final"
@@ -7878,115 +7908,121 @@
 "status": "final"
 },
 "cold.scale50.v11.budget_percent": {
-"value": 58.63350739003452,
+"value": 62.66553159288688,
 "unit": "percent",
 "source": "results/csv_later/cost.csv: budget / packed size in the order of the log",
 "status": "final"
 },
 "cold.scale50.v11.cache_of_packed_percent": {
-"value": 63.44809275157094,
+"value": 67.68823306848279,
 "unit": "percent",
 "source": "results/S2/out/gbif50: page cache of the R-tree / packed boxes",
 "status": "final"
 },
 "cold.scale50.v11.tree_from_cache_percent": {
-"value": 86.91525313333881,
+"value": 87.89656224374771,
 "unit": "percent",
 "source": "results/S2/out/gbif50: pages of the R-tree found in its cache",
 "status": "final"
 },
 "cold.scale50.v11.tree_touched_pages": {
-"value": 1473.907,
+"value": 1386.573,
 "unit": "pages",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.tree_read_pages": {
-"value": 192.857,
+"value": 167.823,
 "unit": "pages",
 "source": "results/S2/out/gbif50: pages of the R-tree read from the disk, those in its cache not counted",
 "status": "final"
 },
 "cold.scale50.v11.zone_read_pages": {
-"value": 136.63,
+"value": 147.707,
 "unit": "pages",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.ours_no_read_percent": {
-"value": 6.666666666666667,
+"value": 85.66666666666667,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.ours_no_read_ms": {
-"value": 5.488247238159179,
+"value": 17.61324214023932,
 "unit": "ms",
 "source": "results/S2/out/gbif50: mean time of the queries without a read",
 "status": "final"
 },
 "cold.scale50.v11.code_no_read_percent": {
-"value": 3.6666666666666665,
+"value": 66.0,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.code_no_read_ms": {
-"value": 0.024791818011890756,
+"value": 0.045481828318701845,
 "unit": "ms",
 "source": "results/S2/out/gbif50: mean time of the queries without a read",
 "status": "final"
 },
 "cold.scale50.v11.ours_faster_than_code_percent": {
-"value": 20.0,
+"value": 17.0,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.tree_no_read_percent": {
-"value": 17.333333333333336,
+"value": 17.666666666666668,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.tree_no_read_ms": {
-"value": 1.7342346243491538,
+"value": 0.6313088455200194,
 "unit": "ms",
 "source": "results/S2/out/gbif50: mean time of the queries without a read",
 "status": "final"
 },
 "cold.scale50.v11.ours_faster_than_tree_percent": {
-"value": 10.666666666666668,
+"value": 15.666666666666668,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.zone_no_read_percent": {
-"value": 44.0,
+"value": 35.66666666666667,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.zone_no_read_ms": {
-"value": 11.020382773428253,
+"value": 10.160614044474663,
 "unit": "ms",
 "source": "results/S2/out/gbif50: mean time of the queries without a read",
 "status": "final"
 },
 "cold.scale50.v11.ours_faster_than_zone_percent": {
-"value": 29.333333333333332,
+"value": 39.0,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
 "cold.scale50.v11.equal_no_read_percent": {
-"value": 0.0,
+"value": 0.33333333333333337,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
 },
+"cold.scale50.v11.equal_no_read_ms": {
+"value": 0.010159999847412109,
+"unit": "ms",
+"source": "results/S2/out/gbif50: mean time of the queries without a read",
+"status": "final"
+},
 "cold.scale50.v11.ours_faster_than_equal_percent": {
-"value": 15.333333333333332,
+"value": 19.666666666666664,
 "unit": "percent",
 "source": "results/S2/out/gbif50",
 "status": "final"
@@ -8106,15 +8142,15 @@
 "status": "final"
 },
 "open.gbif.ours_1_1": {
-"value": 423.125,
+"value": 68.539,
 "unit": "boxes",
-"source": "results/S1a/result.json: P:auto:92:b, open boxes per query",
+"source": "results/S1a/result.json: P:auto:86:b, open boxes per query",
 "status": "final"
 },
 "open.gbif.ours_1_1_no_answer": {
-"value": 0.061,
+"value": 67.393,
 "unit": "boxes",
-"source": "results/S1a/result.json: P:auto:92:b, open boxes that are no answer",
+"source": "results/S1a/result.json: P:auto:86:b, open boxes that are no answer",
 "status": "final"
 },
 "open.gulls.ours_1_1": {
@@ -8142,13 +8178,13 @@
 "status": "final"
 },
 "orders.hilbert_better": {
-"value": 2.0,
+"value": 1.0,
 "unit": "count",
 "source": "results/csv_later/orders.csv: interval of curve / grouping below 1",
 "status": "final"
 },
 "orders.price_better": {
-"value": 1.0,
+"value": 3.0,
 "unit": "count",
 "source": "results/csv_later/orders.csv: interval of curve / grouping above 1",
 "status": "final"

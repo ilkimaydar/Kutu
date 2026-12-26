@@ -1,5 +1,5 @@
 """The set gbifW (PLAN_S6.md): all records of the manuscript; only the mark of a missing value moves. In gbif8 it lies five percent of the range below the smallest known value, which is no whole number for the day (-33198.3) and the taxon (-7226.6), so the
-program does not take these two dimensions for whole numbers. Here it is the next whole number below the smallest known value for the day and the taxon, and the next float below it for the others (the month keeps 0). It never qualifies, as before.
+program does not take these two dimensions for whole numbers. Here day and taxon get the whole number that comes next below their smallest known value, the others the float that comes next below it (the month keeps 0). It never qualifies, as before.
 Log and test requests are the files of the manuscript."""
 import json, os
 import numpy as np

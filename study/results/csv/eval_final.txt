@@ -1,26 +1,26 @@
 
 RATIOS (ours / rival), pages
-  GBIF records  L/4 equal bits                           ours 170.6 other 622.7 ratio 0.274 [0.222, 0.357] units 47
-  GBIF records  L/4 one weight per dimension             ours 170.6 other 467.7 ratio 0.365 [0.285, 0.466] units 47
-  GBIF records  L/4 best other code                      ours 170.6 other 467.7 ratio 0.365 [0.285, 0.466] units 47
-  GBIF records  L/4 R-tree, page cache                   ours 170.6 other 348.3 ratio 0.490 [0.420, 0.615] units 47
-  GBIF records  L/4 block index by column, page cache    ours 170.6 other 250 ratio 0.682 [0.543, 0.869] units 47
-  GBIF records  L/4 no codes                             ours 170.6 other 250 ratio 0.682 [0.543, 0.869] units 47
-  GBIF records  L/4 CR-tree                              ours 170.6 other 2014 ratio 0.085 [0.058, 0.135] units 47
-  GBIF records  L/4 query-driven blocks                  ours 170.6 other 1386 ratio 0.123 [0.090, 0.187] units 47
-  GBIF records  L/4 zone maps                            ours 170.6 other 1574 ratio 0.108 [0.079, 0.166] units 47
-  GBIF records  L/4 best published method                ours 170.6 other 1386 ratio 0.123 [0.090, 0.187] units 47
-  GBIF records  L/2 equal bits                           ours 95.59 other 518.7 ratio 0.184 [0.130, 0.276] units 47
-  GBIF records  L/2 one weight per dimension             ours 95.59 other 133.7 ratio 0.715 [0.557, 0.919] units 47
-  GBIF records  L/2 best other code                      ours 95.59 other 133.7 ratio 0.715 [0.557, 0.919] units 47
-  GBIF records  L/2 R-tree, page cache                   ours 95.59 other 139.7 ratio 0.684 [0.498, 0.973] units 47
-  GBIF records  L/2 block index by column, page cache    ours 95.59 other 152.4 ratio 0.627 [0.465, 0.877] units 47
-  GBIF records  L/2 no codes                             ours 95.59 other 139.7 ratio 0.684 [0.498, 0.973] units 47
-  GBIF records  L/2 CR-tree                              ours 95.59 other 1897 ratio 0.050 [0.033, 0.087] units 47
-  GBIF records  L/2 query-driven blocks                  ours 95.59 other 1089 ratio 0.088 [0.059, 0.142] units 47
-  GBIF records  L/2 zone maps                            ours 95.59 other 1428 ratio 0.067 [0.047, 0.107] units 47
-  GBIF records  L/2 byte scan                            ours 95.59 other 465.3 ratio 0.205 [0.156, 0.275] units 47
-  GBIF records  L/2 best published method                ours 95.59 other 1089 ratio 0.088 [0.059, 0.142] units 47
+  GBIF records  L/4 equal bits                           ours 94.03 other 547.8 ratio 0.172 [0.140, 0.213] units 47
+  GBIF records  L/4 one weight per dimension             ours 94.03 other 444 ratio 0.212 [0.174, 0.260] units 47
+  GBIF records  L/4 best other code                      ours 94.03 other 444 ratio 0.212 [0.174, 0.260] units 47
+  GBIF records  L/4 R-tree, page cache                   ours 94.03 other 333.6 ratio 0.282 [0.225, 0.367] units 47
+  GBIF records  L/4 block index by column, page cache    ours 94.03 other 219.7 ratio 0.428 [0.306, 0.579] units 47
+  GBIF records  L/4 no codes                             ours 94.03 other 219.7 ratio 0.428 [0.306, 0.579] units 47
+  GBIF records  L/4 CR-tree                              ours 94.03 other 4246 ratio 0.022 [0.015, 0.037] units 47
+  GBIF records  L/4 query-driven blocks                  ours 94.03 other 1392 ratio 0.068 [0.048, 0.103] units 47
+  GBIF records  L/4 zone maps                            ours 94.03 other 1584 ratio 0.059 [0.042, 0.093] units 47
+  GBIF records  L/4 best published method                ours 94.03 other 1392 ratio 0.068 [0.048, 0.103] units 47
+  GBIF records  L/2 equal bits                           ours 14.47 other 464.3 ratio 0.031 [0.021, 0.047] units 47
+  GBIF records  L/2 one weight per dimension             ours 14.47 other 119.6 ratio 0.121 [0.079, 0.170] units 47
+  GBIF records  L/2 best other code                      ours 14.47 other 119.6 ratio 0.121 [0.079, 0.170] units 47
+  GBIF records  L/2 R-tree, page cache                   ours 14.47 other 136.5 ratio 0.106 [0.062, 0.175] units 47
+  GBIF records  L/2 block index by column, page cache    ours 14.47 other 129.4 ratio 0.112 [0.065, 0.176] units 47
+  GBIF records  L/2 no codes                             ours 14.47 other 129.4 ratio 0.112 [0.065, 0.176] units 47
+  GBIF records  L/2 CR-tree                              ours 14.47 other 4135 ratio 0.003 [0.002, 0.008] units 47
+  GBIF records  L/2 query-driven blocks                  ours 14.47 other 1196 ratio 0.012 [0.007, 0.023] units 47
+  GBIF records  L/2 zone maps                            ours 14.47 other 1446 ratio 0.010 [0.005, 0.020] units 47
+  GBIF records  L/2 byte scan                            ours 14.47 other 488.3 ratio 0.030 [0.017, 0.048] units 47
+  GBIF records  L/2 best published method                ours 14.47 other 1196 ratio 0.012 [0.007, 0.023] units 47
   Ship tracks   L/4 equal bits                           ours 2.895 other 16.47 ratio 0.176 [0.152, 0.200] units 480
   Ship tracks   L/4 one weight per dimension             ours 2.895 other 10.56 ratio 0.274 [0.237, 0.310] units 480
   Ship tracks   L/4 best other code                      ours 2.895 other 10.56 ratio 0.274 [0.237, 0.310] units 480
@@ -88,22 +88,22 @@ RATIOS (ours / rival), pages
 VERDICT P1 L/4: not reached: Ship windows 1.14
 VERDICT P2 L/4: FAILURE
 VERDICT P3 L/4: not reached: Ship tracks 0.69
-VERDICT H4 years L/4: SUCCESS
+VERDICT H4 years L/4: not reached
 VERDICT H4 dims L/4: SUCCESS
 VERDICT P1 L/2: not reached: Ship windows 1.00
-VERDICT P2 L/2: not reached: GBIF records 0.68
+VERDICT P2 L/2: SUCCESS
 VERDICT P3 L/2: SUCCESS
-VERDICT H4 years L/2: SUCCESS
+VERDICT H4 years L/2: FAILURE
 VERDICT H4 dims L/2: SUCCESS
 VERDICT H2 Ship tracks: SUCCESS (ours / best other code H:col2:73:p 0.610 [0.440, 0.850], / no codes R:packed:64:9.577 0.091 [0.068, 0.124])
-VERDICT H2 GBIF, 50 million: not reached (ours / best other code B:rot2:53:p 0.903 [0.634, 1.681], / no codes R:packed:64:7.169 2.279 [1.642, 3.907])
+VERDICT H2 GBIF, 50 million: not reached (ours / best other code B:rot2:53:p 0.691 [0.420, 1.361], / no codes R:packed:64:7.156 1.389 [0.825, 2.742])
 VERDICT H3 (short form): not reached or sets missing: Gull tracks 66 bits, equal 122, one weight 99
 
 CHANGE
-   GBIF records 1/4 ours | log of 2015 to 2022 / requests of the test years 1.119 [1.010, 1.256]
-   GBIF records 1/4 ours on a Hilbert curve | log of 2015 to 2022 / requests of the test years 0.862 [0.758, 0.965]
-   GBIF records 1/2 ours | log of 2015 to 2022 / requests of the test years 1.109 [1.020, 1.222]
-   GBIF records 1/2 ours on a Hilbert curve | log of 2015 to 2022 / requests of the test years 1.170 [1.090, 1.268]
+   GBIF records 1/4 ours | log of 2015 to 2022 / requests of the test years 1.281 [0.936, 1.915]
+   GBIF records 1/4 ours on a Hilbert curve | log of 2015 to 2022 / requests of the test years 0.979 [0.902, 1.056]
+   GBIF records 1/2 ours | log of 2015 to 2022 / requests of the test years 2.838 [1.984, 4.849]
+   GBIF records 1/2 ours on a Hilbert curve | log of 2015 to 2022 / requests of the test years 1.611 [1.336, 2.058]
    Ship tracks 1/4 ours | log of one family, asked with the others / equal bits on a Hilbert curve 0.453 [0.406, 0.499]
    Ship tracks 1/4 ours | right log / equal bits on a Hilbert curve, same queries 0.001 [0.000, 0.001]
    Ship tracks 1/4 ours on a Hilbert curve | log of one family, asked with the others / equal bits on a Hilbert curve 0.173 [0.154, 0.191]
@@ -112,4 +112,4 @@ CHANGE
    Ship tracks 1/2 ours on a Hilbert curve | log of one family, asked with the others / equal bits on a Hilbert curve 0.058 [0.048, 0.067]
 
 wrong answers in all counts: 0 | cold: {'ais9': 0, 'gbif50': 0} | stopped or failed: []
-written: {'sets.csv': 7, 'ratios.csv': 252, 'selective.csv': 24, 'by_limited.csv': 78, 'main_wide.csv': 8, 'main_wide_joined.csv': 8, 'main_wide_near.csv': 8, 'parts.csv': 50, 'floor.csv': 6, 'memory.csv': 170, 'need.csv': 12, 'need_ratios.csv': 6, 'growth.csv': 16, 'growth_slopes.csv': 4, 'change.csv': 10, 'ends.csv': 8, 'cold.csv': 26, 'cold_ratios.csv': 12, 'cost.csv': 2, 'verdicts.csv': 13} to results/short/csv
+written: {'sets.csv': 7, 'ratios.csv': 252, 'selective.csv': 24, 'by_limited.csv': 78, 'main_wide.csv': 8, 'main_wide_joined.csv': 8, 'main_wide_near.csv': 8, 'parts.csv': 50, 'floor.csv': 6, 'memory.csv': 170, 'need.csv': 12, 'need_ratios.csv': 6, 'growth.csv': 16, 'growth_slopes.csv': 4, 'change.csv': 10, 'ends.csv': 8, 'cold.csv': 26, 'cold_ratios.csv': 12, 'cost.csv': 2, 'verdicts.csv': 13} to csv

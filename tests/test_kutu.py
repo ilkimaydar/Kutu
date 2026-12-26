@@ -114,6 +114,19 @@ def test_the_index_is_the_same_with_any_number_of_threads():
     assert said[0].count("\n") == 6 and len(set(said)) == 1
 
 
+def test_a_fraction_among_whole_numbers_costs_reads():
+    """days are whole numbers. One fraction among them, here the mark of a missing day, and the index treats all of them as measurements: the same answers, more boxes looked at"""
+    g = np.random.default_rng(3)
+    day, x, missing = g.integers(0, 3000, 20000), g.random(20000, dtype=np.float32), g.random(20000) < 0.1
+    questions = [{0: (int(d), int(d) + 30), 1: (float(a), float(a) + 0.1)} for d, a in zip(g.integers(0, 2900, 120), g.random(120))]
+    said = []
+    for mark in (-0.5, -1):
+        points = np.column_stack([np.where(missing, mark, day), x]).astype(np.float32)
+        said.append(Index(points, points, questions[:60], bits=16).search(questions[60:]))
+    assert said[0].counts.tolist() == said[1].counts.tolist() and said[0].counts.sum() > 500
+    assert said[1].undecided.sum() < 0.1 * said[0].undecided.sum()
+
+
 @pytest.mark.parametrize("bad", [{"bits": 0}, {"rule": "none of ours"}, {"names": ["x"]}])
 def test_wrong_settings_are_refused(bad):
     low = np.zeros((3, 2), np.float32)

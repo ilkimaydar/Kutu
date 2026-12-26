@@ -1,0 +1,229 @@
+##### cell 1
+{
+ "job": "BOX-M3_cold_disk",
+ "archive_sha256": "36c11fe4a3b66d7be4b46fc60e5024ba5dc4707c4fc1c4006858a4226a2ae455",
+ "started_utc": "2026-12-26T04:59:34Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[    0.0] CPU(s):                                  8
+[    0.0] Model name:                              AMD EPYC 7B12
+[    0.0] L2 cache:                                2 MiB (4 instances)
+[    0.0] L3 cache:                                16 MiB (1 instance)
+[    0.0] Mem:              50           1          47           0           2          49
+[    0.0] overlay         226G   89M  226G   1% /
+[    0.1] g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+[    0.1]  04:59:34 up 7 min,  0 user,  load average: 0.33, 0.27, 0.17
+[    0.1] 2281654aaa20d2a33241158f081c03f1ca961164ad48e305e2c5d73b44c5cb74  boxbits.hpp
+[    0.1] bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696  bbcli_r2.cpp
+[    0.1] 1115312abd4db515115e2e7f6af60c9f08c767993daae391aac9a6cfa912bf25  bbcli_s2.cpp
+[    0.1] 0e1559863a7ebf71044962ad587268b31d6f02e94a846d1d5ee0033c64f5cf58  bbtest.cpp
+[    0.1] fe04adb39b422697e99c678b090457fabf08d8196b61a6ed9a1853077a79a4b1  box_probe.py
+[    0.1] 2931bc972b63626ca5d89a66e02ef5979743d29df381518b4b430aa97a046612  engine_files.py
+[    0.1] 9afb70ed627d98afb01438fa80af9a58816c5026e4314b56afd4c616f024eb63  loaders.py
+[    0.1] 6c00c52724fc232e7ad43478a4b3460b804fc9cafc1b682b0b4dd7cf9313f37c  marks.py
+[    0.1] b1b29e3c9bec43c64a4fa742ac44bc946c4deac2380efc16451be91101307c75  prep100.py
+[    0.1] cff068a5f078830952d20ccc3348a61c36d22eee73d84d989bda648be442821a  run_r2.py
+[    0.1] e38c8747d19279f1c1d07a25804432d5be3f2ff59b9349f0ceca54bb88e5ad55  run_s2.py
+[    0.1] 01453e0de99a91acd1b7e1627ae3b751a658e3a4bab6c12c6a0e062ecccc9743  PLAN_M.md
+[    0.1] f4c97ad927c6afe1e12bc4ea0750b76334d38a973664f4d42c28a6142c551b5c  goM3.sh
+[    0.1] 32e84cea216cdff936479aba643ac4871c702bb45cc301d33cd8a1f6329a5346  cold_requests.json
+[    0.1] 3a1d284f3bb257680646165a7a761bed90c45b3f06908c3926252f6d75f21a2a  gbif_queries.json.gz
+[    0.1] == prep 04:59:34Z
+[  103.9] [     2 s] 138 files, 3.66 GB; the first 27 are those of gbif8
+[  103.9] [    18 s] downloaded
+[  103.9] [    68 s] read 53657530 records
+[  103.9] [    73 s] taxon tree: 144660 names in the 10187267 records of gbif8, 404006 in all files
+[  103.9] [    76 s] boxes 50000000
+[  103.9] [    76 s] 4212 requests, 3445 ask for one taxon, 311 for a span of taxa
+[  103.9] [    94 s] scaled
+[  103.9] [   100 s] written
+[  103.9] [   103 s] gbif50 done: 50000000 boxes, sha256 ea16561043c31c40c8784ade32ca8f47ee70097c57af4b0bd452594dbda84224
+[  103.9] checks 2101956  failures 0  open boxes 2599432  decided without exact values 1649366
+[  103.9] indexes with sorted blocks: 31
+[  103.9] certificate: open sides 3175731, lower bound 981270 over all codes, in all runs
+[  103.9] RESULT: PASS
+[  103.9] == marks 05:01:18Z
+[  103.9] CHECK records of the first cold run: PASS
+[  124.8] CHECK marks: data/gbif50 n 50000000 | a gap before {'lon': -198.0, 'lat': -99.0, 'date': -45472.6484375, 'month': 0.0, 'elevation': -1201.5, 'depth': -437.3970031738281, 'uncertainty': -715035.0625, 'taxon': -20193.900390625} | now {'lon': -180.00001525878906, 'lat': -90.00000762939453, 'date': -37621.0, 'month': 0.0, 'elevation': -430.0000305175781, 'depth': -0.14000001549720764, 'uncertainty': 0.10999999195337296, 'taxon': 5.0} | sha256 3eab522d75a756622538c774b1a5eb79b1e8512716af6e5699319a6aed92e8ee 
+[  125.2] == cold gbif50, R2x 05:01:39Z, free disk 223G
+[  125.9] [   127 s] gbif50: 50000000 boxes, budget 53 bits = half of 105.95; 300 queries; sample of 1000000 boxes
+[  127.3] [   128 s]     packed leaves: order R, groups of 64 boxes, 3625 pages, 118.8 bits per box, 160.545 leaf pages per logged query
+[  128.6] [   129 s]     packed leaves: order R, groups of 275 boxes, 3622 pages, 118.7 bits per box, 160.178 leaf pages per logged query
+[  129.7] [   130 s]     packed leaves: order B, groups of 64 boxes, 3342 pages, 109.5 bits per box, 63.536 leaf pages per logged query
+[  131.0] [   132 s]     packed leaves: order B, groups of 299 boxes, 3347 pages, 109.7 bits per box, 66.384 leaf pages per logged query
+[  131.0] [   132 s] gbif50_s  R:packed:64                    bits 109.51 bytes 13.923 disk 13.689 order 0.44 code 4.712  wrong 0
+[  131.9] [   133 s]     price at 53 bits in the Hilbert order: 3.969e-06
+[  141.3] [   142 s]     tuned P3.96906e-06auto53: rule 0 sm 0.02 eps 0.2 prior 0.005, held-out pages 8.777 (start 9.377), 31 choices tried
+[  142.8] [   144 s] gbif50_s  P:auto:53:b                    bits 52.83 bytes 7.391 disk 12.136 open 9.573 rows 3.143 near 0.91 cols 3.197 near 1.523 pages 4.54 order 0.35 code 9.262 cols; pages per logged query: rows 2.781, columns 1.214 wrong 0
+[  153.7] [   154 s]     tuned Hauto64: rule 0 sm 0.02 eps 0.2 prior 0.05, held-out pages 12.598 (start 12.246), 32 choices tried
+[  154.9] [   156 s] gbif50_s  H:auto:53:b                    bits 52.85 bytes 7.393 disk 12.861 open 40.157 rows 12.013 near 1.56 cols 9.62 near 2.367 pages 19.94 order 0.38 code 11.033 cols; pages per logged query: rows 11.296, columns 5.669 wrong 0
+[  156.5] [   157 s] gbif50_s  B:eqv:53:b                     bits 53.02 bytes 7.426 disk 13.693 open 4829.2 rows 95.833 near 3.627 cols 82.867 near 12.547 pages 209.29 order 0.35 code 0.032 cols; pages per logged query: rows 42.105, columns 31.424 wrong 0
+[  156.9] [   158 s] gbif50_s  B:rot2:53:b                    bits 52.33 bytes 7.326 disk 13.693 open 481.47 rows 41.13 near 2.703 cols 26.41 near 5.367 pages 68.613 order 0.35 code 0.263 cols; pages per logged query: rows 16.731, columns 9.387 wrong 0
+[  162.6] [   163 s]     tuned Bcol264: rule 0 sm 0.02 eps 0.2 prior 0.0001, held-out pages 21.036 (start 21.036), 24 choices tried
+[  162.9] [   164 s] gbif50_s  B:col2:53:b                    bits 52.33 bytes 7.326 disk 13.693 open 481.47 rows 41.13 near 2.703 cols 26.41 near 5.367 pages 68.613 order 0.35 code 5.885 cols; pages per logged query: rows 16.731, columns 9.387 wrong 0
+[  164.5] [   165 s] gbif50_s  H:eqv:53:b                     bits 52.79 bytes 7.397 disk 12.497 open 15735 rows 408.86 near 8.843 cols 143.48 near 11.003 pages 1023.2 order 0.38 code 0.028 cols; pages per logged query: rows 473.472, columns 146.958 wrong 0
+[  164.9] [   166 s] gbif50_s  H:rot2:53:b                    bits 52.77 bytes 7.381 disk 12.497 open 182.19 rows 45.09 near 7.257 cols 26.813 near 4.687 pages 70.333 order 0.38 code 0.26 cols; pages per logged query: rows 62.711, columns 34.100 wrong 0
+[  169.2] [   170 s]     tuned Hcol264: rule 1 sm 0.02 eps 0.2 prior 0.001, held-out pages 12.984 (start 35.372), 24 choices tried
+[  169.5] [   170 s] gbif50_s  H:col2:53:b                    bits 52.92 bytes 7.4 disk 12.497 open 70.533 rows 17.43 near 3.37 cols 13.39 near 3.427 pages 27.033 order 0.38 code 4.425 cols; pages per logged query: rows 21.381, columns 13.649 wrong 0
+[  171.1] [   172 s] gbif50_s  R:eqv:53:b                     bits 53.01 bytes 7.425 disk 14.848 open 9062.8 rows 233.38 near 3.287 cols 212.76 near 11.977 pages 578.33 order 0.28 code 0.028 cols; pages per logged query: rows 73.943, columns 69.666 wrong 0
+[  171.6] [   172 s] gbif50_s  R:rot2:53:b                    bits 52.95 bytes 7.404 disk 14.848 open 276.2 rows 62.137 near 3.217 cols 34.05 near 5.447 pages 110.75 order 0.28 code 0.297 cols; pages per logged query: rows 22.002, columns 11.612 wrong 0
+[  177.1] [   178 s]     tuned Rcol264: rule 0 sm 0.02 eps 0.2 prior 0.0001, held-out pages 33.119 (start 33.178), 24 choices tried
+[  177.4] [   178 s] gbif50_s  R:col2:53:b                    bits 52.91 bytes 7.399 disk 14.848 open 276.24 rows 62.167 near 3.217 cols 34.077 near 5.45 pages 110.79 order 0.28 code 5.71 cols; pages per logged query: rows 22.014, columns 11.624 wrong 0
+[  177.5] [   178 s] chosen: {"ours": "P:auto:53:c", "curve": "H:auto:53:c", "other": ["B:col2:53:p"], "equal": "B:eqv:53:p", "none": ["R:packed:64:7.156"]} packed tree: ['64', '1'] 64
+[  203.1] [   204 s]     price at 53 bits in the Hilbert order: 5.447e-08
+[  230.8] [   232 s]     tuned P5.44667e-08auto53: rule 0 sm 0.005 eps 1 prior 0.005, held-out pages 2.340 (start 2.469), 43 choices tried
+[  242.8] [   244 s]     prepared P:auto:53:c, 7.36 bytes per box in memory, 12.83 on disk
+[  251.4] [   252 s]     tuned Hauto64: rule 0 sm 0.002 eps 1 prior 0.1, held-out pages 4.444 (start 4.437), 35 choices tried
+[  263.8] [   265 s]     prepared H:auto:53:c, 7.38 bytes per box in memory, 13.82 on disk
+[  297.6] [   298 s]     tuned Bcol264: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 10.737 (start 11.228), 24 choices tried
+[  327.3] [   328 s]     prepared B:col2:53:p, 7.15 bytes per box in memory, 10.57 on disk
+[  331.7] [   332 s]     prepared B:eqv:53:p, 7.14 bytes per box in memory, 10.57 on disk
+[  386.2] [   387 s]     packed leaves: order B, groups of 64 boxes, 129058 pages, 84.6 bits per box, 0.000 leaf pages per logged query
+[  391.1] [   392 s]     cache filled up with 0 pages of 87353 places
+[  391.1] [   392 s]     prepared R:packed:64:7.156, 7.33 bytes per box in memory, 10.57 on disk
+[  618.8] [   620 s]     filler 78.5 GB in 228 s
+[  645.9] [   647 s] {'control_us_before_filler': 18.8, 'control_us_after_filler': 716.7, 'filler_gb': 78.5, 'o_direct': 1}
+[  645.9] [   647 s] {'control_us_end': 823.9, 'queries_done': 300, 'queries_wanted': 300}
+[  645.9] [   647 s] gbif50    P:auto:53:c                    bytes 7.363 disk 12.827 open 10.903 reads 2.02 dpages 3.25 us 17686 med 21657 p95 31830  wrong 0
+[  645.9] [   647 s] gbif50    H:auto:53:c                    bytes 7.381 disk 13.817 open 24.423 reads 3.927 dpages 6.96 us 7650.1 med 4192.2 p95 24058  wrong 0
+[  645.9] [   647 s] gbif50    B:col2:53:p                    bytes 7.154 disk 10.572 open 1047.1 reads 32.58 dpages 217.46 us 22378 med 49 p95 1.5411e+05  wrong 0
+[  645.9] [   647 s] gbif50    B:eqv:53:p                     bytes 7.143 disk 10.572 open 26617 reads 45.243 dpages 974.81 us 25322 med 1018.3 p95 1.4425e+05  wrong 0
+[  645.9] [   647 s] gbif50    R:packed:64:7.156              bytes 7.334 disk 10.572 reads 22.983 dpages 167.82 us 11044 med 531.7 p95 60268  wrong 0
+[  646.1] [   647 s]      H:auto:53:c                              ms     7.650 median     4.190 requests      3.93 pages        7.0 built in 21.0 s
+[  646.1] [   647 s]      R:packed:64:7.156                        ms    11.044 median     0.527 requests     22.98 pages     1386.6 built in 59.4 s
+[  646.1] [   647 s]      P:auto:53:c                              ms    17.686 median    21.560 requests      2.02 pages        3.2 built in 65.3 s
+[  646.1] [   647 s]      B:col2:53:p                              ms    22.378 median     0.049 requests     32.58 pages      217.5 built in 63.5 s
+[  646.1] [   647 s]      B:eqv:53:p                               ms    25.322 median     1.005 requests     45.24 pages      974.8 built in 4.5 s
+[  650.9] [   652 s] 16 queries counted again in the boxes themselves: 0 differ
+[  650.9] [   652 s] done gbif50
+[  651.0] == cold gbif50, S2 05:10:25Z, free disk 222G
+[  651.8] [   653 s] gbif50: 50000000 boxes, budget 53 bits = half of 105.95; 300 queries; sample of 1000000 boxes
+[  653.3] [   654 s]     packed leaves: order R, groups of 64 boxes, 3625 pages, 118.8 bits per box, 160.545 leaf pages per logged query
+[  654.3] [   655 s]     packed leaves: order R, groups of 275 boxes, 3622 pages, 118.7 bits per box, 160.178 leaf pages per logged query
+[  655.4] [   656 s]     packed leaves: order B, groups of 64 boxes, 3342 pages, 109.5 bits per box, 63.536 leaf pages per logged query
+[  656.5] [   657 s]     packed leaves: order B, groups of 299 boxes, 3347 pages, 109.7 bits per box, 66.384 leaf pages per logged query
+[  656.5] [   657 s] gbif50_s  R:packed:64                    bits 109.51 bytes 13.923 disk 13.689 order 0.4 code 4.254  wrong 0
+[  657.1] [   658 s]     price at 53 bits in the Hilbert order: 3.969e-06
+[  665.5] [   666 s]     tuned P3.96906e-06auto53: rule 0 sm 0.02 eps 0.2 prior 0.005, held-out pages 8.777 (start 9.377), 31 choices tried
+[  666.7] [   667 s] gbif50_s  P:auto:53:b                    bits 52.83 bytes 7.391 disk 12.136 open 9.573 rows 3.143 near 0.91 cols 3.197 near 1.523 pages 4.54 order 0.27 code 8.254 cols; pages per logged query: rows 2.781, columns 1.214 wrong 0
+[  668.2] [   669 s] gbif50_s  B:eqv:53:b                     bits 53.02 bytes 7.426 disk 13.693 open 4829.2 rows 95.833 near 3.627 cols 82.867 near 12.547 pages 209.29 order 0.34 code 0.029 cols; pages per logged query: rows 42.105, columns 31.424 wrong 0
+[  668.6] [   669 s] gbif50_s  B:rot2:53:b                    bits 52.33 bytes 7.326 disk 13.693 open 481.47 rows 41.13 near 2.703 cols 26.41 near 5.367 pages 68.613 order 0.34 code 0.302 cols; pages per logged query: rows 16.731, columns 9.387 wrong 0
+[  672.7] [   673 s]     tuned Bcol264: rule 0 sm 0.02 eps 0.2 prior 0.0001, held-out pages 21.036 (start 21.036), 24 choices tried
+[  673.0] [   674 s] gbif50_s  B:col2:53:b                    bits 52.33 bytes 7.326 disk 13.693 open 481.47 rows 41.13 near 2.703 cols 26.41 near 5.367 pages 68.613 order 0.34 code 4.239 cols; pages per logged query: rows 16.731, columns 9.387 wrong 0
+[  674.7] [   675 s] gbif50_s  H:eqv:53:b                     bits 52.79 bytes 7.397 disk 12.497 open 15735 rows 408.86 near 8.843 cols 143.48 near 11.003 pages 1023.2 order 0.29 code 0.027 cols; pages per logged query: rows 473.472, columns 146.958 wrong 0
+[  675.2] [   676 s] gbif50_s  H:rot2:53:b                    bits 52.77 bytes 7.381 disk 12.497 open 182.19 rows 45.09 near 7.257 cols 26.813 near 4.687 pages 70.333 order 0.29 code 0.325 cols; pages per logged query: rows 62.711, columns 34.100 wrong 0
+[  679.4] [   680 s]     tuned Hcol264: rule 1 sm 0.02 eps 0.2 prior 0.001, held-out pages 12.984 (start 35.372), 24 choices tried
+[  679.6] [   680 s] gbif50_s  H:col2:53:b                    bits 52.92 bytes 7.4 disk 12.497 open 70.533 rows 17.43 near 3.37 cols 13.39 near 3.427 pages 27.033 order 0.29 code 4.255 cols; pages per logged query: rows 21.381, columns 13.649 wrong 0
+[  681.1] [   682 s] gbif50_s  R:eqv:53:b                     bits 53.01 bytes 7.425 disk 14.848 open 9062.8 rows 233.38 near 3.287 cols 212.76 near 11.977 pages 578.33 order 0.25 code 0.028 cols; pages per logged query: rows 73.943, columns 69.666 wrong 0
+[  681.5] [   682 s] gbif50_s  R:rot2:53:b                    bits 52.95 bytes 7.404 disk 14.848 open 276.2 rows 62.137 near 3.217 cols 34.05 near 5.447 pages 110.75 order 0.25 code 0.22 cols; pages per logged query: rows 22.002, columns 11.612 wrong 0
+[  685.6] [   686 s]     tuned Rcol264: rule 0 sm 0.02 eps 0.2 prior 0.0001, held-out pages 33.119 (start 33.178), 24 choices tried
+[  686.3] [   687 s] gbif50_s  R:col2:53:b                    bits 52.91 bytes 7.399 disk 14.848 open 276.24 rows 62.167 near 3.217 cols 34.077 near 5.45 pages 110.79 order 0.25 code 4.569 cols; pages per logged query: rows 22.014, columns 11.624 wrong 0
+[  686.9] [   688 s]     zone 7.39 bytes per box: cols:32:R: directory 4.36, disk 23.0 bytes per box, held-out pages 145.560, test pages 327.807 requests 139.303 with gaps 12.577
+[  687.1] [   688 s]     zone 7.39 bytes per box: cols:64:R: directory 2.30, disk 23.0 bytes per box, held-out pages 132.307, test pages 305.653 requests 136.443 with gaps 12.987
+[  687.3] [   688 s]     zone 7.39 bytes per box: cols:128:R: directory 1.27, disk 23.0 bytes per box, held-out pages 120.065, test pages 294.487 requests 129.147 with gaps 12.887
+[  687.4] [   688 s]     zone 7.39 bytes per box: cols:256:R: directory 0.75, disk 23.0 bytes per box, held-out pages 114.362, test pages 287.040 requests 114.667 with gaps 13.043
+[  687.6] [   688 s]     zone 7.39 bytes per box: cols:512:R: directory 0.49, disk 23.0 bytes per box, held-out pages 113.604, test pages 281.467 requests 98.210 with gaps 12.850
+[  687.8] [   689 s]     zone 7.39 bytes per box: cols:32:B: directory 4.36, disk 20.4 bytes per box, held-out pages 33.733, test pages 73.060 requests 48.943 with gaps 13.333
+[  687.9] [   689 s]     zone 7.39 bytes per box: cols:64:B: directory 2.30, disk 20.4 bytes per box, held-out pages 23.193, test pages 42.437 requests 28.873 with gaps 10.887
+[  687.9] [   689 s]     zone 7.39 bytes per box: cols:128:B: directory 1.27, disk 20.4 bytes per box, held-out pages 21.233, test pages 35.017 requests 23.440 with gaps 9.700
+[  688.0] [   689 s]     zone 7.39 bytes per box: cols:256:B: directory 0.75, disk 20.4 bytes per box, held-out pages 20.772, test pages 33.223 requests 21.203 with gaps 9.213
+[  688.0] [   689 s]     zone 7.39 bytes per box: cols:512:B: directory 0.49, disk 20.4 bytes per box, held-out pages 20.628, test pages 33.097 requests 19.447 with gaps 8.727
+[  688.4] [   689 s]     zone 7.39 bytes per box: cols:32:H: directory 4.36, disk 18.9 bytes per box, held-out pages 27.396, test pages 54.520 requests 28.573 with gaps 9.770
+[  688.6] [   689 s]     zone 7.39 bytes per box: cols:64:H: directory 2.30, disk 18.9 bytes per box, held-out pages 14.785, test pages 34.267 requests 19.970 with gaps 7.213
+[  688.8] [   690 s]     zone 7.39 bytes per box: cols:128:H: directory 1.27, disk 18.9 bytes per box, held-out pages 10.998, test pages 29.603 requests 17.717 with gaps 6.527
+[  688.9] [   690 s]     zone 7.39 bytes per box: cols:256:H: directory 0.75, disk 18.9 bytes per box, held-out pages 10.293, test pages 27.313 requests 16.003 with gaps 6.230
+[  689.1] [   690 s]     zone 7.39 bytes per box: cols:512:H: directory 0.49, disk 18.9 bytes per box, held-out pages 10.329, test pages 27.297 requests 15.367 with gaps 6.083
+[  690.0] [   691 s]     zone 7.39 bytes per box: cols:32:Q1: directory 4.57, disk 20.3 bytes per box, held-out pages 18.046, test pages 66.673 requests 37.377 with gaps 11.387
+[  690.1] [   691 s]     zone 7.39 bytes per box: cols:64:Q1: directory 2.45, disk 20.3 bytes per box, held-out pages 13.353, test pages 38.527 requests 22.163 with gaps 8.150
+[  690.1] [   691 s]     zone 7.39 bytes per box: cols:128:Q1: directory 1.39, disk 20.3 bytes per box, held-out pages 11.684, test pages 33.977 requests 19.163 with gaps 7.430
+[  690.1] [   691 s]     zone 7.39 bytes per box: cols:256:Q1: directory 0.86, disk 20.3 bytes per box, held-out pages 10.851, test pages 32.110 requests 17.633 with gaps 7.217
+[  690.2] [   691 s]     zone 7.39 bytes per box: cols:512:Q1: directory 0.60, disk 20.3 bytes per box, held-out pages 10.568, test pages 31.737 requests 16.950 with gaps 7.000
+[  691.0] [   692 s]     zone 7.39 bytes per box: cols:32:Q4: directory 4.51, disk 20.8 bytes per box, held-out pages 23.562, test pages 80.037 requests 39.857 with gaps 11.693
+[  691.0] [   692 s]     zone 7.39 bytes per box: cols:64:Q4: directory 2.39, disk 20.8 bytes per box, held-out pages 16.949, test pages 47.510 requests 24.483 with gaps 8.960
+[  691.1] [   692 s]     zone 7.39 bytes per box: cols:128:Q4: directory 1.32, disk 20.8 bytes per box, held-out pages 15.130, test pages 40.167 requests 20.340 with gaps 7.960
+[  691.1] [   692 s]     zone 7.39 bytes per box: cols:256:Q4: directory 0.79, disk 20.8 bytes per box, held-out pages 14.267, test pages 37.493 requests 17.530 with gaps 7.393
+[  691.2] [   692 s]     zone 7.39 bytes per box: cols:512:Q4: directory 0.53, disk 20.8 bytes per box, held-out pages 14.157, test pages 36.333 requests 16.093 with gaps 6.893
+[  691.2] [   692 s] gbif50_s  Z:zone:7.391:cols              bits 59.12 bytes 7.391 disk 18.936 rows 27.313 near 6.23 pages 27.313 order 0.76 code 4.803 cols:256:H wrong 0
+[  691.2] [   692 s] chosen: {"ours": "P:auto:53:c", "other": ["B:col2:53:p", "B:rot2:53:p"], "equal": "B:eqv:53:p", "none": ["R:packed:64:7.156", "Z:zone:7.391:cols:256:H"]} packed tree: ['64', '1'] 64
+[  709.6] [   710 s]     price at 53 bits in the Hilbert order: 5.447e-08
+[  738.4] [   739 s]     tuned P5.44667e-08auto53: rule 0 sm 0.005 eps 1 prior 0.005, held-out pages 2.340 (start 2.469), 43 choices tried
+[  750.5] [   751 s]     prepared P:auto:53:c, 7.36 bytes per box in memory, 12.83 on disk
+[  785.2] [   786 s]     tuned Bcol264: rule 0 sm 0.02 eps 0.2 prior 0.1, held-out pages 10.737 (start 11.228), 24 choices tried
+[  815.1] [   816 s]     prepared B:col2:53:p, 7.15 bytes per box in memory, 10.57 on disk
+[  821.8] [   823 s]     prepared B:rot2:53:p, 7.17 bytes per box in memory, 10.57 on disk
+[  825.9] [   827 s]     prepared B:eqv:53:p, 7.14 bytes per box in memory, 10.57 on disk
+[  876.1] [   877 s]     packed leaves: order B, groups of 64 boxes, 129058 pages, 84.6 bits per box, 0.000 leaf pages per logged query
+[  881.1] [   882 s]     prepared R:packed:64:7.156, 7.33 bytes per box in memory, 10.57 on disk
+[  902.7] [   903 s]     prepared Z:zone:7.391:cols:256:H, 7.39 bytes per box in memory, 13.82 on disk
+[ 1068.2] [  1069 s]     filler 78.5 GB in 165 s
+[ 1129.6] [  1130 s] {'control_us_before_filler': 17.5, 'control_us_after_filler': 754.1, 'filler_gb': 78.5, 'o_direct': 1}
+[ 1129.6] [  1130 s] {'control_us_end': 647.1, 'queries_done': 300, 'queries_wanted': 300}
+[ 1129.6] [  1130 s] gbif50    P:auto:53:c                    bytes 7.363 disk 12.827 open 10.903 reads 2.02 dpages 3.25 us 18194 med 21840 p95 35275  wrong 0
+[ 1129.6] [  1130 s] gbif50    B:col2:53:p                    bytes 7.154 disk 10.572 open 1047.1 reads 32.58 dpages 217.46 us 29406 med 48.9 p95 1.8852e+05  wrong 0
+[ 1129.6] [  1130 s] gbif50    B:rot2:53:p                    bytes 7.165 disk 10.572 open 834.48 reads 29.237 dpages 171.14 us 26346 med 42.2 p95 1.618e+05  wrong 0
+[ 1129.6] [  1130 s] gbif50    B:eqv:53:p                     bytes 7.143 disk 10.572 open 26617 reads 45.243 dpages 974.81 us 28858 med 950.7 p95 1.7248e+05  wrong 0
+[ 1129.6] [  1130 s] gbif50    R:packed:64:7.156              bytes 7.334 disk 10.572 reads 22.983 dpages 167.82 us 13101 med 531 p95 67321  wrong 0
+[ 1129.6] [  1130 s] gbif50    Z:zone:7.391:cols:256:H        bytes 7.391 disk 13.817 open 1.7943e+06 reads 29.26 dpages 147.71 us 26870 med 11732 p95 1.0302e+05  wrong 0
+[ 1129.8] [  1131 s]      R:packed:64:7.156                        ms    13.101 median     0.530 requests     22.98 pages     1386.6 built in 55.2 s
+[ 1129.8] [  1131 s]      P:auto:53:c                              ms    18.194 median    21.813 requests      2.02 pages        3.2 built in 59.3 s
+[ 1129.8] [  1131 s]      B:rot2:53:p                              ms    26.346 median     0.042 requests     29.24 pages      171.1 built in 6.7 s
+[ 1129.8] [  1131 s]      Z:zone:7.391:cols:256:H                  ms    26.870 median    11.730 requests     29.26 pages     2256.2 built in 21.6 s
+[ 1129.8] [  1131 s]      B:eqv:53:p                               ms    28.858 median     0.940 requests     45.24 pages      974.8 built in 4.1 s
+[ 1129.8] [  1131 s]      B:col2:53:p                              ms    29.406 median     0.049 requests     32.58 pages      217.5 built in 64.6 s
+[ 1134.2] [  1135 s] 16 queries counted again in the boxes themselves: 0 differ
+[ 1134.2] [  1135 s] done gbif50
+[ 1134.3] -rw-r--r-- 1 root root  209 Dec 26 05:18 out/compile.log
+[ 1134.3] 
+[ 1134.3] disk:
+[ 1134.3] total 8
+[ 1134.3] drwxr-xr-x 2 root root 4096 Dec 26 05:14 .
+[ 1134.3] drwxr-xr-x 8 root root 4096 Dec 26 05:10 ..
+[ 1134.3] 
+[ 1134.3] out/R2x:
+[ 1134.3] total 12
+[ 1134.3] drwxr-xr-x 3 root root 4096 Dec 26 05:01 .
+[ 1134.3] drwxr-xr-x 4 root root 4096 Dec 26 05:18 ..
+[ 1134.3] drwxr-xr-x 2 root root 4096 Dec 26 05:02 gbif50
+[ 1134.3] 
+[ 1134.3] out/S2:
+[ 1134.3] total 12
+[ 1134.3] drwxr-xr-x 3 root root 4096 Dec 26 05:10 .
+[ 1134.3] drwxr-xr-x 4 root root 4096 Dec 26 05:18 ..
+[ 1134.3] drwxr-xr-x 2 root root 4096 Dec 26 05:11 gbif50
+[ 1134.3] end 05:18:29Z
+return code 0 seconds 1134.3
+
+##### cell 3
+24588 bytes de5aa69d6ee999e41805f91432c6083be4fae82e0db770dde130b01365b8e0a6
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[32784 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"BOX-M3_cold_disk","archive_sha256":"36c11fe4a3b66d7be4b46fc60e5024ba5dc4707c4fc1c4006858a4226a2ae455","started_utc":"2026-12-26T04:59:34Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":1134.3,"out_sha256":"de5aa69d6ee999e41805f91432c6083be4fae82e0db770dde130b01365b8e0a6","out_bytes":24588,"files":[["out/compile.log",209],["out/S2/gbif50/per_query.npz",17050],["out/S2/gbif50/result.json",9703],["out/R2x/gbif50/per_query.npz",13940],["out/R2x/gbif50/result.json",9372]]}
+===RESULT_JSON_END===

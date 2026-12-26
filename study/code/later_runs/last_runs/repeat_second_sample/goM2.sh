@@ -1,0 +1,11 @@
+#!/bin/bash
+# goM2.sh "STEPS" STOP_MINUTES : PLAN_M.md, second sample of GBIF requests and the year earlier. Compile both programs and test, records of the paper and both samples of requests, control with the old marks, new marks, then the steps of runs3.py.
+# The clock starts here; nothing new begins after STOP_MINUTES. Every finished step is kept (state/); started again on the same machine, the script goes on where it stopped. On a fresh machine: name the missing steps only (rivals:X and whole:X need ours:X before them).
+export JOB_T0=$(date +%s) PYTHONDONTWRITEBYTECODE=1; PLAN=${1:-ours:gbifA,rules:gbifA,rivals:gbifA,alone:gbifA,older:gbifA,ours:gbifB,rules:gbifB,rivals:gbifB,whole:gbifA}; STOP=${2:-200}; T=$(nproc); lscpu | grep -E "Model name|^CPU\(s\)|L2|L3"; free -g | sed -n 2p; df -h . | tail -1; g++ --version | head -1; sha256sum *.hpp *.cpp r/*.hpp r/*.cpp r/kit/* *.py *.md *.sh *.json *.gz *.xz
+F="${OPT:--O3} -march=native -std=c++17 -fopenmp -pthread -Wno-misleading-indentation"; mkdir -p out state; date -u +"start %H:%M:%SZ"
+[ -f state/compiled ] || ( cd r; for f in registry trees zonemap scan grid2l hint; do g++ $F -DNO_BOOST -c -o kit_$f.o kit/$f.cpp & done; g++ $F -DWITH_KIT -c -o bbcli.o bbcli.cpp & cd ..; g++ $F -o bbtest bbtest.cpp & g++ $F -o bbcli bbcli.cpp & wait; g++ $F -o bbcli_r r/bbcli.o r/kit_*.o && ./bbtest ${ROUNDS:-6} && [ -x bbcli ] && touch state/compiled ) > compile.log 2>&1 & C=$!
+if [ ! -f state/marks ]; then [ -d data ] && mv data data_unfinished_$JOB_T0; mkdir -p data; echo "== prep gbif $(date -u +%H:%M:%SZ)"; ${PREP:-python3 prep.py} gbif data || { echo "PART FAILED: prep"; exit 1; }; fi
+wait $C; tail -5 compile.log; [ -f state/compiled ] || { cat compile.log; echo "compile or test failed"; exit 1; }
+run() { BOX_STATE=state/S3m.pkl python3 runs3.py data out "$1" --threads $T --stop $STOP; }
+if [ ! -f state/marks ]; then echo "== control and marks $(date -u +%H:%M:%SZ)"; run control:gbif8; python3 marks.py data/gbif8 e35adf196c430f3cb4e0b7193e48d16c8857c8f13643e2e93afee7f5dc3e4af1 data/gbifA data/gbifB || { echo "PART FAILED: marks"; exit 1; }; touch state/marks; fi
+echo "== count $(date -u +%H:%M:%SZ)"; run "control:gbif8,$PLAN"; RC=$?; cp compile.log out/; ls -la out; date -u +"end %H:%M:%SZ"; exit $RC

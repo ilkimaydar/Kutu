@@ -1,0 +1,11 @@
+set,share,bar,pages,status
+Ship tracks,1/4,"ours, usual log",0.059722222222222225,final
+Ship tracks,1/4,"ours, other log",38.01875,final
+Ship tracks,1/4,"ours on a Hilbert curve, other log",14.486805555555556,final
+Ship tracks,1/4,"equal bits, usual log",15.320833333333333,final
+Ship tracks,1/4,equal bits on a Hilbert curve,83.85277777777777,final
+Ship tracks,1/2,"ours, usual log",0.03611111111111111,final
+Ship tracks,1/2,"ours, other log",2.2041666666666666,final
+Ship tracks,1/2,"ours on a Hilbert curve, other log",1.257638888888889,final
+Ship tracks,1/2,"equal bits, usual log",9.223611111111111,final
+Ship tracks,1/2,equal bits on a Hilbert curve,21.82638888888889,final

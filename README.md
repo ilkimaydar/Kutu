@@ -16,7 +16,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 
 <p align="center"><img src="results_kutu/figures/case.png" width="560" alt="Nine sides of one block of 512 species records. For each side: where the limits of past queries fell, how many there were, how much they weigh, and the bits that the side gets if all sides share equally and if the bits follow the queries. Both spend 57 bits per box; 79 boxes have to be read from the disk with equal bits, 26 with bits by cuts."></p>
 
-One block of 512 species records. Both ways spend 57 bits per box. With equal bits the query has to read 79 boxes from the disk, with bits where past queries cut 26.
+One block of 512 species records. Both ways spend 57 bits per box. With equal bits the query has to read 79 boxes from the disk, with bits where past queries cut 26. (The drawing comes from a run in which a missing value was marked by a fraction, see [Missing values](#missing-values).)
 
 1. **Bits go where queries cut** (`Index`). For every block of 512 boxes the index counts how often the ends of logged queries fall into the range of a side, and weighs each end by the share of the boxes that pass the other limits of its query. A side gets one more bit each time this count doubles. Sides that nobody limits get none.
 2. **One price for everything.** The same threshold, expected reads saved per bit, decides the order of a block and which boxes share it.
@@ -96,14 +96,49 @@ packed R-tree               5.14 pages per query, 4.63 bytes per box
 query-driven blocks         9.78 pages per query, 4.51 bytes per box
 ```
 
+### Missing values
+
+A missing value needs a mark, a number below the smallest value of its dimension. **If the values are whole numbers, such as days or identifiers, take a whole number as the mark, never a fraction:**
+
+```python
+import numpy as np
+from kutu import Index
+
+g = np.random.default_rng(3)
+day = g.integers(0, 3_000, 50_000).astype("float32")
+x = g.random(50_000, dtype="float32")
+missing = g.random(50_000) < 0.1
+ask = [{"day": (int(d), int(d) + 30), "x": (a, a + 0.1)}
+       for d, a in zip(g.integers(0, 2_900, 200), g.random(200))]
+for mark in (-0.5, -1):
+    points = np.column_stack([np.where(missing, mark, day), x]).astype("float32")
+    index = Index(points, points, ask[:100], bits=16, names=["day", "x"])
+    a = index.search(ask[100:])
+    print(f"mark {mark}: {a.counts.mean():.0f} answers per query, "
+          f"{a.undecided.mean():.1f} looked at, {a.pages.mean():.1f} pages read")
+```
+
+prints
+
+```text
+mark -0.5: 45 answers per query, 2.7 looked at, 1.4 pages read
+mark -1: 45 answers per query, 0.0 looked at, 0.0 pages read
+```
+
+One fraction is enough, and the index treats all days as measurements. A record whose day equals the end of a query then stays undecided. Our own first runs on species records had this fault: our index read 1.8 times as many pages with a quarter of the packed size as memory, and 6.6 times as many with half. We ran everything on these records again; the results before that are in [`study/earlier_version/fractions_as_marks`](study/earlier_version/fractions_as_marks).
+
+A query with an open lower end (`None`) also finds the marked records. Give the smallest real value instead if you do not want them.
+
 ## What we measured
 
 Pages of exact boxes (4,096 bytes each) that a query reads if it counts the boxes that meet it. Memory is given as a share of the packed size: the space of the exact boxes after packing without loss, the least that they need on the disk. Every method learns from the same past queries, and every answer is exact.
 
-| boxes | memory | one weight per dimension | zone maps | R-tree with a page cache | Kutu |
+| boxes | memory | one weight per dimension | zone maps | index without codes, with a page cache | Kutu |
 |---|---|---|---|---|---|
-| species records (GBIF), requests of real users: 10,187,267 boxes, 8 dimensions | a quarter | 468 | 762 | 183 | **171** |
-|  | half | 134 | 95.7 | 101 | **95.6** |
+| species records (GBIF), requests of real users, first sample: 10,187,267 boxes, 8 dimensions | a quarter | 444 | 690 | 163 | **94.0** |
+|  | half | 120 | 87.8 | 93.7 | **14.5** |
+| the same records, second sample: 5,387 requests drawn at random from all downloads | a quarter | 299 | 1192 | **138** | 188 |
+|  | half | 95.0 | 726 | 82.0 | **11.1** |
 | ship tracks: 7,800,669 boxes, 9 dimensions | a quarter | 10.6 | 1.98 | **1.51** | 2.90 |
 |  | half | 0.117 | 0.527 | 0.412 | **0.026** |
 | ship windows: 3,656,104 boxes, 17 dimensions | a quarter | **0.105** | 3.81 | 2.74 | 0.119 |
@@ -111,17 +146,27 @@ Pages of exact boxes (4,096 bytes each) that a query reads if it counts the boxe
 | gull tracks: 89,631 boxes, 6 dimensions | a quarter | 4.10 | 12.2 | 9.22 | **1.52** |
 |  | half | 0.411 | 6.02 | 5.11 | **0.189** |
 
-"One weight per dimension" is that older law with one weight for each dimension, the same in all blocks. Among the codes our index reads clearly fewer pages on two of the three test sets and on the gull tracks, the set on which we developed it; on the ship windows one weight per dimension is as good, with its blocks in the order of an R-tree. (The rule of that name in this package has its blocks along a curve; there it read 1.3 pages per query on the windows at a quarter of the packed size, and ours 0.12.) On the species records, with the requests of real users, the R-tree with a page cache is level with ours, and with half of the packed size the zone maps are as well. In these runs a missing day or taxon had a fraction as its mark, so that days and taxa did not count as whole numbers; with whole numbers as marks our index reads 89 pages at a quarter and 4.7 at half, the R-tree with a page cache 156 and 83 ([`study/results/whole_marks`](study/results/whole_marks)). A second sample of 5,387 requests, drawn at random from all downloads and run with the first marks, leaves us ahead of the other codes at all three sizes that we ran, but at a quarter an index without codes then reads fewer pages, 163 against 189, and with requests of a year earlier it does so at every size. More rivals, intervals and other sizes of the memory: [`results_kutu/tables/tables.md`](results_kutu/tables/tables.md).
+"One weight per dimension" is that older law with one weight for each dimension, the same in all blocks. "Index without codes" is the better one of an R-tree over packed boxes and a block index with exact bounds for small groups of boxes; both fill their memory with pages. Below, a difference is clear if the 95 percent interval of the ratio leaves out one.
+
+* **Beside other ways to share the bits,** at both sizes our index reads clearly fewer pages on two of the three test sets and on the gull tracks, the set on which we developed it. On the ship windows one weight per dimension is as good, with its blocks in the order of an R-tree. (The rule of that name in this package has its blocks along a curve; there it read 1.3 pages per query on the windows at a quarter of the packed size, and ours 0.12.)
+* **Beside an index without codes,** the memory decides. At half of the packed size ours reads clearly fewer pages on every set and with both samples of requests, on the species records 0.15 and 0.14 times as many. At a quarter the two samples of real requests disagree, and both results are clear: ours reads 0.58 times the pages with the first sample and 1.37 times with the second. On the ship tracks the index without codes is ahead at a quarter, too. With requests that are a year older it is clearly better at an eighth and a quarter, and ours at half.
+* **With three quarters of the packed size,** a request of the first sample costs 0.5 pages with ours, 3.9 with one weight per dimension and 22 with the R-tree.
+
+More rivals, intervals and other sizes of the memory: [`results_kutu/tables/tables.md`](results_kutu/tables/tables.md).
+
+## Which order of the blocks
+
+The default rule groups the boxes by price, so its blocks follow the places that the log asks for. Keep it if your users come back to these places and reads are most of the cost. On the species records it reads 0.46 and 0.39 times the pages of the same bits on blocks along a Hilbert curve (a quarter and half of the packed size), with the second sample 0.83 and 0.25 times.
+
+Take the rule `"bits by cuts, blocks along a curve"` in all other cases. On the ship tracks, where the questions go to new places, the default rule reads 1.41 times its pages at a quarter. From a cold disk the curve also answered the requests for species records clearly faster than the default rule. You can find out which one suits you: build both from the older part of your log and time the newer requests; `compare` counts their pages.
 
 ## Where it does not help
 
 * **Queries that return the boxes themselves.** Every box of the answer has to be read then, whatever the codes say, and on three of our four data sets an R-tree that caches pages read fewer pages. The index is for counts and identifiers: maps, statistics, the pruning of blocks.
-* **Users who come back to the same places.** An index without codes can keep these pages in memory. On the ship tracks, with a quarter of the packed size, it reads 1.5 pages per query and ours 2.9. On the species records the outcome depends on how a missing value is marked (see above).
-* **Much memory.** With three quarters of the packed size, an R-tree with a page cache reads 24 pages per request of the GBIF users and ours 68, each in its best order of the boxes and with the first marks for missing values.
-* **Small requests from a cold disk.** For 50 million species records, the R-tree with a page cache answers in 14 ms and our index in 34 ms.
-* **Disks that fetch neighbouring pages in one go.** We count pages. If a gap of up to 32 pages is simply read along, the picture is less good for us: with a quarter of the packed size our index stays ahead of the other rules on the ship tracks only, and a request on the species records costs 23 reads with ours, 14 with an index without codes and 12 with the best published index.
+* **Little memory.** With a quarter of the packed size, an index without codes reads 1.5 pages per query on the ship tracks and ours 2.9; zone maps are ahead there as well. Whether it pays for users who come back to the same species and regions is open at this size: our two samples of requests disagree (see above). With an eighth, our lead over the index without codes is clear with the first sample only.
+* **Small requests from a cold disk.** For 50 million species records, the R-tree with a page cache answers in 11 ms in the mean, our index in 18 ms and, with blocks along a curve, in 8 ms. Neither differs clearly from the R-tree. By the median the tree is ahead, 0.5 ms against 22 and 4, because our codes have to be compared in memory even if nothing is read.
+* **Disks that fetch neighbouring pages in one go.** We count pages. If a gap of up to 32 pages is simply read along, the picture is less good for us. At a quarter our lead over the other rules is then certain on the ship tracks only: on the species records ours needs 0.69 times the reads of the best other rule with the first sample, but 1.61 times with the second. A request of the first sample costs 14.6 reads with ours, 13.9 with an index without codes and 11.2 with the best published index; at half of the packed size 5.1, 8.6 and 6.7.
 * **Another subject tomorrow.** The bits follow past queries. With a log about other questions the index reads 38 pages per query on the ship tracks, more than the 15 of equal bits. Build it again when the questions change.
-* **New places.** The blocks of the default rule follow the places that the log asks for. Begin with the rule `"bits by cuts, blocks along a curve"` if you do not know where the next questions fall: it gives the same bits to blocks along a Hilbert curve, and reads 2.1 pages in place of 2.9 on the ship tracks, though more on the gull tracks. If every question limits the same few dimensions, the two are close: on the ship windows the default rule read 0.12 pages per query and the curve 0.18, a difference that may be chance.
 * **Queries that fall everywhere alike.** On synthetic boxes the advantage over one weight per dimension is smaller: our index reads 0.69 to 0.96 times its pages.
 * **Boxes that come one by one.** Data are meant to arrive in batches, because a new box forces its block to be written again.
 
@@ -136,7 +181,7 @@ Pages of exact boxes (4,096 bytes each) that a query reads if it counts the boxe
 | part | machine | time |
 |---|---|---|
 | package, verification, tables, figures | any Linux computer with two processors, AVX2 and g++ | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 305 minutes together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 421 minutes together |
 
 No graphics processor was used. Counts of pages do not depend on the machine; times from a cold disk do.
 
@@ -153,7 +198,7 @@ python verify_kutu_harness.py
 
 ### 2. The runs
 
-[`results_kutu/runs.md`](results_kutu/runs.md) is the table of the 18 runs with their commands and minutes, 305 minutes together. `python run_kutu_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments. The data come from their public addresses with checksums.
+[`results_kutu/runs.md`](results_kutu/runs.md) is the table of the 21 runs with their commands and minutes, 421 minutes together. `python run_kutu_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments. The data come from their public addresses with checksums.
 
 ### 3. Tables and figures from the stored results
 
@@ -167,6 +212,7 @@ python plot_kutu_figures.py        # results_kutu/figures/*.pdf and *.png
 * [`results_kutu/tables/`](results_kutu/tables): the numbers behind our tables and figures as CSV and JSON, `tables.json` (how each table is printed), `tables.md`.
 * [`results_kutu/figures/`](results_kutu/figures): our figures.
 * [`study/results/`](study/results): what every run wrote, with the pages of every query and method (not only means); [`study/results/bench/`](study/results/bench) holds the raw counts of our comparison of fourteen published indexes. [`study/results/RUNS.md`](study/results/RUNS.md) says what each run holds.
+* [`study/earlier_version/fractions_as_marks/`](study/earlier_version/fractions_as_marks): our results on the species records from the time when fractions marked their missing values.
 
 ## Structure
 

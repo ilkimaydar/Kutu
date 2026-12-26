@@ -1,13 +1,12 @@
-"""Evaluation of BOX-S3_second_sample (rules: PLAN_S3.md, points 5 to 8; written before the run). usage: eval_s3.py FOLDER [OUT.csv]      FOLDER holds out/result.json, weekly.npz, per_query.npz
+"""eval_s3.py for BOX-M2_second_sample (PLAN_M.md): the memory sizes are read from the results and no older ratio is printed beside the new one; every rule and every line that computes is the same.
+Evaluation of BOX-S3_second_sample (rules: PLAN_S3.md, points 5 to 8; written before the run). usage: eval_s3.py FOLDER [OUT.csv]      FOLDER holds out/result.json, weekly.npz, per_query.npz
 Ratio of means over all test requests, 95 percent interval from 10,000 bootstrap samples of whole calendar weeks (seed 1), as in eval_short.py with the web pages of the list. Ours takes the page form that the log chose, a rival the better one on the test requests, for each measure anew."""
 import csv, json, sys
 import numpy as np
+import gbif_sizes
 D = sys.argv[1] + "/"; OUT = sys.argv[2] if len(sys.argv) > 2 else sys.argv[1] + "/eval.csv"; J = json.load(open(D + "result.json")); W, Z = np.load(D + "weekly.npz"), np.load(D + "per_query.npz"); W, Z = {k: W[k] for k in W.files}, {k: Z[k] for k in Z.files}
-SIZE = {12: "1/8", 23: "1/4", 46: "1/2"}; MEAS = {"pages": "pages", "near": "read operations"}; MAIN = ("eqv", "rot2", "col2"); MORE = ("eqs", "iq", "asym", "atree", "var", "rotem", "all", "epr")
-PRINTED = {("price", "best other rule", 12, "pages"): "0.45 [0.40, 0.52]", ("price", "best other rule", 23, "pages"): "0.36 [0.28, 0.47]", ("price", "best other rule", 46, "pages"): "0.71 [0.56, 0.92]", ("price", "no codes", 12, "pages"): "0.59 [0.47, 0.87]", ("price", "no codes", 23, "pages"): "0.93 [0.71, 1.28]", ("price", "no codes", 46, "pages"): "0.95 [0.66, 1.43]",
-           ("price", "CR-tree", 23, "pages"): "0.14 [0.09, 0.27]", ("price", "CR-tree", 46, "pages"): "0.54 [0.37, 0.86]", ("price", "zone maps", 23, "pages"): "0.22 [0.14, 0.41]", ("price", "zone maps", 46, "pages"): "1.00 [0.73, 1.42]", ("price", "query-driven blocks", 23, "pages"): "0.32 [0.20, 0.61]", ("price", "query-driven blocks", 46, "pages"): "0.39 [0.24, 0.68]",
-           ("price", "best other rule", 23, "near"): "1.06 [0.81, 1.34]", ("price", "best other rule", 46, "near"): "0.69 [0.61, 0.79]", ("price", "no codes", 12, "near"): "1.81 [1.18, 2.89]", ("price", "no codes", 23, "near"): "1.62 [1.01, 2.71]", ("price", "no codes", 46, "near"): "2.20 [1.76, 2.89]", ("curve", "no codes", 23, "pages"): "1.06 [0.78, 1.52]", ("curve", "no codes", 46, "pages"): "0.72 [0.53, 1.06]",
-           ("curve alone", "learned weight, same blocks", 23, "pages"): "0.57 [0.49, 0.63]", ("curve alone", "learned weight, same blocks", 46, "pages"): "0.70 [0.60, 0.84]"}
+SIZE = dict(zip(gbif_sizes.second(sys.argv[1]), ("1/8", "1/4", "1/2"))); MEAS = {"pages": "pages", "near": "read operations"}; MAIN = ("eqv", "rot2", "col2"); MORE = ("eqs", "iq", "asym", "atree", "var", "rotem", "all", "epr")
+PRINTED = {}
 def boot(x, y, k=10000, seed=1): g = np.random.default_rng(seed); U = len(x); w = g.multinomial(U, np.full(U, 1 / U), size=k); r = (w @ x) / np.maximum(w @ y, 1e-9); return float(x.sum() / max(y.sum(), 1e-9)), float(np.quantile(r, .025)), float(np.quantile(r, .975))
 rows = []; verdict = lambda t: "fewer" if t[2] < 1 else "more" if t[1] > 1 else "not clear"
 for s in [x for x in ("gbifA", "gbifB") if x in J["sets"]]:
@@ -17,9 +16,9 @@ for s in [x for x in ("gbifA", "gbifB") if x in J["sets"]]:
     def best(keys): keys = [k for k in keys if f"{s}|{k}" in W]; return min(keys, key=lambda k: W[f"{s}|{k}"].sum()) if keys else None
     def rule(b, me, rules, orders="BHR", mark=""): return best([f"{t}:{r}:{b}:b{mark}|{f}{me}" for t in orders for r in rules for f in "rc"])
     def perq(k, me): m, nm = k.split("|"); return Z[f"{s}|{m}|{nm}5"] / 5 if ":b" not in m else Z.get(f"{s}|{m}|{nm}")
-    for b in (12, 23, 46):
+    for b in SIZE:
         for me in MEAS:
-            riv = {"best other rule": rule(b, me, MAIN + (MORE if b == 46 else ())), "no codes": best([f"tree:{b}|{me}", f"zone:{b}|{me}"]), "CR-tree": best([f"crtree:{b}|{me}"]), "zone maps": best([f"zonemap:{b}|{me}"]), "query-driven blocks": best([f"qdtree:{b}|{me}"]), "R-tree, cache": best([f"tree:{b}|{me}"]), "block index, cache": best([f"zone:{b}|{me}"])}
+            riv = {"best other rule": rule(b, me, MAIN + (MORE if SIZE[b] == "1/2" else ())), "no codes": best([f"tree:{b}|{me}", f"zone:{b}|{me}"]), "CR-tree": best([f"crtree:{b}|{me}"]), "zone maps": best([f"zonemap:{b}|{me}"]), "query-driven blocks": best([f"qdtree:{b}|{me}"]), "R-tree, cache": best([f"tree:{b}|{me}"]), "block index, cache": best([f"zone:{b}|{me}"])}
             for who, t in (("price", "P"), ("curve", "H")):
                 if f"{t}:auto:{b}:b" not in kept: continue
                 o = own(t, b, me); x = W[f"{s}|{o}"]

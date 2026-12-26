@@ -23,24 +23,27 @@ code/later_runs/keys_short_r.py	7a826baed2c31fe92c0f85e9d3dff9e18b9827a076859d90
 code/later_runs/kit/pagedtree.hpp	534edaf4f677a01abf0cb1d72670c4dd03b82032ec32f5797567d01c72d874d4	words replaced in comments and texts, the program is the same
 code/later_runs/kit/pagestore.hpp	aaeed229c06c7d4adbb62afa3d78c0d2d72239901879dfda15a3ddb33a6b0df3	words replaced in comments and texts, the program is the same
 code/later_runs/kit/zonemap.cpp	73afe5a210fa935f82a2c04e08cf8f30c1a9a4e80db78f45fd3567ca5662cb52	words replaced in comments and texts, the program is the same
+code/later_runs/last_runs/PLAN_M.md	01453e0de99a91acd1b7e1627ae3b751a658e3a4bab6c12c6a0e062ecccc9743	changed: who asked for it
 code/later_runs/last_runs/PLAN_S3.md	7982f17842ce605af60ee9bd6bd83c95242cd200dca4e1e9c5d4163b5d7877d3	changed: who asked for it; a folder of ours; one file here; who asked for it
 code/later_runs/last_runs/PLAN_S4.md	3d678050789dcb59d1db97f51b456db6fb7c0758c22af7021b8da06e44d50dac	changed: who asked for it
 code/later_runs/last_runs/PLAN_S5.md	20b4b8b6256662d2b58af21f8c597649a90137cc9aa02018ba02ec32ccc95c8c	changed: who asked for it
 code/later_runs/last_runs/PLAN_S6.md	d863901cb93c4c614de432d71867a8a83b7387dd91a499c639fb04d318b86ba6	changed: who asked for it; who asked for it
-code/later_runs/last_runs/eval_s3.py	a0ac7c0da74b487f359251a6371338ee89b562629d4d816fe15fdf372019cc7b	changed: folder of this repository
+code/later_runs/last_runs/eval_s3.py	b95204f9826cdee7ab1349b9c1668b1a464f5e3da87858176614c9c3744511fe	changed: folder of this repository
 code/later_runs/last_runs/gbif_sizes.py	4d4445944b7c091e8bdec63c8c76033016a2fe193c5256ac1cb03dec042ea45a	changed: folder of this repository; folder of this repository; who asked for it
 code/later_runs/last_runs/known_values/known.py	539fbdd842c5a269e3ec2a7b406bbf3796ef4b16d1ecf8cb3cb951f65926d5c1	words replaced in comments and texts, the program is the same
 code/later_runs/last_runs/known_values/prep.py	57d4c4711ff6d0094388bb06f3670e85df7dcb58d10a86e9dcb0113442f762ce	words replaced in comments and texts, the program is the same
 code/later_runs/last_runs/known_values/runs4.py	9801a6dfa6be2ce03d1c9d8020176f86a68434c07c900e0ed4a46a3609268cc1	words replaced in comments and texts, the program is the same
-code/later_runs/last_runs/make_last.py	508b8736b7f676236b7a76dc0ced88f5e54c57e844342a9916e858482df8ac9d	changed: folders of this repository; the same; the same; the same; the same; values of single records are not given out; who asked for it; words
-code/later_runs/last_runs/make_second.py	cc37ca447c530e663a3698527ba6e3d329c91200cda7aad3035f6749cc76a258	changed: folder of this repository; folders as arguments; the same; the same; which numbers our text prints; the same; the same; folders as arguments; words
+code/later_runs/last_runs/make_last.py	58e680314e26fb6814fc25aa8b4651e20061817b813db4ecc7ed97f68ccd795f	changed: folders of this repository; the same; the same; the same; the same; the same; the same; the same; the same; who asked for it; the same; the same; values of single records are not given out; who asked for it; words
+code/later_runs/last_runs/make_second.py	092e68e68cc3a79e859a77af241308e6532af83b60eccde8bd6c547edc935430	changed: folder of this repository; folders as arguments; the same; the same; which numbers our text prints; the same; the same; folders as arguments; words
 code/later_runs/last_runs/recount_s3.py	48ef091173dce43b1d1c0c6fc2be9089a91dbc58520fbe0541390ada9bcaaee5	changed: folder of this repository
 code/later_runs/last_runs/recount_third.py	72570318eedea02747ac2e1eccfd542983c8a2161c7fb1614aac309384dc951b	changed: folder of this repository; who asked for it; name of the file
+code/later_runs/last_runs/repeat_first_sample/control.py	9b0c8c75b926ffe01498013d86396559d8448198c79bea381ae171e2f06155a9	words replaced in comments and texts, the program is the same
+code/later_runs/last_runs/repeat_second_sample/runs3.py	e30a65e4c3576cfa256be5ded1d779991b9da725405f1a5759d2a1a65076514f	words replaced in comments and texts, the program is the same
 code/later_runs/last_runs/second_sample/prep.py	2c103667f296b6e3401b5eccfc907353189064d45d1eba3ef48fe0cc5a214f0a	words replaced in comments and texts, the program is the same
 code/later_runs/last_runs/second_sample/runs3.py	f7a0b13ae75e1020946d568d9223ad78a3b2a3eb4396d44ea3f91f6a625c6045	words replaced in comments and texts, the program is the same
 code/later_runs/last_runs/second_sample/second.py	ab3070540b7ea5bbdb721404c7fe864b44e5fe9f21a5fb8e90dac55ccac522a6	changed: one file in place of two; words; words; words
 code/later_runs/last_runs/second_sample_b/runs3.py	719133d955e90ef072f23b0a83b285dcdf92bfbf7d8d6b3fdea289d989d37581	words replaced in comments and texts, the program is the same
-code/later_runs/last_runs/whole_marks/marks.py	7ba55f82e80ebffbe8d6bcd1991f3d752db4ff0d4ffe24d93e16130eb4c89b5a	words replaced in comments and texts, the program is the same
+code/later_runs/last_runs/whole_marks/marks.py	7ba55f82e80ebffbe8d6bcd1991f3d752db4ff0d4ffe24d93e16130eb4c89b5a	changed: words of a comment
 code/later_runs/last_runs/whole_marks/prep.py	1957a4719c9833c17656cf51ff518580b2e55fe9d2d32128aed1e63898c8a2d8	words replaced in comments and texts, the program is the same
 code/later_runs/last_runs/whole_marks/runs4.py	ef4a2dbc4f84314767b09e9bae156cf6e959165dcf46dd12dd3c83587790f4f4	words replaced in comments and texts, the program is the same
 code/later_runs/merge_r1.py	eca2de6f7e62580fd51efc91e54063e4389912c870c372b1c557b718b91f488b	changed: folders in a fixed order, not in that of the file system; folder of this repository; the same; the same
@@ -51,17 +54,28 @@ code/later_runs/same_index/PLAN_S2x.md	f2e46e129d677e217334324c34894945dd17f43e3
 code/later_runs/same_index/PLAN_S2y.md	6897767e04b68072c8e99e9342798e528f2b1da9b9bfda17a9c2d5546d41a5a8	words replaced in comments and texts, the program is the same
 code/later_runs/same_index/bbcli.cpp	1aefc6325f29af9944c780dcdaaf0c50a81f21055b4839522a0585d03897eb08	changed: words of a comment
 code/later_runs/same_index/bbcli_r.cpp	bec7e420815572157cfdde16db32bdfbe4c267617ee547b2835ae9c3c2892696	changed: words of a comment
+code/marks.py	6c00c52724fc232e7ad43478a4b3460b804fc9cafc1b682b0b4dd7cf9313f37c	changed: words of a comment
 code/prep.py	505abe3d0e04a001f29eb68382914eb04971f2208a8628dcae07a97d0301d7fc	words replaced in comments and texts, the program is the same
 code/prep_gulls.py	0a0312c911ab1834638742ffb22be077df8d9416ff2d5ad2c67582867e1d75e3	changed: several tries for the download; the same; the three functions that it needs stand in gulls.py; the same
 code/running_case/case.cpp	80ffa4e6ad5c50cb523c78a3c81d3349e7cf14c1410200f18d079a20334a8fd4	words replaced in comments and texts, the program is the same
 code/running_case/run.py	1932469e25eda7c433b5738bd6e395301c9c75dc7dcc418d8af95363d1a27665	changed: words of a message
 code/tobin.py	a8a77767bfdecfa1757a84e45f8396df40e75bdf97818791f08eed8d8039dff4	changed: folder of the data
+earlier_version/fractions_as_marks/results/R5a/per_query.npz	04e367f3ec19e82ddbc19851c8bf28980e8ecb8b7f685f3deffc39b9c1fb0080	only the rows on the species records
+earlier_version/fractions_as_marks/results/R5a/result.json	39fc65f8636644db94b60facd4fb958455643f18e5baf1df02b49979547bd62c	only the rows on the species records
+earlier_version/fractions_as_marks/results/S2c/per_query.npz	b1b580100700b0a05fa34588cdf7de0229cd222e422594aee635e3d7281ee0b2	only the rows on the species records
+earlier_version/fractions_as_marks/results/S2c/result.json	5147038d37313da5f89c6307c641fd502dcab4c97cb5e97c13e6d66c72258ee3	only the rows on the species records
+earlier_version/fractions_as_marks/results/S2x/per_query.npz	479ea668259cea99d4f785a203b2bcbbdede117c050db720efc5a228840cef1f	only the rows on the species records
+earlier_version/fractions_as_marks/results/S2x/result.json	a39d89d3e5ed6b8dbe3e6608ebf95e554020a0878e1da8d5aa4255cffebfe1f2	only the rows on the species records
+earlier_version/fractions_as_marks/results/S2y/per_query.npz	f7ec70d14213663c2c5a039a53937c86f7b9b6ea4ad52ada0307abc1317ee4f5	only the rows on the species records
+earlier_version/fractions_as_marks/results/S2y/result.json	05c731de4a36b7972f99b2b1d19e81146ca728674703f9daead1be724bf2b1be	only the rows on the species records
 results/R5b/log.txt	83df130a4f0dd457dede92159793109bc556195d4cdfdf07a437eaa3cc01d555	changed: name of a folder of our machine
 results/R5c/log.txt	a3bac6f45fce9892fa0c21b6fee920e3027f2b3f21cc153f3e4641632e2e39b6	changed: name of a folder of our machine
-results/RUNS.md	d1e56cb6b40b0751b4d674c29621b5e607bf611a10b9083ea20a0729883eacf8	changed: words; one more run
-results/csv/keys.json	4d9f51e852770c2c672837366674d7eba01d96d4b4058bd6cac4fb541e188d2f	words replaced in comments and texts, the program is the same
+results/RUNS.md	d1e56cb6b40b0751b4d674c29621b5e607bf611a10b9083ea20a0729883eacf8	changed: the repeated runs; words; one more run
+results/S2c/per_query.npz	b1b580100700b0a05fa34588cdf7de0229cd222e422594aee635e3d7281ee0b2	rows on the species records moved to earlier_version/fractions_as_marks
+results/S2c/result.json	5147038d37313da5f89c6307c641fd502dcab4c97cb5e97c13e6d66c72258ee3	rows on the species records moved to earlier_version/fractions_as_marks
+results/S2x/per_query.npz	479ea668259cea99d4f785a203b2bcbbdede117c050db720efc5a228840cef1f	rows on the species records moved to earlier_version/fractions_as_marks
+results/S2x/result.json	a39d89d3e5ed6b8dbe3e6608ebf95e554020a0878e1da8d5aa4255cffebfe1f2	rows on the species records moved to earlier_version/fractions_as_marks
 results/known_values/log.txt	070fcaa228d15e6adfa2620b3970cbd172866bb8d58bf7fc3437140e68b044d9	words replaced in comments and texts, the program is the same
-results/second_sample/log.txt	1669d1229a69daed7fc6d471df8d3f7e37da53e12dc9202c09b00125ac626dbc	words replaced in comments and texts, the program is the same
-results/second_sample/result.json	a8b75e33ea1f57b58468afd43a94897d816320710daad02c0ac759ee5bffdac0	words replaced in comments and texts, the program is the same
-results/second_sample_b/log.txt	13b2b4db25e82504a3296927e84a4485eaaa13370bb266652b328b7942706854	words replaced in comments and texts, the program is the same
+results/repeat_first_sample/log.txt	ec4602da236b9e02ab929202cff14512f95afbcffb6106a9e457d446499abcfe	words replaced in comments and texts, the program is the same
+results/second_sample/log.txt	527a390e3a1dfdf2944abd1bd797a83a81fbdaf68e0a234188c9ece289232480	words replaced in comments and texts, the program is the same
 results/whole_marks/log.txt	765d69accb86104f4c0c0df0f4ece28b7d764d6ce0ebfd4685c8590e0eb46608	words replaced in comments and texts, the program is the same

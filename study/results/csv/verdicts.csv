@@ -2,13 +2,13 @@ hypothesis,verdict
 P1 L/4,not reached: Ship windows 1.14
 P2 L/4,FAILURE
 P3 L/4,not reached: Ship tracks 0.69
-H4 years L/4,SUCCESS
+H4 years L/4,not reached
 H4 dims L/4,SUCCESS
 P1 L/2,not reached: Ship windows 1.00
-P2 L/2,not reached: GBIF records 0.68
+P2 L/2,SUCCESS
 P3 L/2,SUCCESS
-H4 years L/2,SUCCESS
+H4 years L/2,FAILURE
 H4 dims L/2,SUCCESS
 H2 Ship tracks,"SUCCESS (ours / best other code H:col2:73:p 0.610 [0.440, 0.850], / no codes R:packed:64:9.577 0.091 [0.068, 0.124])"
-"H2 GBIF, 50 million","not reached (ours / best other code B:rot2:53:p 0.903 [0.634, 1.681], / no codes R:packed:64:7.169 2.279 [1.642, 3.907])"
+"H2 GBIF, 50 million","not reached (ours / best other code B:rot2:53:p 0.691 [0.420, 1.361], / no codes R:packed:64:7.156 1.389 [0.825, 2.742])"
 H3 (short form),"not reached or sets missing: Gull tracks 66 bits, equal 122, one weight 99"

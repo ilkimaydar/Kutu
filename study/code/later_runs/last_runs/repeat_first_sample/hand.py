@@ -1,0 +1,6 @@
+"""PLAN_M.md: what the later parts of the first job need from the part S1a. before.json: the four rows and the memory sizes of BOX-S2c_packing_order for the set gbif8; from_S.json: the memory of our index by price at every size and the names of the caches, as BOX-R1a had them"""
+import json
+J = json.load(open("out/S1a/result.json")); B = J["budgets"]["gbif8"]; F = json.load(open("data/gbif8.json")); rows = {r["method"]: r for r in J["sets"]["gbif8"]}; S2, S4 = B["L/2"], B["L/4"]; same = {k: F[k] for k in ("n", "sha256", "sha256_train", "sha256_test")}
+json.dump({"gbif8": dict(same, run="BOX-M1, S1a", budgets=[S4, S2], L=B["L"], rows=[f"H:{m}:{S}:b" for m in ("auto", "autou") for S in (S2, S4)], rest=[], means={}, arrays={}, extra={})}, open("before.json", "w"))
+G = dict(L=B["L"], S4=S4, S2=S2, bare={S: dict(tree=b["tree"], zone=b.get("zone", "")) for S, b in B["bare"].items()}, memory={S: rows[f"P:auto:{S}:b"]["mem_bytes_per_box"] for S in B["bare"]}, sha256=F["sha256"], sha256_test=F["sha256_test"], n=F["n"], d=F["d"], test=J["facts"]["gbif8"]["test"]); json.dump({"gbif8": G}, open("from_S.json", "w"))
+print("handed over: L", B["L"], "sizes", sorted(map(int, G["bare"])), "memory of our index by price", G["memory"], flush=True)
