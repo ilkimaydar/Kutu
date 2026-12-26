@@ -33,7 +33,7 @@ Written by `export_kutu_tables.py` from the files in this folder.
 | Building, equal bits (s) | 8.8 | 4.5 |
 | Building, R-tree (s) | 8.9 | 59 |
 | Codes and directory (bytes per box) | 9.7 | 7.4 |
-| Packed boxes, our order (bytes per box) | 13 | 13 |
+| Packed boxes, by price (bytes per box) | 13 | 13 |
 | Packed boxes, R-tree (bytes per box) | 19 | 11 |
 
 **synthetic settings by the number of limited dimensions: which index reads the fewest pages** (`bench.csv`)

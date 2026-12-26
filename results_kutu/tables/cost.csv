@@ -5,5 +5,5 @@ what,ships,gbif,status
 "Building, equal bits (s)",8.8,4.5,final
 "Building, R-tree (s)",8.9,59.4,final
 Codes and directory (bytes per box),9.73,7.363,final
-"Packed boxes, our order (bytes per box)",13.132,12.827,final
+"Packed boxes, by price (bytes per box)",13.132,12.827,final
 "Packed boxes, R-tree (bytes per box)",18.978,10.572,final

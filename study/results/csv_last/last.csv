@@ -206,3 +206,35 @@ ops.ships.published_ratio_quarter_ci_hi,2.5758505061020993,.2f,,final
 ops.second.published_ratio_quarter,2.0236166946003915,.2f,,final
 ops.second.published_ratio_quarter_ci_lo,1.6953576179738026,.2f,,final
 ops.second.published_ratio_quarter_ci_hi,2.434028580408385,.2f,,final
+runs.first.price,0.059722222222222225,.2f,pages,final
+runs.first.curve,1.4277777777777778,.1f,pages,final
+runs.first.bare,2.227777770658334,.1f,pages,final
+runs.second.price,5.730555555555555,.1f,pages,final
+runs.second.curve,2.6902777777777778,.1f,pages,final
+runs.second.bare,0.7905555587261915,.2f,pages,final
+fetch.gbif.curve_quarter,649.456,.0f,pages,final
+fetch.gbif.curve_half,533.099,.0f,pages,final
+fetch.ships.curve_quarter,13.0725,.0f,pages,final
+fetch.ships.curve_half,13.0335,.0f,pages,final
+fetch.windows.curve_quarter,2.524,.1f,pages,final
+fetch.windows.curve_half,2.5,.1f,pages,final
+fetch.gulls.curve_quarter,24.977,.0f,pages,final
+fetch.gulls.curve_half,24.923,.0f,pages,final
+ops.gbif.curve_quarter_count,23.879959308240082,.1f,read operations,final
+ops.gbif.curve_half_count,8.011190233977619,.2f,read operations,final
+parts.gbif.base_quarter,2075.6042726347914,",d",pages,final
+parts.gbif.base_half,1547.2115971515768,",d",pages,final
+parts.ships.base_quarter,16.474305555555556,.1f,pages,final
+parts.ships.base_half,10.334722222222222,.1f,pages,final
+kinds.price.read,43,d,requests,final
+kinds.price.read_place,42,d,requests,final
+kinds.price.none,257,d,requests,final
+kinds.price.none_elsewhere,149,d,requests,final
+kinds.price.elsewhere_ms,24.33896827697754,.0f,ms,final
+kinds.price.place_ms,3.5840039253234863,.1f,ms,final
+kinds.curve.read,58,d,requests,final
+kinds.curve.read_place,52,d,requests,final
+kinds.curve.none,242,d,requests,final
+kinds.curve.none_elsewhere,144,d,requests,final
+kinds.curve.elsewhere_ms,4.618814468383789,.1f,ms,final
+kinds.curve.place_ms,0.8557400107383728,.1f,ms,final
