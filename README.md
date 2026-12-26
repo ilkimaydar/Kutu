@@ -19,7 +19,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 One block of 512 species records. Both ways spend 57 bits per box. With equal bits the query has to read 79 boxes from the disk, with bits where past queries cut 26. (The drawing comes from a run in which a missing value was marked by a fraction, see [Missing values](#missing-values).)
 
 1. **Bits go where queries cut** (`Index`). For every block of 512 boxes the index counts how often the ends of logged queries fall into the range of a side, and weighs each end by the share of the boxes that pass the other limits of its query. A side gets one more bit each time this count doubles. Sides that nobody limits get none.
-2. **One price for everything.** The same threshold, expected reads saved per bit, decides the order of a block and which boxes share it.
+2. **One price for everything.** The same threshold, expected reads saved per bit, decides the order of a block and, with the default rule, which boxes share it. This grouping is optional.
 
 **Older work.** Giving bits by the logarithm of a count is older: C. Faloutsos and S. Christodoulakis chose the bits of the words in signature files for text this way ([1985](https://www.vldb.org/conf/1985/P165.PDF)). Kutu counts something else, the ends of range queries, and it counts them for every side of every block.
 
@@ -64,6 +64,8 @@ equal bits   62 boxes per query, 151.6 exact boxes looked at, 18.2 pages read
 ```
 
 Relations: `"intersects"`, `"inside"`, `"contains"` and `"equals"`; an open end is `None`.
+
+The default rule groups the boxes by price, the order of our main comparison. For speed we recommend `rule="bits by cuts, blocks along a curve"`; [here is why](#which-order-of-the-blocks).
 
 ### In place of a guess: our comparison on your boxes
 
@@ -156,14 +158,16 @@ More rivals, intervals and other sizes of the memory: [`results_kutu/tables/tabl
 
 ## Which order of the blocks
 
-The default rule groups the boxes by price, so its blocks follow the places that the log asks for. Keep it if your users come back to these places and reads are most of the cost. On the species records it reads 0.46 and 0.39 times the pages of the same bits on blocks along a Hilbert curve (a quarter and half of the packed size), with the second sample 0.83 and 0.25 times.
+We recommend blocks along a Hilbert curve: `rule="bits by cuts, blocks along a curve"`. The default groups the boxes by price, and in neither of our two timed cases was it clearly faster. From a cold disk the curve answered the requests for species records clearly faster (8 ms against 18). That holds as well for the 86 of 300 whose taxon or region stands in the log, 6.2 ms against 16.0 (counted afterwards). On the ship tracks we see no clear difference: the default takes 0.87 times as long (95 percent interval 0.73 to 1.12).
 
-Take the rule `"bits by cuts, blocks along a curve"` in all other cases. On the ship tracks, where the questions go to new places, the default rule reads 1.41 times its pages at a quarter. From a cold disk the curve also answered the requests for species records clearly faster than the default rule. You can find out which one suits you: build both from the older part of your log and time the newer requests; `compare` counts their pages.
+The default is for those who have to save page reads and nothing else. If later queries resemble the log, it reads fewer pages, on the species records 0.46 and 0.39 times as many as the curve (a quarter and half of the packed size), with the second sample 0.83 and 0.25 times. Where questions go to new places it can read more, on the ship tracks 1.41 times as many at a quarter. The table above is counted with this default. Along the curve our index keeps its lead over the other rules at these two sizes; on the species records it has none over an index without codes at a quarter.
+
+We timed one size of the memory and one kind of disk. With less memory or a slower disk, time both orders on queries that you hold out from the log; `compare` counts their pages.
 
 ## Where it does not help
 
 * **Queries that return the boxes themselves.** Every box of the answer has to be read then, whatever the codes say, and on three of our four data sets an R-tree that caches pages read fewer pages. The index is for counts and identifiers: maps, statistics, the pruning of blocks.
-* **Little memory.** With a quarter of the packed size, an index without codes reads 1.5 pages per query on the ship tracks and ours 2.9; zone maps are ahead there as well. Whether it pays for users who come back to the same species and regions is open at this size: our two samples of requests disagree (see above). With an eighth, our lead over the index without codes is clear with the first sample only.
+* **Little memory.** With a quarter of the packed size, an index without codes reads 1.5 pages per query on the ship tracks and ours 2.9; zone maps are ahead there as well. Whether it pays for requests that resemble the log is open at this size: our two samples disagree (see above), and with its blocks along a curve ours leads with neither. With an eighth, our lead over the index without codes is clear with the first sample only.
 * **Small requests from a cold disk.** For 50 million species records, the R-tree with a page cache answers in 11 ms in the mean, our index in 18 ms and, with blocks along a curve, in 8 ms. Neither differs clearly from the R-tree. By the median the tree is ahead, 0.5 ms against 22 and 4, because our codes have to be compared in memory even if nothing is read.
 * **Disks that fetch neighbouring pages in one go.** We count pages. If a gap of up to 32 pages is simply read along, the picture is less good for us. At a quarter our lead over the other rules is then certain on the ship tracks only: on the species records ours needs 0.69 times the reads of the best other rule with the first sample, but 1.61 times with the second. A request of the first sample costs 14.6 reads with ours, 13.9 with an index without codes and 11.2 with the best published index; at half of the packed size 5.1, 8.6 and 6.7.
 * **Another subject tomorrow.** The bits follow past queries. With a log about other questions the index reads 38 pages per query on the ship tracks, more than the 15 of equal bits. Build it again when the questions change.
@@ -172,7 +176,7 @@ Take the rule `"bits by cuts, blocks along a curve"` in all other cases. On the 
 
 ## Notebooks for Google Colab
 
-[`Kutu_Quickstart.ipynb`](Kutu_Quickstart.ipynb) builds indexes over 200,000 boxes with six dimensions and shows what memory buys with each rule. [`Kutu_Benchmarks.ipynb`](Kutu_Benchmarks.ipynb) repeats our measurements: it runs the tests of the index, computes the main table again from the rows of every query, loads the gull tracks and counts their pages again, one line each, PASS or FAIL. A processor is enough, and no sign-in to any service is needed.
+[`Kutu_Quickstart.ipynb`](Kutu_Quickstart.ipynb) builds indexes over 200,000 boxes with six dimensions and shows what memory buys with each rule. [`Kutu_Benchmarks.ipynb`](Kutu_Benchmarks.ipynb) repeats our measurements: it runs the tests of the index, computes the main table again from the rows of every query, splits the stored times of the two orders of the blocks, loads the gull tracks and counts their pages again, one line each, PASS or FAIL. A processor is enough, and no sign-in to any service is needed.
 
 ## Reproducing the experiments
 

@@ -32,8 +32,8 @@ RULES = {"bits by cuts": ("P", "auto"), "bits by cuts, blocks along a curve": ("
 ALIAS = {"ours": "bits by cuts", "ours, blocks along a curve": "bits by cuts, blocks along a curve"}      # names of earlier versions
 METHODS = {"bits by cuts": "P:auto:{S}:b", "bits by cuts, blocks along a curve": "H:auto:{S}:b", "equal bits": "H:eqv:{S}:b", "weights as published": "H:rot2:{S}:b", "one weight per dimension": "H:col2:{S}:b", "packed R-tree": "R:packed:64:{C}", "block index": "Z:zone:{M}",
            "query-driven blocks": "K:qdtree:{M}", "CR-tree": "K:crtree:{M}", "zone maps": "K:zonemap:{M}", "one byte per side": "K:colscan8:{B}"}
-"""bits by cuts: the rule of this package. A side gets bits by the ends of the logged queries that fall into its range, on blocks of boxes that the same queries ask for together, for users who come back to the places in the log; along a curve: the same bits on
-blocks along a Hilbert curve, which do not follow the places of the log, for all others. The next three share the bits in another way on the same kind of index: equally, by the published rule of Rotem, Stockinger and Wu
+"""bits by cuts: the rule of this package. A side gets bits by the ends of the logged queries that fall into its range, on blocks of boxes that the same queries ask for together, which reads fewer pages if later queries resemble the log; along a curve:
+the same bits on blocks along a Hilbert curve, the order that we recommend, because by time the first one was never clearly faster. The next three share the bits in another way on the same kind of index: equally, by the published rule of Rotem, Stockinger and Wu
 (2006), by the best weight per dimension. The others keep no bits of the bounds and use the same memory for a directory and a page cache that the log has filled, or are published
 methods in programs of our own (folder engine/kit, written after the papers): query-driven blocks (Qd-tree, 2020), CR-tree (2001), zone maps, a scan of one byte per side."""
 
@@ -161,7 +161,7 @@ class Index:
     """Index(low, high, log, bits=32): low and high hold one row per box; log is a list of queries that were asked before; bits is the memory for all bounds of a box together.
 
     Without a log every side gets the same number of bits. names: names of the dimensions, usable in queries in place of their numbers. rule: "bits by cuts", "bits by cuts, blocks along a curve" or one of the
-    rivals on the same index: "equal bits", "one weight per dimension", "weights as published"."""
+    rivals on the same index: "equal bits", "one weight per dimension", "weights as published". The default groups the boxes by price, the order of our main comparison; for speed we recommend the one along a curve."""
 
     def __init__(self, low, high, log: Sequence[Mapping] = (), *, bits: float = 32, relation: str = "intersects", names: Sequence[str] = (), rule: str = "bits by cuts", rounded: bool = False):
         rows = _boxes(low, high, rounded)
